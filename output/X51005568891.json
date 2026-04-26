@@ -1,0 +1,212 @@
+{
+  "filename": "X51005568891.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KON KWA HARDWARE TRADING",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "277.00",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NOJALAN MANIS_ TAMAN SEGAR",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "CHERAS, KUALA LUMPUR",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "66100.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "CB#:;*PM",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "43.01",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "T\"TOWELRODSR",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "7200.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "\" TOIEL RODSR",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "\"TOWEL RODSR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "F\"TOWEL RODSR",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "22.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "MMMXWALLPLUGSR",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "3.50",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "SANDFLEX ShWSR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "450.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "BLADET",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "SCREISR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "/\" V BRACKETSR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "7.50",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "\" SFTEEL RQDSR",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "94.80",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "\" ALUMINIUM RODSR",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "9360.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "Type: tTolal",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "277.90",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Jiscount",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Tofal Inclusive GST",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "27700.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "SR SR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "277.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "277.00",
+        "confidence": 0.88
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.77
+}

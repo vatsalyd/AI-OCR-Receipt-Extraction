@@ -1,0 +1,182 @@
+{
+  "filename": "X51005719902.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KING'$ CONFECTIONERY 8/B 'Z77500-V (KSB)",
+    "confidence": 0.23,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "Inv : Np :KsB8QQ5197B Wate01/03/18 ,21330",
+    "confidence": 0.21,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "77777.00",
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "KING' CONFECTIONERY/B 'Z-V (KSB)",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "77500.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "N+JaLAN SERI BINTANG",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA: LUMFUR",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "52100.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "JEL  No:\"",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "8832.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "Inv : Np :KsBQQB Wate//",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "21330.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "KayA FUFF'",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "640.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Slice Caku",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "87.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Cheese Le",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Gheese Ta",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "D/R BUTTE",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "4.20",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Qty",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "25.15",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Qua",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "2515.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Fay",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "2515.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Lrutnr Wlt",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "54.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "=FFFF",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "55.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "(Tatal Included GST @: &",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "1.42",
+        "confidence": 0.46
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.47
+}

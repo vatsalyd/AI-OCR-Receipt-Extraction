@@ -1,0 +1,252 @@
+{
+  "filename": "X51005663324.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 [ 8 (2 012",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "28/12/2017",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "46534.00",
+    "confidence": 0.91,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "[(",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No CSOOODate://",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "2017.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "4.24",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "NAIL (PERIFACK) RM",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "7.95",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "/\" SANCORA PAINT BRUSH",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "10.07",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "\" PAINT-ROLLER SET",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "53.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "133.56",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "47270.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "' X# CORRUGATED ROOFING SHEET",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "35.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "72.08",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "3392.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "'X",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "22.26",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "' i-X",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "80.56",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "Ko'X",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "26.34",
+        "confidence": 0.88
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.87
+}

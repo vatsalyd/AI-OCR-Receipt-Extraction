@@ -1,0 +1,62 @@
+{
+  "filename": "4.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Walmart",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12/08/15",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "7193.00",
+    "confidence": 0.5,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Sh",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "ACCQUN=! 'CQDEasiti",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "7193.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "//i+",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Open GJae,h\" ueek",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "123.00",
+        "confidence": 0.38
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.33
+}

@@ -1,0 +1,72 @@
+{
+  "filename": "X00016469676.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "tan chay yee",
+    "confidence": 0.66,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "200.00",
+    "confidence": 0.5,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Nlo;, Blan Kurau; Sungai Rergit",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "343.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "Fengerang_ \"Johor",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "620.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "CROCSoox.:' TUBES LL'LLLLJ ~' 'Q",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "'CSH",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "PM; FRINT 'BYs;-rcot",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1314.15",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.27
+}

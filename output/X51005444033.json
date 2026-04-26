@@ -1,0 +1,72 @@
+{
+  "filename": "X51005444033.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "BLC",
+    "confidence": 0.38,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12/03/18",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "7720.00",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot_ Jalan Batai",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lurpur",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "50490.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "T:-R",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "7359.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Evian Mineral Water &xL",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "125.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "S =",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "3.03",
+        "confidence": 0.66
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

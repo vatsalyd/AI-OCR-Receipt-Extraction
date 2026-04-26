@@ -1,0 +1,142 @@
+{
+  "filename": "X51005676540.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "11.42.00",
+    "confidence": 0.97,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "116.28",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Il",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA-LUMPUR",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No: CSODate;://",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "4.45",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "WALL SCRAPER\"",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "101.76",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "KG RENDEROC PLUG",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "10.07",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "\" SCRAPER (ADAMARK)",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "6.58",
+        "confidence": 0.84
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.84
+}

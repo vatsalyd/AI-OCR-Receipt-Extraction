@@ -1,0 +1,72 @@
+{
+  "filename": "18.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "#lvok' youl:\" oucedbesk780j37-8Yampl6 habr .Con",
+    "confidence": 0.15,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "7563.00",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "lvok' youl:\" oucedbeskj-Yamplhabr .Con",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Mochk",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "863.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "OPHMEZEivo",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "47.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "ID.MPPH",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "76.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "TC#:;'",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "7563.00",
+        "confidence": 0.31
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.26
+}

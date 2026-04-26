@@ -1,0 +1,122 @@
+{
+  "filename": "X51005719889.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "HENG KEB DELIGHTS BAK KTJT TEH",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/01/2018",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "52100.00",
+    "confidence": 0.46,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NoJALAN/A",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "62.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "KEPONGKUATA IUMPUR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "52100.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "FLFFF;TEF;SiFF",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "DAIE//::AM",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "TBO_jE+",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "23.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Li F",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "xSR",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "34.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "%.SR",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "3900.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "%BR",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "aqunt (S)",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "62.00",
+        "confidence": 0.5
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.7
+}

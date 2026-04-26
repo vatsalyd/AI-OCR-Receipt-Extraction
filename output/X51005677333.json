@@ -1,0 +1,132 @@
+{
+  "filename": "X51005677333.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 1 ?0 -",
+    "confidence": 0.36,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10.41.00",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "76.00",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No. CSODate://",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "59.36",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "(W)-OSMM/' CUTTING DISC",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "31.80",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "\" MAGIC SAND PAPER",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "10.60",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "COTTON GLOVE (DOZEN)",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "104.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "5.76",
+        "confidence": 0.9
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.83
+}

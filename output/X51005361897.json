@@ -1,0 +1,92 @@
+{
+  "filename": "X51005361897.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Te hng stamdmerk & Emdks",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "2600.00",
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "TFL RFAZS#'",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "7447.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "s No;;?",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "856.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "Mmelm DaMNVOOIC",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "ReceipbNo % ' C/Date:/",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "T:Q",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "26.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Lion FILE*LAMINATING FILM",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "307.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "Sr @Dd",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "1.56",
+        "confidence": 0.56
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.48
+}

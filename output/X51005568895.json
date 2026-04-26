@@ -1,0 +1,152 @@
+{
+  "filename": "X51005568895.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+    "confidence": 0.62,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "13/09/2017",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "49.50",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALAN MANISTAMAN SEGARKL",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "56100.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Date-//;;PM",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "'Stretch Film (OmmxOm)",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "ROLL #SR",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "450.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "PPxmm",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "0.04",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "PKTSR",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "1500.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "PPxmm",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "0.04",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "Item Count;'Item Qty",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "400.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "GST%",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "297.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "Rouncling Adj",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "0.02",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "SR @%",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "297.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "The origlnal recelpt must be presented",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "In good condition and In its orlginal pakcing'",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.47
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.83
+}

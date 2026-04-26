@@ -1,0 +1,172 @@
+{
+  "filename": "X51005745249.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Subwav#42210-0 Phone 03-78870693",
+    "confidence": 0.4,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "27/02/2018",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "24.00",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "A-G-DATARAN GLOHAC",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "JALAN SS/, PUSAT BANDAR KELANA JayA",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "54.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "'PETALTNG  JAYA , SELANGOR , MaJaysia",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "47301.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "Served by : rojan//'",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "1532.47",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Bag Fee RMO",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "(MY } EDY Meal;, RMIt",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "~' Coakies",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "(MY } : EDV Mea] RHI",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "190.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "' Fountain Drink",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "1602.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "~: Cookies",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "GST_x (x) RMT",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "fota] Exc ] -GST: RMZ",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "65.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "KXeuicttrc",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Take ourMinute Survey at",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "with next purchase.Redemption of",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.79
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.47
+}

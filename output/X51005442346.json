@@ -1,0 +1,92 @@
+{
+  "filename": "X51005442346.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "PERNIAGAANZHENG Hui",
+    "confidence": 0.53,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "85288.00",
+    "confidence": 0.11,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NojsiAN BARU JMqV PERMAS PERMA{g: JAYA",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Receipl#p Copate:jejo/",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "skCAR PARKiNG= {CQUPON",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "784.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "AtY",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "7156.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "Tojai GST (RM} Piscoun (RM} '",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "0.48",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "Foundlng 'Tolal (Rm _ Rm) GASK '; ': A,cb",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "Toral: 'Ta",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "84.00",
+        "confidence": 0.4
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.35
+}

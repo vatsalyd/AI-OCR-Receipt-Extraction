@@ -1,0 +1,122 @@
+{
+  "filename": "X51005676536.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.56,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "16.58.00",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "9307.00",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No; CSOODate://",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "13.57",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "'X",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "74.20",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "'-X# CORRUGATED ROOFING SHEET",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "35.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "530.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "5.27",
+        "confidence": 0.79
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.87
+}

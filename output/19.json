@@ -1,0 +1,82 @@
+{
+  "filename": "19.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Gtve 'Hhunkls oteegback780R35y823*alranp",
+    "confidence": 0.2,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10/16/21",
+    "confidence": 0.74,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "46949.66",
+    "confidence": 0.04,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Gtve 'Hhunkls oteegbackRy*alranp",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "823.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "GRILCoCoRRCOVEomE'JRI",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "'RED",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "31.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "ITENS; 'SoLD",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "C=",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "4705.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "//",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "3.45",
+        "confidence": 0.62
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.34
+}

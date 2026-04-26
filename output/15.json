@@ -1,0 +1,82 @@
+{
+  "filename": "15.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ji7h 2",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "96811.00",
+    "confidence": 0.19,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "jih",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "lebenEecelpt'' fpr sour} chonee= An",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "HBOE\"",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "96811.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "at",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "@izn{}",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "119.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "Lok Pr _ 'Len' \"",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "56587.00",
+        "confidence": 0.3
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.21
+}

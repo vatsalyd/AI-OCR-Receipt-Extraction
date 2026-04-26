@@ -1,0 +1,122 @@
+{
+  "filename": "X51005441402.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "THREE STOOGES",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "03/03/2018",
+    "confidence": 0.74,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "15.00",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SS/",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "14.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "TABLE G",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "INV: NO: POso/(",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "InV @ATE=//",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "InV DT://';+PM RM",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "51.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "HH:GuiNESS `' GLASSES_ SVC",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "150.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "SERVICE CHARGE ` TOX\"",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "GST%",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "SVC SERVICE CHARGE",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "1500.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "SR GST'",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "990.00",
+        "confidence": 0.82
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.69
+}

@@ -1,0 +1,182 @@
+{
+  "filename": "X51005301667.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "@IGMROOMGNLDRV SD BD",
+    "confidence": 0.13,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "89380.00",
+    "confidence": 0.13,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NozJNNVASLITGO",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "BHDNBukadEiN)",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "1050.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "ROCJNb (JKO",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "@@iy",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "3262.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "Coda: '-o)",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "REFRER @CSOB",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "1581.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "HGSQX WW)IBR STQVILED) (IGHD}",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "SQUNREABLACKUFL",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "4059.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "Srw@nH-W '",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "87555.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "Sub @u @W",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "87355.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "CoSN WuD",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "89380.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "Ttai Cov @leasac '@ojagaj; '",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "BINCC BE",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2418.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "BANCCC [BB",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "4744.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "BIN ACC Mbi./",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "8700.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "SR@(",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "2.25",
+        "confidence": 0.62
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.26
+}

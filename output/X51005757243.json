@@ -1,0 +1,132 @@
+{
+  "filename": "X51005757243.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "POPOLAr BOOK",
+    "confidence": 0.09,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "56000.00",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'No' Jailtain;iApR,Qesav (un Mazal",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "} Ikualla; Vumpuro 'IMalllayssi",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "56000.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "ioJATAL",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "IDQCU_QN' (ois AWFiicar",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "910.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "Spo @ IV",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "@tal @W lnb @ GSW",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "675.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "@Cach",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "5000.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "QHAnGB",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "4525.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "('",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "383.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "= asa",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "88.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "\"Hullnk Vous'LASG IcQNE @GAins\"",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.24
+}

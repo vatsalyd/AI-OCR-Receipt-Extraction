@@ -1,0 +1,132 @@
+{
+  "filename": "X51005763958.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SUPER SEVEN C4SH & CARRY SDN BHD",
+    "confidence": 0.54,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "27-01-20TE 04;32:13 PM",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "40150.00",
+    "confidence": 0.22,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SUPER SEVEN CSH & CARRY SDN BHD",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "NO;Jalan Euro",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "Sungai Buloh Seksyen UShah ATam",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "40150.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "FAX-J",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "864.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "TE;:PM",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "A=",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "KK KACANGGORENGG @",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "590.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "'() #'SR",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "5900.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Quantity-Units",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "SR ()",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "3.34",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "KX %= +X",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.23
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.59
+}

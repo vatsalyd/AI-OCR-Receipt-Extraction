@@ -1,0 +1,112 @@
+{
+  "filename": "X51005621482.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "PrEMI",
+    "confidence": 0.2,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "13.40",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NoJalan SS/",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "29.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Petaling Jaya, Selangor",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "47300.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Date://*PM",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "SR ENERGIZER",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "75.40",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "BATTERYAA'S",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Allgoodsand seryicos ara publectedto the% GST during checkout",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "accoptablo 'withlndays wlth a,proor.of recelpt",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "0.76",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Ilxeon facebook;com-premlostationery",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.61
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.65
+}

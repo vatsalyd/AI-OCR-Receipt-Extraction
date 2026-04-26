@@ -1,0 +1,162 @@
+{
+  "filename": "5.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "WHOLE FOODS",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "9/15/2020",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "82828.00",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Sunnvvale SVL",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "1290.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "E Mc Kinley Ave",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "150.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "CA",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "94086.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "KTTL SEA SALT Pol;CP+",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "81.29",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "BRATDED BRIOCHE F",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "6.99",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "CHEF PLATE MEAL",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "@@ #o.ea SF",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "Net Sales=",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "828.28",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "Sold Itemis",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "made on or after//. AIA returns",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2020.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "purchasedi after:days For additional",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "EarnBack at Hhole Foods Market",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "52.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "//;:PM",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "kTHQWZd",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "62.00",
+        "confidence": 0.5
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.68
+}

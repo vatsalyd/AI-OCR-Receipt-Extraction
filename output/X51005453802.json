@@ -1,0 +1,92 @@
+{
+  "filename": "X51005453802.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Cxjzh)",
+    "confidence": 0.53,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO.UAN seriTAMAN= HING JALAN KEMBANGAN SERDANG (-M) STATIONERY SRrRAYA, SDN SEKSYEN= BHD",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "No Cs",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "20322.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Paid _ Amount =",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "159.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Chango",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Toldl Qty Tenderq",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "41.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "GST Summgry",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "202.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "SR Totel @_ Jotttr(RM) (RM) Tex",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "150.90",
+        "confidence": 0.65
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.72
+}

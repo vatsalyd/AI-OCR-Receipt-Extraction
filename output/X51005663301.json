@@ -1,0 +1,112 @@
+{
+  "filename": "X51005663301.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 | 8 02 0l'3",
+    "confidence": 0.43,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "03/02/2018",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "7.00",
+    "confidence": 1.0,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "|l'",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "No; Simpang Off Batu Village",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Jalan Ipoh BatuKuala Lumpur",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "Tel Fax No ~",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "7191.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Invoice No : CS",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "24198.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Date//",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "15.28",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "iNOS XSR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "SR%",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "PLEASE COMEAGAIN A#m",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "44.00",
+        "confidence": 0.4
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

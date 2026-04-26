@@ -1,0 +1,152 @@
+{
+  "filename": "X00016469672.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "tan chay yee_",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "80700.00",
+    "confidence": 0.15,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(uMob-Kf: LeZLS",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "2019.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "NO.JALAN FUTRAI",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "53.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "EJojOR BAHRU",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "1200.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "DocNo; 'CSOQDate:/}",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "2019.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "REPAIR: ENGINE POWER SPRAYER (UNIT\"",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "oQ- {R; A",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "7200.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "'ENGinBoIL; ++-+",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "=d, '* Je:Qo",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "EYPiUG CHAMFIQN",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "'STARTER TALI O ~IO TLLiahr",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "33.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "g@",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "1600.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "'RDyo(LcOTIN -J",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "526.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "TolalD",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "8270.00",
+        "confidence": 0.7
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.38
+}

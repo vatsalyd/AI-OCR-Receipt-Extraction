@@ -1,0 +1,122 @@
+{
+  "filename": "X51005568914.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "IKANO HANDEL; SDN-BHD",
+    "confidence": 0.44,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09/88/17",
+    "confidence": 0.6,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "99.00",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "KuAla: LuHpuR",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "65100.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "QST: No",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "9.15",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "Jime;//",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "Tralns;Staff",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "96728.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "pc_' SRM",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "980.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "TEODORES CHSR-S",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "ing Adi",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "GST\" SR%",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "564.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Amt: Exc] GST",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.71
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.59
+}

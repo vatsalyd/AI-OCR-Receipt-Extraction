@@ -1,0 +1,152 @@
+{
+  "filename": "X51005719857.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Salon Du Chocolat",
+    "confidence": 0.74,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19-02-2018",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "2380.00",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot-, Leve] GJIn Dutamas",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "Solaris Dutamas ,: KL",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "50490.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Tel : +",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "2300.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "Table",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "11.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "Check #;, Paxls)",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Date--'",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "X;SR",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "250.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "17.90",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Tota/  (Excluding GST)",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "20.40",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "Serv _ Charge (X)",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "204.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "GST Pavable",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "136.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Tqta) (Inclusive of  GST)",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "2379.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Closed",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.68
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.78
+}

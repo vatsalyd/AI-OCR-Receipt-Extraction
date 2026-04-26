@@ -1,0 +1,92 @@
+{
+  "filename": "X51005724621.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "*363 Xv",
+    "confidence": 0.34,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "12720.00",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Xv",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "363.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "LoTJALAN BANTING",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "276.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "DENGKIL, SELANGOR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "NO JALAN AMAN",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "TAMAN DESA",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "12720.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "7.20",
+        "confidence": 0.78
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.8
+}

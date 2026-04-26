@@ -1,0 +1,152 @@
+{
+  "filename": "X51005447832.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "PETRODELI: ENTERPRISE",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "26/02/18",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "64.00",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No: SAQ",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Sanean'",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "2396.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "LotTNN LEMBAH, KERAMAT",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "485.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA  LuNPuR",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "54200.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "lftre Pump",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "FuelSaveRM,C",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "54.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "RMlitre",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "=+Y",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "763.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "Pojnts Awarded",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "39.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "//",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "Dfesel Petrol Ron",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "95.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Biv) Rek} e",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "83.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "() (b) GST Act",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "2014.00",
+        "confidence": 0.8
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.74
+}

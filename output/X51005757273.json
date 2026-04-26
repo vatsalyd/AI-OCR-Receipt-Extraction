@@ -1,0 +1,122 @@
+{
+  "filename": "X51005757273.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "AMBo , @o keg ((KUCHAio)l SDN@HD:",
+    "confidence": 0.26,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02-03-10",
+    "confidence": 0.41,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "16800.00",
+    "confidence": 0.18,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "@OUhesifea JveseLbe-nRadc (",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "[SLko",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "{SERZ SEL",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "4330.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "@pvldraznlcloq reB CWRd@oooh",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "(aos",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "@eme)@YG) &",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "@oIWNLe (S@RI (",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "GSQ",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "2065.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "euTRooiegege",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "@PERADOR Suu_zizan",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.3
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.26
+}

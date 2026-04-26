@@ -1,0 +1,82 @@
+{
+  "filename": "X51005757286.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TshpowerurdWArz",
+    "confidence": 0.02,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "8400.00",
+    "confidence": 0.22,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "walrzusi@",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "184.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "'iRetalinguaxh Selangon",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "JMAESIASS ') JOJSR",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "MM}",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "35.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "WButoval",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "8400.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "SRE/%(@Y",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.61
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.34
+}

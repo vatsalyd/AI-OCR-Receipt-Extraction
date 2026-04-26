@@ -1,0 +1,132 @@
+{
+  "filename": "X51005442344.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "YonG Taty HARDWABE TRADING",
+    "confidence": 0.24,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "7105.88",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Ko",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "3079.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "'NoJALANPERJIRANAN",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "101.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "\"jCC PASIR GUDANG",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "YONGTATS@YAHQO COMMuY",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "'DucNo;' 'Coj; patez  Jja//i",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "' ~TquPCSQ",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "80.88",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "Tose: 'j J: So.Q",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "ji;-N\"PCSHoLLow PUNCH SET Gs di",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "Talal Galeg (lnclueive of Gst}",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "10090.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Tptat",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "95.17",
+        "confidence": 0.51
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.3
+}

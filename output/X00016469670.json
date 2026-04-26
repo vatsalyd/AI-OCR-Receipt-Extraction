@@ -1,0 +1,142 @@
+{
+  "filename": "X00016469670.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "tan \"chay: yee_ 774 Trc_4",
+    "confidence": 0.41,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "19306.00",
+    "confidence": 0.63,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "tan \"chay: yee_Trc",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "++M",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "\"#COpY",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "BANDARISERI ALAM NOJALANIBAYU; ;; i+c \"ti; JCZ",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "284.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "MASAL, JOHoR",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "81750.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "Tel:ozFaxko",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "388.02",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "Date_ Inveice Nq: (i:AM",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "'Ooqqqoiti Pescileign_-LetPilce Amgunt _SR",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "19300.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "KINGS SAFETY SHOES KWD BO",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "XXxooco Xxe",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "431.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "TiaCiJ",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Tbank You; Plcase;Come Agaln",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.41
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.32
+}

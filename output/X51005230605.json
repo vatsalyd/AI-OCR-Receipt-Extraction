@@ -1,0 +1,112 @@
+{
+  "filename": "X51005230605.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "PEIROXI BKTe; LARNJAN \"SB",
+    "confidence": 0.16,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "42000.00",
+    "confidence": 0.19,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "KH. BKT  LANJAN : UTARA",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "4584.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "SUNGAI: BUL",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "42000.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "'@f/o/j';*PH",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "double zmint te",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "GST; RH",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "Roox",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "WWTAL INGLUDES'% GST",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Use:'petron Miles",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "3000.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "RHFue]",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.66
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.49
+}

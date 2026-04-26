@@ -1,0 +1,192 @@
+{
+  "filename": "X51005663298.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "AL MENDIS-THE MINES",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21-03-2018",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "48.15",
+    "confidence": 0.97,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "!y",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "80301.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "(-U)",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "1.17",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "oo-LEVELTHE MINES MALL SERDANG",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "SRI KEMBANGAN",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Table",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "23.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "Bj ] I#; Vo-Pax(s)",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "51.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "bjc+",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "365.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Maghgout Lamb WS",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "X ',SR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "2250.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "5.90",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "12.90",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] (Excluding GST)",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "41.30",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Serv _ Charge ()",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "413.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "GST Payable",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "2.73",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "Tota]  (Inclusive_of GST)",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "SR (@%)",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "2.73",
+        "confidence": 0.69
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.76
+}

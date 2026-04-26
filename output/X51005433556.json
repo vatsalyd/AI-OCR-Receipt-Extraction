@@ -1,0 +1,132 @@
+{
+  "filename": "X51005433556.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Ab2o64",
+    "confidence": 0.1,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "81100.00",
+    "confidence": 0.05,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Abo",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "64.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Jahor: Bahru; ohors",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "81100.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "@ce Idet;t,FX Fax?",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "FCCACR #XkMXRi-OXXA",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "Gqooj= {,d",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "}' ` S'",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "';B:<'SR",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "', SR?",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "3380.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "Dog:  SR",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "264.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "Subfptal ae#p~",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "4970.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "'\"",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2680.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.33
+}

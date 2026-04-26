@@ -1,0 +1,102 @@
+{
+  "filename": "X51005719874.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "NADEJE PRESTIGE SDN BHD",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "2018/02/22",
+    "confidence": 0.63,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "74020.00",
+    "confidence": 0.42,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LOT: NQ ; ;G) ;,GROUND FLOOR",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "1.16",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "SUNWAY  PYRAMID, NO,,JALAN PJS/",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "BANDAR   SUNHAY ,PETALING Jaya",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "47500.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "Invoice:-' Take Out",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "74020.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Date://",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "14.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "Doub leChoc S]ice RM",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "1300.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "(Bi]] IncIusive of%' GST RM,)",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "//;;Hlyo Tun()-[]",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.7
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.61
+}

@@ -1,0 +1,192 @@
+{
+  "filename": "X51005568880.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MR , D,I, Y(M)SDN' BHD",
+    "confidence": 0.46,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "1-22-31",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "86067.00",
+    "confidence": 0.27,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Co-REG:-D",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Lot-A &-B_ JALAN KPB",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "SERI KEMBANGAN ; SELANGOR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "tQILeT: BRUSH",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "2311.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "hdog--//",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "160.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "CEMENT Kn .BLK-#S",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "KF/",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "240.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "hX+",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "HSS TWIST DRILL.* #S",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "KH/",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "500.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "HBS: TWIST  DRILL*#S",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "KHi?/\"",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "500.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "X'",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "CKI--/",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "400.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "ftem(s)Qty(s)",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "TotAd IncL ,GST@X RM",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "1590.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "QST :@",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.67
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.69
+}

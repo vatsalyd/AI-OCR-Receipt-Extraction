@@ -1,0 +1,72 @@
+{
+  "filename": "X51005337872.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Rxk <",
+    "confidence": 0.23,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "08/03/2018",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "31.42",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALAN SS/DAMANSARA JAYA,PJ",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "47400.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "8169.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "SMALL' 'bcT PORK",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "1200.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "TEAH HOT)B) JASMINE GREEN",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "460.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "{RO) ROAST PORK ROAST CHICKENRICE",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "11.90",
+        "confidence": 0.74
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.76
+}

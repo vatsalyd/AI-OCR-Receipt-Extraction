@@ -1,0 +1,112 @@
+{
+  "filename": "X51005433492.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Aozo &",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "41824.00",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LNHAKZA NTERNATIQIVALSPNBYO",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "41824.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "\"Jaie Tarpoi iasan Pemndustian'",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "Fampor e Yoo Ucvpi ICE Babru;iohor",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "'#E",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "86.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Hoo=- ork",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "'ToiaC mountys}",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "2.20",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "@S",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "0.48",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "iedlotal",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "58.20",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "PRGSL@",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "46.00",
+        "confidence": 0.39
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.26
+}

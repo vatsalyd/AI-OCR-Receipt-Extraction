@@ -1,0 +1,72 @@
+{
+  "filename": "X51005719864.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "FUN N CHEER (MALURD",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "05/01/2018",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "2.00",
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LotJALAN/",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "370.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "ADD: CSTOm",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "4.69",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "CASE",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "5000.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "CRANGE",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "20.20",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "SR =",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "1.69",
+        "confidence": 0.59
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.65
+}

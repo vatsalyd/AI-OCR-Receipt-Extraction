@@ -1,0 +1,142 @@
+{
+  "filename": "8.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ceguce GZAZE",
+    "confidence": 0.16,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "594.00",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "zzr",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "X: Member;iiepEastE",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "23699.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "'FS DICEREAIE",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "6319.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "JACKORGSALSA",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "2.98",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "E E;,'CV; \"GRAREEco; HALR: egg; ToMAvo 'PaN;-EE",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "6.29",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "CheckuMember Frntd: t",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "89.13",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "BA;;JaX",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "51.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "oEQEi {",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "173.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "OFatNeme: . PEPPER",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "14.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Tnanpayoi",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "'ieaCome Aaan",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "56.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "IhgeTrm?t Trn:OP;T",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.25
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.36
+}

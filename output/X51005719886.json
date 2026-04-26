@@ -1,0 +1,102 @@
+{
+  "filename": "X51005719886.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "A:",
+    "confidence": 0.19,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "05/01/2018",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "28.70",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LRG PERUSAHAAN",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "22.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "'SALTED F.RICE",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "8.50",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "EFRIED EGG",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "1.80",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "NAST; LEMAK DRUMSi CA",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "soya; CINCAU",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "430.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "LARGE / ICE TEA`",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "4.30",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "nC &x  GST",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "1.62",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "//+-R",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.61
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.67
+}

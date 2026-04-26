@@ -1,0 +1,132 @@
+{
+  "filename": "X51005447853.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "39 SPEED MART S/# {519537'X}",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "5.00",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot F,F.'JALAH ANaSA",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "2811.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "KLAnG ;  SCLANGOR",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "41150.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "TRILLIWH SC BESI",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "1317.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "Invo#cc: Nd//",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "70270.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "' YOxCcHN Lokam  MNDRH RMbz",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "@X RM\"",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "12.50",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "YONGCHI' Lokam HndRN # RH: D",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "X PK",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "15.80",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "TaSH {t",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "15084.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "Ciange  R",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "850.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "= ax\"",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.32
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.27
+}

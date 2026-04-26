@@ -1,0 +1,142 @@
+{
+  "filename": "9.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "WigGo",
+    "confidence": 0.4,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09/08/14",
+    "confidence": 0.64,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "121.92",
+    "confidence": 0.57,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "GtorTho ##nerlueh+ Lum Rrlee -Etynh",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "3762.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "//",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "11476.24",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "ficsnt dten DRC+ER",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "PICST EBsjecitp 'GpINS'FS",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "2.56",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "@U",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "WiNcO PORK # # GOOLEs FRNK \"",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "\"KRFT . Eee Ez",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "92.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "RGGTE EaesH Zo",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "43.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "TE Links _ MILd TOFRousE -' |",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "78.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "HUNts Manxick",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "164.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Ic ~SUNBEZN BuNs FopachiekDM PNAPL_CHNY ~MTIFS",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "96.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "IOIAL",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "121.92",
+        "confidence": 0.42
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.35
+}

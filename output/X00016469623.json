@@ -1,0 +1,172 @@
+{
+  "filename": "X00016469623.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "88067.00",
+    "confidence": 0.21,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "HR () SoN @LID",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "(T '|./FB JalAM KPB",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "105.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "SERI KEHBANOAI _ SELANGOR",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "Was /",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "%f",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "HA-^",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Wdacm| MOQ",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "2572.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "MAts",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "KLEEMO AJAIB:g: SERAi. WANYI",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "900.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "NDoo",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "<XAv",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "MANDKERCHIEE#PCS",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "JPIIFH:I]- '/\"",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "450.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "eklaNuliQ",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "ISIloaR",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "2902.00",
+        "confidence": 0.35
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.44
+}

@@ -1,0 +1,122 @@
+{
+  "filename": "X51005712017.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "18/03/2018",
+    "confidence": 0.63,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "1110.00",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-M)",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "65351.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "Leve] *Bangunan -Damansara Uptown",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "McDonald's Rawang DT(#)",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "188.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Te] No",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "1968.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "HFY Side",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "ORD #~REG #-*//",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "L: McChicken",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "1110.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Sma] Cone:`",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "Takelut Tota]- ( inc] GST",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "Guest  Relations Center",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "1300.00",
+        "confidence": 0.6
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.66
+}

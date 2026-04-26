@@ -1,0 +1,102 @@
+{
+  "filename": "X51005268400.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "REStORAN HASSANBTSURO",
+    "confidence": 0.23,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "5.00",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NqaVAN sfmagriIA",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "211.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "~() SEj@ MAMa@",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "170.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "SEYNGR",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "{ATB) (iG`",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "7532.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "@W",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "gowmigbsw @",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Uank Youcomjdqild}",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": ") ZKI?m",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.33
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.22
+}

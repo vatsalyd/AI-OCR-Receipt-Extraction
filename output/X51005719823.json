@@ -1,0 +1,132 @@
+{
+  "filename": "X51005719823.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SIMPLIFIED TAX INVOICE",
+    "confidence": 0.53,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "44.94",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ND,\"JALAN/",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "KEfoNG_Kuala LUHPUR",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "52100.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "TEL:-*FAX:-'Q",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "848.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "RECEIFT # CDATE:[/",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "QQZ",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "FEBRICOL RXX",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "TQTAL  Quantity",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "14.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Ersnae",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Sed",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Q@D",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "2401.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "ThX TQTAL",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "1.26",
+        "confidence": 0.57
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.46
+}

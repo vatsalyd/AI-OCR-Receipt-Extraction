@@ -1,0 +1,122 @@
+{
+  "filename": "X51005715451.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "POPULAR   BOok",
+    "confidence": 0.42,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "06/02/18",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "14.64",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(&NcSW )",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "13824.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "@  Kazi F t   Lsrpur Malusia",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "5600.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "pR#otit",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "LXL i m:~",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "\"@opk  PEER *EI] ~WS \"",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "76.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "PB* FX   (CING  ji,MTCII (. '",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "Tofal RM",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "14.85",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "T @%;'",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "683.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "~rtK+k\"",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "84.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "'ChANK 'Yol JLASH;  GoMls  AATN",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.25
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.34
+}

@@ -1,0 +1,102 @@
+{
+  "filename": "X51005676537.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 18 o|*0n#",
+    "confidence": 0.48,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "03/01/2018",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "94.34",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No. CSODate://",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "9010.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "4.24",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "i:)lal Sales ( Excliding GST)",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "5.34",
+        "confidence": 0.87
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.82
+}

@@ -1,0 +1,192 @@
+{
+  "filename": "X51005200938.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Aoxoks\"",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "6.10",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO.SJALAN PERMAS %",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "BANDARARU FERMAS JAYA",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "JOHOR BRKRU",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "81760.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "TeL-FAX",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "3793.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "GST NO:'b",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "SR:\"PROWESS HDUTY SILICONE GUNG-Dz",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "11.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "SR: XTRASEAL RTV ACETIC SILICONE-Ga",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "210.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "G{e.C",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "R: CENTRAL PUNTH SETPCS -\",',/\"",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "GBC",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "50.80",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "SR,\" MARKSMAN FIPE WRENCH",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "GhC",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "SR: PVC WRE TAPE #PCXYD",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Totqiy; \"c",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "706.10",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "Roundlng IRM}",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "0.02",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Towal",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "637.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "GOODSOLD ARE NOT RETURNABLE",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.72
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.55
+}

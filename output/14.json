@@ -1,0 +1,132 @@
+{
+  "filename": "14.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "See back ofregeipt for Your\" chaince",
+    "confidence": 0.37,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "05/04/11",
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "6.60",
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "to win S",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "82.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "hanagee GhricKopyinG qoi",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Coelans CrossilG",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "555.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Sl#\"?#TBR; jo TR",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "88.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "Equaie K{NaRiF",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "EIN REEEARE",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "AcCqunt%",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "888.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "TERMINAL SCO[qCia",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "33.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "TC",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "368.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "//",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "9.65",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Store 'ecejpts Idn'our' Fhone Hlalnart",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.57
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.43
+}

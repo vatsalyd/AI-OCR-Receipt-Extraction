@@ -1,0 +1,92 @@
+{
+  "filename": "X51005675104.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 | 8",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "25/01/2018",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "90.80",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALANAIR PANAS",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No: CSOOODate://",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "190.80",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "MM/B PLYWOOD",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.9
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.87
+}

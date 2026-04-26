@@ -1,0 +1,142 @@
+{
+  "filename": "X00016469620.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.56,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12-01-19",
+    "confidence": 0.59,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "69358.10",
+    "confidence": 0.23,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "HR[Y Co REG/-Xuxoobhd",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "928.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Lot-B; Kawasan-PeriNousteian EALAKONG JALAN KPB",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "'SERI MR DIY TESCQ eEgco dEreas}; SELANGOR",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "SHigrgg Bonro*ScM BoBMa",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "25.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "ATR PRESSURE  SPRAYERX-;X;L'",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "19.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Hcoz",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "HA-zA",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": ") BOPP TAPE PoozK-Tooh GLEAR ' '',. {",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "FZ-;'",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "'@.; {",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "88.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "Jotal RH",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "3392.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "OPERATOR--TRaiREzhCa sFKo?'\" SHQZKog: {T:RQ",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "27830.00",
+        "confidence": 0.44
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.41
+}

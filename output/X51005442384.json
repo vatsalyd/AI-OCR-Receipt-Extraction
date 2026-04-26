@@ -1,0 +1,112 @@
+{
+  "filename": "X51005442384.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Aozpz)",
+    "confidence": 0.04,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.5,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "UNIHAIIKA INTERNATIQNAL '{gmmar: 'SDNBHD",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "41826.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "JalgnTsmpoie/KaruzanPeiiusilian",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "JampdiJohqy Bahry Johor",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "81260.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Jnvolce #Ri",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "324.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "SRoODCoOdOT' Chicken",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "srxjoniodonodoo:, 'Vege",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "\"QST @",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "69150.46",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "Nel Tolai Sa.'",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "R*GSI",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "0.46",
+        "confidence": 0.48
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.32
+}

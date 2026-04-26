@@ -1,0 +1,112 @@
+{
+  "filename": "X51005230621.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SinLuaniaiap Swkbx0;",
+    "confidence": 0.01,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "6023.00",
+    "confidence": 0.38,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LaTALARiF",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "LaTJALANIPOH",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "KC BATu,;ULU:YAMLAMA'",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "BTG KALI; SELANGOR",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "4400.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "Involce Np: kpg",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "393.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "Date:/",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "2013.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "GARDEN",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "6023.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "~ooopG",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "Vta Sal EnunyGt",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.21
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.31
+}

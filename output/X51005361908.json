@@ -1,0 +1,92 @@
+{
+  "filename": "X51005361908.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TEQ HENG SILATuunery & Buoks",
+    "confidence": 0.19,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "15/03/2018",
+    "confidence": 0.57,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "120.00",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(pj-M}",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "637.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "No.TALA LUESARiBATANG BERIU",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "45600.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "2401.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "Receipe Noe CS/Date ;//",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "ARTLINEO",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "SCB-TQ TAL; (EX)",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "120.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "TOTAK",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "12000.00",
+        "confidence": 0.5
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.52
+}

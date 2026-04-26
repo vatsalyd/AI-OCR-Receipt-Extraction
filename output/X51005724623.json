@@ -1,0 +1,122 @@
+{
+  "filename": "X51005724623.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "(xYy Ojis",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "295.00",
+    "confidence": 0.99,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "K)",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "185.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "LOrJAI AN BANTING",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "276.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "QO JALAN AMAN",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "TAMAN DESA",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "USER Time; +",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "58.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "ISR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "174.90",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "137.80",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal Qty",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "372.70",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "17.70",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "GOODS SOLD ARE NOT RETURNABLE;'NJK",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.41
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.74
+}

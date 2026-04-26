@@ -1,0 +1,112 @@
+{
+  "filename": "X00016469622.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "tan woon yann:",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "81100.00",
+    "confidence": 0.16,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(mo)z",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "61.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "NO:#JALAN DEDAP",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "JOHQRBAHRU",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "81100.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "ELEGANT SCT] TR BAG",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Toalaly",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "51.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "'Ratinding A",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "0.01",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "Jatal Salox-unclustxz ol GST}",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "8090.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "SR*QQ",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "91.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "'KIItaIs CGOOds SOLDARE NQT REFUNQAEIE QNLY",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.45
+}

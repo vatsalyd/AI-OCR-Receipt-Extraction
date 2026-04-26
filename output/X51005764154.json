@@ -1,0 +1,152 @@
+{
+  "filename": "X51005764154.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Ko S&",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "7.00",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO ,-G < GAOUND FLuor; JALAN 'DINAR",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "SFKU;SFIAT 'ALAM. SELANGOFI",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "40150.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "TEL-FAX",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "2378.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "INV: No: *Qts(s) >",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "Date--Z' [A",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "CAYSTAL: CATERING FOIL [.TEKG YSOX\"",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "f XSR",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "3500.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "EcPP: PLATE (SOPCS)",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "62.50",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "ECPP PLATE(SOOPCS) CTN",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "GST (E) M",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "1.63",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "SR (@ B)",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "1163.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Thank 'Yoj i^",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.31
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.53
+}

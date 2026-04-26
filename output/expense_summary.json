@@ -1,0 +1,1647 @@
+{
+  "summary_generated_at": "2026-04-26T11:46:12.774504",
+  "total_receipts_processed": 371,
+  "successful_extractions": 371,
+  "failed_extractions": 0,
+  "total_spend": 7121549.68,
+  "receipts_with_valid_total": 371,
+  "total_items_extracted": 4031,
+  "low_confidence_fields_count": 691,
+  "per_store_breakdown": {
+    "tan woon yann": {
+      "total_spend": 257163.1,
+      "receipt_count": 4,
+      "average_per_receipt": 64290.78
+    },
+    "LICTEOoi@NLDV SD D": {
+      "total_spend": 166059.64,
+      "receipt_count": 2,
+      "average_per_receipt": 83029.82
+    },
+    "KEDAI PAPAN YEW CHUAN": {
+      "total_spend": 106936.06,
+      "receipt_count": 7,
+      "average_per_receipt": 15276.58
+    },
+    "LGHTRO@MGALLDRY SDN WBHD": {
+      "total_spend": 103748.0,
+      "receipt_count": 2,
+      "average_per_receipt": 51874.0
+    },
+    "ji7h 2": {
+      "total_spend": 96811.0,
+      "receipt_count": 1,
+      "average_per_receipt": 96811.0
+    },
+    "IKANO. HANDEL . SDN BHD": {
+      "total_spend": 95837.0,
+      "receipt_count": 1,
+      "average_per_receipt": 95837.0
+    },
+    "BwDin": {
+      "total_spend": 95400.0,
+      "receipt_count": 1,
+      "average_per_receipt": 95400.0
+    },
+    "WBBE": {
+      "total_spend": 94135.0,
+      "receipt_count": 1,
+      "average_per_receipt": 94135.0
+    },
+    "{SEEO GORESD @NE;": {
+      "total_spend": 93104.0,
+      "receipt_count": 1,
+      "average_per_receipt": 93104.0
+    },
+    "POPULAR ' BOOK": {
+      "total_spend": 92992.0,
+      "receipt_count": 1,
+      "average_per_receipt": 92992.0
+    },
+    "iKRE @ziavs: () son eHD)": {
+      "total_spend": 90188.0,
+      "receipt_count": 1,
+      "average_per_receipt": 90188.0
+    },
+    "@IGMROOMGNLDRV SD BD": {
+      "total_spend": 89380.0,
+      "receipt_count": 1,
+      "average_per_receipt": 89380.0
+    },
+    "GOLENHKEYMAKER": {
+      "total_spend": 89100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 89100.0
+    },
+    "vazuvoicg": {
+      "total_spend": 88720.0,
+      "receipt_count": 1,
+      "average_per_receipt": 88720.0
+    },
+    "Jwahifl@rist S@NCHD": {
+      "total_spend": 87420.0,
+      "receipt_count": 1,
+      "average_per_receipt": 87420.0
+    },
+    "JUAWEDDNGS(86631ou)}": {
+      "total_spend": 86631.0,
+      "receipt_count": 1,
+      "average_per_receipt": 86631.0
+    },
+    "MR , D,I, Y(M)SDN' BHD": {
+      "total_spend": 86067.0,
+      "receipt_count": 1,
+      "average_per_receipt": 86067.0
+    },
+    "IRH I (EsoneH": {
+      "total_spend": 86067.0,
+      "receipt_count": 1,
+      "average_per_receipt": 86067.0
+    },
+    "@Bondbrouher3hardwarr": {
+      "total_spend": 85428.0,
+      "receipt_count": 1,
+      "average_per_receipt": 85428.0
+    },
+    "PERNIAGAANZHENG Hui": {
+      "total_spend": 85288.0,
+      "receipt_count": 1,
+      "average_per_receipt": 85288.0
+    },
+    "SYARIATAERNA@An@WKEB": {
+      "total_spend": 84400.0,
+      "receipt_count": 1,
+      "average_per_receipt": 84400.0
+    },
+    "Resjiurawi slti3 t\"": {
+      "total_spend": 84300.0,
+      "receipt_count": 1,
+      "average_per_receipt": 84300.0
+    },
+    "HLenc25 00ew(126928h": {
+      "total_spend": 83193.0,
+      "receipt_count": 1,
+      "average_per_receipt": 83193.0
+    },
+    "WHOLE FOODS": {
+      "total_spend": 82828.0,
+      "receipt_count": 1,
+      "average_per_receipt": 82828.0
+    },
+    "KKatSoN€URNSHINGSDNHD": {
+      "total_spend": 82079.0,
+      "receipt_count": 1,
+      "average_per_receipt": 82079.0
+    },
+    "CONIENTO (J0761170-": {
+      "total_spend": 81750.0,
+      "receipt_count": 1,
+      "average_per_receipt": 81750.0
+    },
+    "SYIRIATIRERNAGNNKGWKEB": {
+      "total_spend": 81409.0,
+      "receipt_count": 1,
+      "average_per_receipt": 81409.0
+    },
+    "Aoza88": {
+      "total_spend": 81200.0,
+      "receipt_count": 1,
+      "average_per_receipt": 81200.0
+    },
+    "tan woon yann:": {
+      "total_spend": 81100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 81100.0
+    },
+    "TalS#C": {
+      "total_spend": 81100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 81100.0
+    },
+    "Ab2o64": {
+      "total_spend": 81100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 81100.0
+    },
+    "tan chay yee_": {
+      "total_spend": 80700.0,
+      "receipt_count": 1,
+      "average_per_receipt": 80700.0
+    },
+    "MRo (cC) SONi eHd)": {
+      "total_spend": 80360.0,
+      "receipt_count": 1,
+      "average_per_receipt": 80360.0
+    },
+    "ADVANGOC@MRAN": {
+      "total_spend": 79100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 79100.0
+    },
+    "{Kenhhhndel sdnteld};": {
+      "total_spend": 78820.0,
+      "receipt_count": 1,
+      "average_per_receipt": 78820.0
+    },
+    "WAL*MART": {
+      "total_spend": 78042.0,
+      "receipt_count": 1,
+      "average_per_receipt": 78042.0
+    },
+    "KING'$ CONFECTIONERY 8/B 'Z77500-V (KSB)": {
+      "total_spend": 77777.0,
+      "receipt_count": 1,
+      "average_per_receipt": 77777.0
+    },
+    "TRADER JOE'$": {
+      "total_spend": 76938.0,
+      "receipt_count": 1,
+      "average_per_receipt": 76938.0
+    },
+    "NADEJE PRESTIGE SDN BHD": {
+      "total_spend": 74020.0,
+      "receipt_count": 1,
+      "average_per_receipt": 74020.0
+    },
+    "'AEON co; \"(H) hd (126926-H) -": {
+      "total_spend": 73600.0,
+      "receipt_count": 1,
+      "average_per_receipt": 73600.0
+    },
+    "98; @7EE0 Mert; Si@ 49495372x)4": {
+      "total_spend": 70503.0,
+      "receipt_count": 1,
+      "average_per_receipt": 70503.0
+    },
+    "2igo30zc": {
+      "total_spend": 67474.0,
+      "receipt_count": 1,
+      "average_per_receipt": 67474.0
+    },
+    "Segi Cash 8 Carry Sdn, Bhd/31704I-W)": {
+      "total_spend": 67399.0,
+      "receipt_count": 1,
+      "average_per_receipt": 67399.0
+    },
+    "SURER' SZVEN: CASH &.CARRY  SDH  BHD'": {
+      "total_spend": 65350.0,
+      "receipt_count": 1,
+      "average_per_receipt": 65350.0
+    },
+    "8z @02": {
+      "total_spend": 65222.0,
+      "receipt_count": 1,
+      "average_per_receipt": 65222.0
+    },
+    "@ woio ()SOW @HD": {
+      "total_spend": 63285.0,
+      "receipt_count": 1,
+      "average_per_receipt": 63285.0
+    },
+    "UNIHAKKA INTERNATIONAL.SON BHD": {
+      "total_spend": 63113.0,
+      "receipt_count": 1,
+      "average_per_receipt": 63113.0
+    },
+    "Chopjewlnn": {
+      "total_spend": 62332.0,
+      "receipt_count": 1,
+      "average_per_receipt": 62332.0
+    },
+    "@wJs @son@d": {
+      "total_spend": 62250.0,
+      "receipt_count": 1,
+      "average_per_receipt": 62250.0
+    },
+    "For Stcdd Leos sc3 Fuele": {
+      "total_spend": 61558.0,
+      "receipt_count": 1,
+      "average_per_receipt": 61558.0
+    },
+    "BEYOND BROTHERS HARDWARE": {
+      "total_spend": 59943.0,
+      "receipt_count": 1,
+      "average_per_receipt": 59943.0
+    },
+    "' (MRs @ez1 '{SoN @HD": {
+      "total_spend": 59202.8,
+      "receipt_count": 1,
+      "average_per_receipt": 59202.8
+    },
+    "Bi8oz01z": {
+      "total_spend": 57082.0,
+      "receipt_count": 1,
+      "average_per_receipt": 57082.0
+    },
+    "KON KWA HARDWARE TRADING": {
+      "total_spend": 56377.0,
+      "receipt_count": 2,
+      "average_per_receipt": 28188.5
+    },
+    "DolLAR Tree": {
+      "total_spend": 56252.0,
+      "receipt_count": 1,
+      "average_per_receipt": 56252.0
+    },
+    "POPOLAr BOOK": {
+      "total_spend": 56000.0,
+      "receipt_count": 1,
+      "average_per_receipt": 56000.0
+    },
+    "AEON CO, (M) BHD  (126926-H)": {
+      "total_spend": 55100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 55100.0
+    },
+    "HENG KEB DELIGHTS BAK KTJT TEH": {
+      "total_spend": 52100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 52100.0
+    },
+    "Yam Fresh": {
+      "total_spend": 52100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 52100.0
+    },
+    "@WABunewaHr9": {
+      "total_spend": 51910.0,
+      "receipt_count": 1,
+      "average_per_receipt": 51910.0
+    },
+    "@e3o4": {
+      "total_spend": 51385.0,
+      "receipt_count": 1,
+      "average_per_receipt": 51385.0
+    },
+    "SECURE PARKING_": {
+      "total_spend": 51200.0,
+      "receipt_count": 1,
+      "average_per_receipt": 51200.0
+    },
+    "KOh SENG HARDWARE": {
+      "total_spend": 51200.0,
+      "receipt_count": 1,
+      "average_per_receipt": 51200.0
+    },
+    "Nando": {
+      "total_spend": 50480.0,
+      "receipt_count": 1,
+      "average_per_receipt": 50480.0
+    },
+    "a EUTEREREEawBuD:": {
+      "total_spend": 50424.0,
+      "receipt_count": 1,
+      "average_per_receipt": 50424.0
+    },
+    "RESTORAN WAN SHENG": {
+      "total_spend": 49192.1,
+      "receipt_count": 10,
+      "average_per_receipt": 4919.21
+    },
+    "Fietz": {
+      "total_spend": 47810.0,
+      "receipt_count": 1,
+      "average_per_receipt": 47810.0
+    },
+    "LIAN CHi PU TIAN VEGETARIAN": {
+      "total_spend": 47400.0,
+      "receipt_count": 1,
+      "average_per_receipt": 47400.0
+    },
+    "Gil L:": {
+      "total_spend": 47301.0,
+      "receipt_count": 1,
+      "average_per_receipt": 47301.0
+    },
+    "TS TQOLS Eardnate FAcbIPiT Sr *": {
+      "total_spend": 47160.0,
+      "receipt_count": 1,
+      "average_per_receipt": 47160.0
+    },
+    "tan chay: yee": {
+      "total_spend": 47000.0,
+      "receipt_count": 1,
+      "average_per_receipt": 47000.0
+    },
+    "Gtve 'Hhunkls oteegback780R35y823*alranp": {
+      "total_spend": 46949.66,
+      "receipt_count": 1,
+      "average_per_receipt": 46949.66
+    },
+    "3 [ 8 (2 012": {
+      "total_spend": 46534.0,
+      "receipt_count": 1,
+      "average_per_receipt": 46534.0
+    },
+    "'SUPER SEVEN CASH & 'CARR SDN BHD": {
+      "total_spend": 46212.0,
+      "receipt_count": 1,
+      "average_per_receipt": 46212.0
+    },
+    "'UMCBL": {
+      "total_spend": 46122.0,
+      "receipt_count": 1,
+      "average_per_receipt": 46122.0
+    },
+    "NpReoC3M21.ov": {
+      "total_spend": 45824.0,
+      "receipt_count": 1,
+      "average_per_receipt": 45824.0
+    },
+    "'MR D;I Y SDN' BHD": {
+      "total_spend": 43300.0,
+      "receipt_count": 1,
+      "average_per_receipt": 43300.0
+    },
+    "MR , D.I,y. SDN BHD": {
+      "total_spend": 43300.0,
+      "receipt_count": 1,
+      "average_per_receipt": 43300.0
+    },
+    "MR; vD:AY SDN < BHD": {
+      "total_spend": 43300.0,
+      "receipt_count": 1,
+      "average_per_receipt": 43300.0
+    },
+    "MR ; I;Y (KUCHAI ) SDN  BHD": {
+      "total_spend": 43300.0,
+      "receipt_count": 1,
+      "average_per_receipt": 43300.0
+    },
+    "RESTORAN IBRAHIN MAJU SB_": {
+      "total_spend": 43000.0,
+      "receipt_count": 1,
+      "average_per_receipt": 43000.0
+    },
+    "PEIROXI BKTe; LARNJAN \"SB": {
+      "total_spend": 42000.0,
+      "receipt_count": 1,
+      "average_per_receipt": 42000.0
+    },
+    "Aozo &": {
+      "total_spend": 41824.0,
+      "receipt_count": 1,
+      "average_per_receipt": 41824.0
+    },
+    "Exafdia} Hzalte;fek Rzzxty &ah Eha": {
+      "total_spend": 41736.0,
+      "receipt_count": 1,
+      "average_per_receipt": 41736.0
+    },
+    "0o3[ezlrowarea_": {
+      "total_spend": 41556.0,
+      "receipt_count": 2,
+      "average_per_receipt": 20778.0
+    },
+    "@ashgaa": {
+      "total_spend": 40970.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40970.0
+    },
+    "um": {
+      "total_spend": 40400.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40400.0
+    },
+    "SAA 82m WrawILG , @o": {
+      "total_spend": 40220.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40220.0
+    },
+    "BILLION SIX ENTERPRISE": {
+      "total_spend": 40150.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40150.0
+    },
+    "MUw HENG ELECTRICAL @": {
+      "total_spend": 40150.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40150.0
+    },
+    "SWC ENTERFRISE SDN EHD": {
+      "total_spend": 40150.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40150.0
+    },
+    "SUPER SEVEN C4SH & CARRY SDN BHD": {
+      "total_spend": 40150.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40150.0
+    },
+    "HyMydin Subang Bestari 2300": {
+      "total_spend": 40116.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40116.0
+    },
+    "KEAIBUWUNEWATHERS;": {
+      "total_spend": 32148.0,
+      "receipt_count": 1,
+      "average_per_receipt": 32148.0
+    },
+    "#ho + 640": {
+      "total_spend": 31002.0,
+      "receipt_count": 1,
+      "average_per_receipt": 31002.0
+    },
+    "BERED (SP) SDH_ BHD_": {
+      "total_spend": 30870.0,
+      "receipt_count": 1,
+      "average_per_receipt": 30870.0
+    },
+    "megJcho9g": {
+      "total_spend": 28355.0,
+      "receipt_count": 1,
+      "average_per_receipt": 28355.0
+    },
+    "2ued3o4": {
+      "total_spend": 28350.0,
+      "receipt_count": 1,
+      "average_per_receipt": 28350.0
+    },
+    "WAL MART": {
+      "total_spend": 26915.0,
+      "receipt_count": 1,
+      "average_per_receipt": 26915.0
+    },
+    "Gmar": {
+      "total_spend": 25032.0,
+      "receipt_count": 1,
+      "average_per_receipt": 25032.0
+    },
+    "'(AsoElecuricalwadiGGDnEHD": {
+      "total_spend": 24805.0,
+      "receipt_count": 1,
+      "average_per_receipt": 24805.0
+    },
+    "85 NHALALRKPB": {
+      "total_spend": 24420.0,
+      "receipt_count": 1,
+      "average_per_receipt": 24420.0
+    },
+    "(@oiic @ BD) 2e924)": {
+      "total_spend": 23661.0,
+      "receipt_count": 1,
+      "average_per_receipt": 23661.0
+    },
+    "HCowa@nCSDNehd jote": {
+      "total_spend": 20875.0,
+      "receipt_count": 1,
+      "average_per_receipt": 20875.0
+    },
+    "Cashsala": {
+      "total_spend": 19991.0,
+      "receipt_count": 1,
+      "average_per_receipt": 19991.0
+    },
+    "tan \"chay: yee_ 774 Trc_4": {
+      "total_spend": 19306.0,
+      "receipt_count": 1,
+      "average_per_receipt": 19306.0
+    },
+    "SPEED MAPT S/8 (519537-X)": {
+      "total_spend": 18348.0,
+      "receipt_count": 1,
+      "average_per_receipt": 18348.0
+    },
+    "AMBo , @o keg ((KUCHAio)l SDN@HD:": {
+      "total_spend": 16800.0,
+      "receipt_count": 1,
+      "average_per_receipt": 16800.0
+    },
+    "Ahaestaoo\" EanGacWiocouei": {
+      "total_spend": 15483.0,
+      "receipt_count": 1,
+      "average_per_receipt": 15483.0
+    },
+    "ADVANCOC@MPAN": {
+      "total_spend": 15260.0,
+      "receipt_count": 1,
+      "average_per_receipt": 15260.0
+    },
+    "ASIAMART": {
+      "total_spend": 15251.0,
+      "receipt_count": 1,
+      "average_per_receipt": 15251.0
+    },
+    "Segi Cash & Carry Sdn. Bhd: (317041-H)": {
+      "total_spend": 14509.0,
+      "receipt_count": 1,
+      "average_per_receipt": 14509.0
+    },
+    "SOJAkIS `": {
+      "total_spend": 13651.0,
+      "receipt_count": 1,
+      "average_per_receipt": 13651.0
+    },
+    "*363 Xv": {
+      "total_spend": 12720.0,
+      "receipt_count": 1,
+      "average_per_receipt": 12720.0
+    },
+    "Il HerCiNARE TRADine": {
+      "total_spend": 12017.0,
+      "receipt_count": 1,
+      "average_per_receipt": 12017.0
+    },
+    "1316: nwiojl": {
+      "total_spend": 11955.0,
+      "receipt_count": 1,
+      "average_per_receipt": 11955.0
+    },
+    "SYARIKAT PERNIAGAAN GIN KEE": {
+      "total_spend": 11938.71,
+      "receipt_count": 9,
+      "average_per_receipt": 1326.52
+    },
+    "IWWWMRt sr3 WuDa": {
+      "total_spend": 10809.0,
+      "receipt_count": 1,
+      "average_per_receipt": 10809.0
+    },
+    "Zen and coffee 28 S/8": {
+      "total_spend": 10500.0,
+      "receipt_count": 1,
+      "average_per_receipt": 10500.0
+    },
+    "19, kANdicRAFT JALAN & KANCIL , TAIL Oring": {
+      "total_spend": 10200.0,
+      "receipt_count": 1,
+      "average_per_receipt": 10200.0
+    },
+    "Kl Vkgalbi Sharis": {
+      "total_spend": 10100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 10100.0
+    },
+    "en)": {
+      "total_spend": 9839.0,
+      "receipt_count": 1,
+      "average_per_receipt": 9839.0
+    },
+    "3 L8 0 €": {
+      "total_spend": 9487.0,
+      "receipt_count": 1,
+      "average_per_receipt": 9487.0
+    },
+    "Aozji9": {
+      "total_spend": 8660.0,
+      "receipt_count": 1,
+      "average_per_receipt": 8660.0
+    },
+    "~Alvekiyotesdbees] PBS5WCF": {
+      "total_spend": 8429.0,
+      "receipt_count": 1,
+      "average_per_receipt": 8429.0
+    },
+    "TshpowerurdWArz": {
+      "total_spend": 8400.0,
+      "receipt_count": 1,
+      "average_per_receipt": 8400.0
+    },
+    "Aozosz": {
+      "total_spend": 8220.0,
+      "receipt_count": 1,
+      "average_per_receipt": 8220.0
+    },
+    "Dollan TnEE StorEs;, INc;,": {
+      "total_spend": 8204.0,
+      "receipt_count": 1,
+      "average_per_receipt": 8204.0
+    },
+    "BLC": {
+      "total_spend": 7801.0,
+      "receipt_count": 2,
+      "average_per_receipt": 3900.5
+    },
+    "#lvok' youl:\" oucedbesk780j37-8Yampl6 habr .Con": {
+      "total_spend": 7563.0,
+      "receipt_count": 1,
+      "average_per_receipt": 7563.0
+    },
+    "0 WV3": {
+      "total_spend": 7272.0,
+      "receipt_count": 1,
+      "average_per_receipt": 7272.0
+    },
+    "Walmart": {
+      "total_spend": 7193.0,
+      "receipt_count": 1,
+      "average_per_receipt": 7193.0
+    },
+    "YonG Taty HARDWABE TRADING": {
+      "total_spend": 7105.88,
+      "receipt_count": 1,
+      "average_per_receipt": 7105.88
+    },
+    "STAR GROCER SDN BHD (1171881-W)": {
+      "total_spend": 6617.0,
+      "receipt_count": 1,
+      "average_per_receipt": 6617.0
+    },
+    "FJoaz Wz #": {
+      "total_spend": 6074.0,
+      "receipt_count": 1,
+      "average_per_receipt": 6074.0
+    },
+    "SinLuaniaiap Swkbx0;": {
+      "total_spend": 6023.0,
+      "receipt_count": 1,
+      "average_per_receipt": 6023.0
+    },
+    "ID\" #4: '\"1 ISldyeKch>": {
+      "total_spend": 5995.0,
+      "receipt_count": 1,
+      "average_per_receipt": 5995.0
+    },
+    "UNIHAKKA INTERNATIONAL SDNBfD": {
+      "total_spend": 5920.0,
+      "receipt_count": 1,
+      "average_per_receipt": 5920.0
+    },
+    "COMPANY": {
+      "total_spend": 5500.0,
+      "receipt_count": 1,
+      "average_per_receipt": 5500.0
+    },
+    "#pzpsv": {
+      "total_spend": 5048.0,
+      "receipt_count": 1,
+      "average_per_receipt": 5048.0
+    },
+    "97 SPEED HART S/9 (519537-X):": {
+      "total_spend": 4534.0,
+      "receipt_count": 1,
+      "average_per_receipt": 4534.0
+    },
+    "3 |,8 0 6. 017": {
+      "total_spend": 4473.0,
+      "receipt_count": 1,
+      "average_per_receipt": 4473.0
+    },
+    "TAX INVQICE": {
+      "total_spend": 4195.0,
+      "receipt_count": 1,
+      "average_per_receipt": 4195.0
+    },
+    "FV' MNLMARI": {
+      "total_spend": 4045.0,
+      "receipt_count": 1,
+      "average_per_receipt": 4045.0
+    },
+    "3 186 / 0 'I3": {
+      "total_spend": 3975.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3975.0
+    },
+    "MR:   D,I,y. (KUCHA i) SDN  BHD": {
+      "total_spend": 3780.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3780.0
+    },
+    "0 A4+2 ti {AAm#X 77o3- eA# 4 6a 6'743778e 77\"0 Wro_cgS": {
+      "total_spend": 3710.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3710.0
+    },
+    "3 | 8 01 pi6": {
+      "total_spend": 3604.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3604.0
+    },
+    "8000@2 @Wu W eunbi": {
+      "total_spend": 3584.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3584.0
+    },
+    "EVERGREEN LicxT SoN BhD": {
+      "total_spend": 3462.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3462.0
+    },
+    "SUSHI   MENTAI PANDAN: INDAH": {
+      "total_spend": 3100.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3100.0
+    },
+    "F&P PHARMACY": {
+      "total_spend": 3068.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3068.0
+    },
+    "Te hng stamdmerk & Emdks": {
+      "total_spend": 2600.0,
+      "receipt_count": 1,
+      "average_per_receipt": 2600.0
+    },
+    "TEQ HENG STATIQNERK % BQDKS": {
+      "total_spend": 2580.0,
+      "receipt_count": 1,
+      "average_per_receipt": 2580.0
+    },
+    "Gerbang Alaf Restaurants Sdn Bhd": {
+      "total_spend": 2410.0,
+      "receipt_count": 3,
+      "average_per_receipt": 803.33
+    },
+    "Salon Du Chocolat": {
+      "total_spend": 2380.0,
+      "receipt_count": 1,
+      "average_per_receipt": 2380.0
+    },
+    "SUPER': SEVEN CASH & CARRY SDN 'BHD": {
+      "total_spend": 1829.0,
+      "receipt_count": 1,
+      "average_per_receipt": 1829.0
+    },
+    "VWVOPAC MARKETING SDN BHD' (1070687-M)": {
+      "total_spend": 1775.0,
+      "receipt_count": 1,
+      "average_per_receipt": 1775.0
+    },
+    "MOMI & TOY'S 83+0i ~7": {
+      "total_spend": 1760.0,
+      "receipt_count": 1,
+      "average_per_receipt": 1760.0
+    },
+    "TEDHHENG STATIdNErY & Bddks": {
+      "total_spend": 1698.0,
+      "receipt_count": 1,
+      "average_per_receipt": 1698.0
+    },
+    "@SOEouricatdiGGdneHD": {
+      "total_spend": 1535.0,
+      "receipt_count": 1,
+      "average_per_receipt": 1535.0
+    },
+    "99 SFEED HART S/B {519537-%)": {
+      "total_spend": 1140.0,
+      "receipt_count": 1,
+      "average_per_receipt": 1140.0
+    },
+    "3 | 8 | ?01+": {
+      "total_spend": 848.0,
+      "receipt_count": 1,
+      "average_per_receipt": 848.0
+    },
+    "Ao3o3o": {
+      "total_spend": 824.0,
+      "receipt_count": 1,
+      "average_per_receipt": 824.0
+    },
+    "SAINT HEART PASTRY": {
+      "total_spend": 820.0,
+      "receipt_count": 1,
+      "average_per_receipt": 820.0
+    },
+    "SWCENTERPRISE SDN BHD": {
+      "total_spend": 800.0,
+      "receipt_count": 1,
+      "average_per_receipt": 800.0
+    },
+    "CROSS CHANNEL NEIWORK SDN: BHD;": {
+      "total_spend": 795.0,
+      "receipt_count": 1,
+      "average_per_receipt": 795.0
+    },
+    "MR 0.I (M) SDN BHD": {
+      "total_spend": 790.0,
+      "receipt_count": 1,
+      "average_per_receipt": 790.0
+    },
+    "LIM SENG THO HARDWARE TRADING": {
+      "total_spend": 710.5,
+      "receipt_count": 2,
+      "average_per_receipt": 355.25
+    },
+    "RESTORAN HAN SHENG": {
+      "total_spend": 700.0,
+      "receipt_count": 1,
+      "average_per_receipt": 700.0
+    },
+    "KOSIBD:": {
+      "total_spend": 693.0,
+      "receipt_count": 1,
+      "average_per_receipt": 693.0
+    },
+    "BHPetro] Palekbang": {
+      "total_spend": 600.0,
+      "receipt_count": 1,
+      "average_per_receipt": 600.0
+    },
+    "ceguce GZAZE": {
+      "total_spend": 594.0,
+      "receipt_count": 1,
+      "average_per_receipt": 594.0
+    },
+    "Morganilelde": {
+      "total_spend": 593.1,
+      "receipt_count": 1,
+      "average_per_receipt": 593.1
+    },
+    "'PANG - JAYA ENTERPAI SE": {
+      "total_spend": 500.0,
+      "receipt_count": 1,
+      "average_per_receipt": 500.0
+    },
+    "WREEN LAne PHARMAEY SDN  BHD": {
+      "total_spend": 491.0,
+      "receipt_count": 1,
+      "average_per_receipt": 491.0
+    },
+    "TEL HENG STATINERL": {
+      "total_spend": 460.0,
+      "receipt_count": 1,
+      "average_per_receipt": 460.0
+    },
+    "0sz67*": {
+      "total_spend": 408.0,
+      "receipt_count": 1,
+      "average_per_receipt": 408.0
+    },
+    "F031+&": {
+      "total_spend": 354.0,
+      "receipt_count": 1,
+      "average_per_receipt": 354.0
+    },
+    "TED HENC STATIONErY & BddkS": {
+      "total_spend": 312.0,
+      "receipt_count": 1,
+      "average_per_receipt": 312.0
+    },
+    "THREE STOOGES": {
+      "total_spend": 310.0,
+      "receipt_count": 2,
+      "average_per_receipt": 155.0
+    },
+    "(xYy Ojis": {
+      "total_spend": 295.0,
+      "receipt_count": 1,
+      "average_per_receipt": 295.0
+    },
+    "3 | 8 0 3*": {
+      "total_spend": 270.3,
+      "receipt_count": 1,
+      "average_per_receipt": 270.3
+    },
+    "3 | 8 02 0|6\" .": {
+      "total_spend": 222.26,
+      "receipt_count": 1,
+      "average_per_receipt": 222.26
+    },
+    "99 ' SPEED  MART S/R . (519537-X)": {
+      "total_spend": 213.0,
+      "receipt_count": 1,
+      "average_per_receipt": 213.0
+    },
+    "tan chay yee": {
+      "total_spend": 200.0,
+      "receipt_count": 1,
+      "average_per_receipt": 200.0
+    },
+    "BREWERY TAP": {
+      "total_spend": 179.0,
+      "receipt_count": 1,
+      "average_per_receipt": 179.0
+    },
+    "Cele R": {
+      "total_spend": 174.9,
+      "receipt_count": 1,
+      "average_per_receipt": 174.9
+    },
+    "POPULAR Book": {
+      "total_spend": 168.0,
+      "receipt_count": 3,
+      "average_per_receipt": 56.0
+    },
+    "3 | ? 12 0/,2": {
+      "total_spend": 148.4,
+      "receipt_count": 1,
+      "average_per_receipt": 148.4
+    },
+    "TED HENE STATIDNERV E eOoKS": {
+      "total_spend": 144.68,
+      "receipt_count": 1,
+      "average_per_receipt": 144.68
+    },
+    "MODERN DEPOT sln BhD": {
+      "total_spend": 141.51,
+      "receipt_count": 1,
+      "average_per_receipt": 141.51
+    },
+    "BIG": {
+      "total_spend": 133.7,
+      "receipt_count": 1,
+      "average_per_receipt": 133.7
+    },
+    "3 ! 8": {
+      "total_spend": 132.5,
+      "receipt_count": 1,
+      "average_per_receipt": 132.5
+    },
+    "WigGo": {
+      "total_spend": 121.92,
+      "receipt_count": 1,
+      "average_per_receipt": 121.92
+    },
+    "TEQ HENG SILATuunery & Buoks": {
+      "total_spend": 120.0,
+      "receipt_count": 1,
+      "average_per_receipt": 120.0
+    },
+    "RESTAURANT J IAWE |": {
+      "total_spend": 110.0,
+      "receipt_count": 1,
+      "average_per_receipt": 110.0
+    },
+    "Gani @axw; Gapig": {
+      "total_spend": 102.4,
+      "receipt_count": 1,
+      "average_per_receipt": 102.4
+    },
+    "3 | 8 0/ ij": {
+      "total_spend": 100.17,
+      "receipt_count": 1,
+      "average_per_receipt": 100.17
+    },
+    "IKANO HANDEL; SDN-BHD": {
+      "total_spend": 99.0,
+      "receipt_count": 1,
+      "average_per_receipt": 99.0
+    },
+    "A0 CohhiXtX p 373 ~0- #0344 4 ~2": {
+      "total_spend": 96.0,
+      "receipt_count": 1,
+      "average_per_receipt": 96.0
+    },
+    "KHE ELECTRICAL TRADING": {
+      "total_spend": 96.0,
+      "receipt_count": 1,
+      "average_per_receipt": 96.0
+    },
+    "3 18 o|*0n#": {
+      "total_spend": 94.34,
+      "receipt_count": 1,
+      "average_per_receipt": 94.34
+    },
+    "PASARAYA BORONG PINTAR": {
+      "total_spend": 94.15,
+      "receipt_count": 6,
+      "average_per_receipt": 15.69
+    },
+    "3 [ 8 020[.6": {
+      "total_spend": 94.13,
+      "receipt_count": 1,
+      "average_per_receipt": 94.13
+    },
+    "VIVOPAC MARKETING SDN BHD (1070687-M)": {
+      "total_spend": 93.5,
+      "receipt_count": 2,
+      "average_per_receipt": 46.75
+    },
+    "THAT deLICIOUS RESTAURANT": {
+      "total_spend": 92.8,
+      "receipt_count": 1,
+      "average_per_receipt": 92.8
+    },
+    "3 | 8": {
+      "total_spend": 90.8,
+      "receipt_count": 1,
+      "average_per_receipt": 90.8
+    },
+    "aS@ue@uricaluradiagdnC@": {
+      "total_spend": 90.0,
+      "receipt_count": 1,
+      "average_per_receipt": 90.0
+    },
+    "3 | & 0 0/+ .": {
+      "total_spend": 89.04,
+      "receipt_count": 1,
+      "average_per_receipt": 89.04
+    },
+    "3 18 0 0 4 &": {
+      "total_spend": 88.0,
+      "receipt_count": 1,
+      "average_per_receipt": 88.0
+    },
+    "Hozty]:": {
+      "total_spend": 86.9,
+      "receipt_count": 1,
+      "average_per_receipt": 86.9
+    },
+    "GJ R": {
+      "total_spend": 86.0,
+      "receipt_count": 1,
+      "average_per_receipt": 86.0
+    },
+    "K6zOS\"": {
+      "total_spend": 80.0,
+      "receipt_count": 1,
+      "average_per_receipt": 80.0
+    },
+    "POTTERS GARDEN SDN BH-ID": {
+      "total_spend": 80.0,
+      "receipt_count": 1,
+      "average_per_receipt": 80.0
+    },
+    "TERSTOFE <(HALAHGIA   SDN EHd(H1soko": {
+      "total_spend": 80.0,
+      "receipt_count": 1,
+      "average_per_receipt": 80.0
+    },
+    "MR_ D.I,Y_ (M) SDN  BKD": {
+      "total_spend": 80.0,
+      "receipt_count": 1,
+      "average_per_receipt": 80.0
+    },
+    "3 1 ?0 -": {
+      "total_spend": 76.0,
+      "receipt_count": 1,
+      "average_per_receipt": 76.0
+    },
+    "\"3 0J o(.6": {
+      "total_spend": 74.2,
+      "receipt_count": 1,
+      "average_per_receipt": 74.2
+    },
+    "348.'0 | 01+": {
+      "total_spend": 73.25,
+      "receipt_count": 1,
+      "average_per_receipt": 73.25
+    },
+    "SEN LEE HEONG\" RESTAURANT": {
+      "total_spend": 73.0,
+      "receipt_count": 1,
+      "average_per_receipt": 73.0
+    },
+    "KAISON FURNISHING SDN BHD": {
+      "total_spend": 70.0,
+      "receipt_count": 1,
+      "average_per_receipt": 70.0
+    },
+    "KIKU JAPANESE RESTAURANT": {
+      "total_spend": 70.0,
+      "receipt_count": 1,
+      "average_per_receipt": 70.0
+    },
+    "RESTAURANT JIAWE |": {
+      "total_spend": 65.2,
+      "receipt_count": 1,
+      "average_per_receipt": 65.2
+    },
+    "POPULAR  BOok": {
+      "total_spend": 65.0,
+      "receipt_count": 1,
+      "average_per_receipt": 65.0
+    },
+    "PETRODELI: ENTERPRISE": {
+      "total_spend": 64.0,
+      "receipt_count": 1,
+      "average_per_receipt": 64.0
+    },
+    "g.1r02,k/6": {
+      "total_spend": 63.5,
+      "receipt_count": 1,
+      "average_per_receipt": 63.5
+    },
+    "ISPARI": {
+      "total_spend": 63.0,
+      "receipt_count": 1,
+      "average_per_receipt": 63.0
+    },
+    "TAX INVOICE": {
+      "total_spend": 60.6,
+      "receipt_count": 1,
+      "average_per_receipt": 60.6
+    },
+    "RESTQRAN. WAN-SHENG": {
+      "total_spend": 60.0,
+      "receipt_count": 1,
+      "average_per_receipt": 60.0
+    },
+    "NYONYA COLORS @ 1 UTAMA": {
+      "total_spend": 60.0,
+      "receipt_count": 1,
+      "average_per_receipt": 60.0
+    },
+    "Hatvey_Nomzn": {
+      "total_spend": 60.0,
+      "receipt_count": 1,
+      "average_per_receipt": 60.0
+    },
+    "ELERCrEEmLigkt sdi Bhd": {
+      "total_spend": 57.84,
+      "receipt_count": 1,
+      "average_per_receipt": 57.84
+    },
+    "EADLE ENTERPRISE": {
+      "total_spend": 57.0,
+      "receipt_count": 1,
+      "average_per_receipt": 57.0
+    },
+    "Tax Invoice": {
+      "total_spend": 56.8,
+      "receipt_count": 1,
+      "average_per_receipt": 56.8
+    },
+    "PappaRich BMC": {
+      "total_spend": 55.0,
+      "receipt_count": 1,
+      "average_per_receipt": 55.0
+    },
+    "SUSHI   MENTAT MAHKOTA CHERAS": {
+      "total_spend": 55.0,
+      "receipt_count": 1,
+      "average_per_receipt": 55.0
+    },
+    "ROCKU YAKINIKU": {
+      "total_spend": 55.0,
+      "receipt_count": 1,
+      "average_per_receipt": 55.0
+    },
+    "HR D;I;Y:(KUCHAI) SDN\"BHD": {
+      "total_spend": 53.3,
+      "receipt_count": 1,
+      "average_per_receipt": 53.3
+    },
+    "99' SPEED MART S/B (519637-X):": {
+      "total_spend": 50.0,
+      "receipt_count": 1,
+      "average_per_receipt": 50.0
+    },
+    "AL MENDIS-THE MINES": {
+      "total_spend": 48.15,
+      "receipt_count": 1,
+      "average_per_receipt": 48.15
+    },
+    "Gerbang Alaf Restaurants Scn Bhd": {
+      "total_spend": 48.0,
+      "receipt_count": 1,
+      "average_per_receipt": 48.0
+    },
+    "Trlp-Rv wnS.": {
+      "total_spend": 46.0,
+      "receipt_count": 1,
+      "average_per_receipt": 46.0
+    },
+    "SIMPLIFIED TAX INVOICE": {
+      "total_spend": 44.94,
+      "receipt_count": 1,
+      "average_per_receipt": 44.94
+    },
+    "'See 'back_of recelpt for your chance": {
+      "total_spend": 44.0,
+      "receipt_count": 2,
+      "average_per_receipt": 22.0
+    },
+    "WESTERN EASTERN": {
+      "total_spend": 42.0,
+      "receipt_count": 1,
+      "average_per_receipt": 42.0
+    },
+    "TQFQRSHOPPING WTH IpNEWS:cani:": {
+      "total_spend": 40.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40.0
+    },
+    "EAGLoz EEAYTERPRISE": {
+      "total_spend": 40.0,
+      "receipt_count": 1,
+      "average_per_receipt": 40.0
+    },
+    "AqBi3o": {
+      "total_spend": 39.0,
+      "receipt_count": 1,
+      "average_per_receipt": 39.0
+    },
+    "POPULAR BOok": {
+      "total_spend": 39.0,
+      "receipt_count": 1,
+      "average_per_receipt": 39.0
+    },
+    "to ,Hln Sa4 bock 8,806' recelpt for uour, chunte": {
+      "total_spend": 36.0,
+      "receipt_count": 1,
+      "average_per_receipt": 36.0
+    },
+    "CROSS CHANNEL NETWORKSDN: BHD;:": {
+      "total_spend": 36.0,
+      "receipt_count": 1,
+      "average_per_receipt": 36.0
+    },
+    "'Kozozl": {
+      "total_spend": 35.0,
+      "receipt_count": 1,
+      "average_per_receipt": 35.0
+    },
+    "ENW Hardware Centre (M) Sdn: Bhd:": {
+      "total_spend": 34.0,
+      "receipt_count": 1,
+      "average_per_receipt": 34.0
+    },
+    "POPULAR BQpk": {
+      "total_spend": 31.47,
+      "receipt_count": 1,
+      "average_per_receipt": 31.47
+    },
+    "Rxk <": {
+      "total_spend": 31.42,
+      "receipt_count": 1,
+      "average_per_receipt": 31.42
+    },
+    "(pzt0z:": {
+      "total_spend": 30.0,
+      "receipt_count": 1,
+      "average_per_receipt": 30.0
+    },
+    "A:": {
+      "total_spend": 28.7,
+      "receipt_count": 1,
+      "average_per_receipt": 28.7
+    },
+    "Ie": {
+      "total_spend": 26.82,
+      "receipt_count": 1,
+      "average_per_receipt": 26.82
+    },
+    "P1": {
+      "total_spend": 26.0,
+      "receipt_count": 1,
+      "average_per_receipt": 26.0
+    },
+    "st zr": {
+      "total_spend": 25.94,
+      "receipt_count": 1,
+      "average_per_receipt": 25.94
+    },
+    "de .": {
+      "total_spend": 25.4,
+      "receipt_count": 1,
+      "average_per_receipt": 25.4
+    },
+    "hoxo3x": {
+      "total_spend": 24.89,
+      "receipt_count": 1,
+      "average_per_receipt": 24.89
+    },
+    "YONG CEN ENTERPRISE": {
+      "total_spend": 24.0,
+      "receipt_count": 1,
+      "average_per_receipt": 24.0
+    },
+    "Subwav#42210-0 Phone 03-78870693": {
+      "total_spend": 24.0,
+      "receipt_count": 1,
+      "average_per_receipt": 24.0
+    },
+    "cl": {
+      "total_spend": 24.0,
+      "receipt_count": 1,
+      "average_per_receipt": 24.0
+    },
+    "Banh Mi CafE": {
+      "total_spend": 23.25,
+      "receipt_count": 1,
+      "average_per_receipt": 23.25
+    },
+    "@R, @si_vls ((V)) SDUeHd": {
+      "total_spend": 23.0,
+      "receipt_count": 1,
+      "average_per_receipt": 23.0
+    },
+    "Khog HARDWARE SpN BHD": {
+      "total_spend": 21.2,
+      "receipt_count": 1,
+      "average_per_receipt": 21.2
+    },
+    "MY HAPPY PHARMACY PLT": {
+      "total_spend": 20.5,
+      "receipt_count": 1,
+      "average_per_receipt": 20.5
+    },
+    "Aozoy'": {
+      "total_spend": 20.0,
+      "receipt_count": 1,
+      "average_per_receipt": 20.0
+    },
+    "pame BPtobbins": {
+      "total_spend": 20.0,
+      "receipt_count": 1,
+      "average_per_receipt": 20.0
+    },
+    "GONDX S(i_D ARE Not RETUKNABLE: (TSNla: YIU": {
+      "total_spend": 20.0,
+      "receipt_count": 1,
+      "average_per_receipt": 20.0
+    },
+    "KON KWA KARDWARE TRADING": {
+      "total_spend": 19.0,
+      "receipt_count": 1,
+      "average_per_receipt": 19.0
+    },
+    "Sun Wong: Kut SDN  BHD": {
+      "total_spend": 17.0,
+      "receipt_count": 1,
+      "average_per_receipt": 17.0
+    },
+    "Geoventure": {
+      "total_spend": 15.0,
+      "receipt_count": 1,
+      "average_per_receipt": 15.0
+    },
+    "POPULAR   BOok": {
+      "total_spend": 14.64,
+      "receipt_count": 1,
+      "average_per_receipt": 14.64
+    },
+    "PrEMI": {
+      "total_spend": 13.4,
+      "receipt_count": 1,
+      "average_per_receipt": 13.4
+    },
+    "AEON C6; BHD   ( 126926-H)": {
+      "total_spend": 12.2,
+      "receipt_count": 1,
+      "average_per_receipt": 12.2
+    },
+    "43300\" NO,32 GST IANHING seRI 833, TAMAN ID, DARUL) JALAN KEMBANGAN 4{162761-M}\" SERDANG STATIONERY EXSAN SR 1r9, 002139201536 RAYA, SDN SEKSYEN SELANGOR BHD": {
+      "total_spend": 12.0,
+      "receipt_count": 1,
+      "average_per_receipt": 12.0
+    },
+    "{2 14 i:.: 2 0~': &": {
+      "total_spend": 11.8,
+      "receipt_count": 1,
+      "average_per_receipt": 11.8
+    },
+    "Je": {
+      "total_spend": 11.0,
+      "receipt_count": 1,
+      "average_per_receipt": 11.0
+    },
+    "SUPER; ,SEVEN CASH & CARRY SbN  3HD": {
+      "total_spend": 10.0,
+      "receipt_count": 1,
+      "average_per_receipt": 10.0
+    },
+    "9q SFEED HART S/B (519537-X)": {
+      "total_spend": 9.9,
+      "receipt_count": 1,
+      "average_per_receipt": 9.9
+    },
+    "hob/-z": {
+      "total_spend": 9.0,
+      "receipt_count": 1,
+      "average_per_receipt": 9.0
+    },
+    "L TWO FLORIST & HANDICRAFT": {
+      "total_spend": 9.0,
+      "receipt_count": 1,
+      "average_per_receipt": 9.0
+    },
+    "Your order number is": {
+      "total_spend": 8.6,
+      "receipt_count": 1,
+      "average_per_receipt": 8.6
+    },
+    "348 0 >0 |3-": {
+      "total_spend": 8.4,
+      "receipt_count": 1,
+      "average_per_receipt": 8.4
+    },
+    "(8,0 / 01": {
+      "total_spend": 8.0,
+      "receipt_count": 1,
+      "average_per_receipt": 8.0
+    },
+    "SLF Cash & CARRY": {
+      "total_spend": 8.0,
+      "receipt_count": 1,
+      "average_per_receipt": 8.0
+    },
+    "HQnKWA KARDWARETRADING": {
+      "total_spend": 7.3,
+      "receipt_count": 1,
+      "average_per_receipt": 7.3
+    },
+    "Apzigg:": {
+      "total_spend": 7.0,
+      "receipt_count": 1,
+      "average_per_receipt": 7.0
+    },
+    "3 ig 02 0| 3": {
+      "total_spend": 7.0,
+      "receipt_count": 1,
+      "average_per_receipt": 7.0
+    },
+    "3 | 8 02 0l'3": {
+      "total_spend": 7.0,
+      "receipt_count": 1,
+      "average_per_receipt": 7.0
+    },
+    "Ko S&": {
+      "total_spend": 7.0,
+      "receipt_count": 1,
+      "average_per_receipt": 7.0
+    },
+    "AEON CO ,  (M) BHD  (128926-H)": {
+      "total_spend": 6.9,
+      "receipt_count": 1,
+      "average_per_receipt": 6.9
+    },
+    "See back ofregeipt for Your\" chaince": {
+      "total_spend": 6.6,
+      "receipt_count": 1,
+      "average_per_receipt": 6.6
+    },
+    "}}": {
+      "total_spend": 6.36,
+      "receipt_count": 1,
+      "average_per_receipt": 6.36
+    },
+    "Aoxoks\"": {
+      "total_spend": 6.1,
+      "receipt_count": 1,
+      "average_per_receipt": 6.1
+    },
+    "{ospe": {
+      "total_spend": 6.0,
+      "receipt_count": 1,
+      "average_per_receipt": 6.0
+    },
+    "Cxjzh)": {
+      "total_spend": 6.0,
+      "receipt_count": 1,
+      "average_per_receipt": 6.0
+    },
+    "AEON CO , (M) BHD , (126926-H)": {
+      "total_spend": 5.9,
+      "receipt_count": 1,
+      "average_per_receipt": 5.9
+    },
+    "99;SPEED MArT S/B (519537-X)": {
+      "total_spend": 5.35,
+      "receipt_count": 1,
+      "average_per_receipt": 5.35
+    },
+    "3 | 8 62 0[L .": {
+      "total_spend": 5.3,
+      "receipt_count": 1,
+      "average_per_receipt": 5.3
+    },
+    "REStORAN HASSANBTSURO": {
+      "total_spend": 5.0,
+      "receipt_count": 1,
+      "average_per_receipt": 5.0
+    },
+    "39 SPEED MART S/# {519537'X}": {
+      "total_spend": 5.0,
+      "receipt_count": 1,
+      "average_per_receipt": 5.0
+    },
+    "N0.32 43300 SERI LANHING 833, TAMAN JALAN KEMBANGAN {162761-M)' SERDANG STATIONERY SR V9, RAYA, SEKSYEN SDN BHD 9,": {
+      "total_spend": 5.0,
+      "receipt_count": 1,
+      "average_per_receipt": 5.0
+    },
+    "6E": {
+      "total_spend": 4.2,
+      "receipt_count": 1,
+      "average_per_receipt": 4.2
+    },
+    "POpuLAR BOok": {
+      "total_spend": 4.0,
+      "receipt_count": 1,
+      "average_per_receipt": 4.0
+    },
+    "RESTORAN 'WAN  SHEHG": {
+      "total_spend": 4.0,
+      "receipt_count": 1,
+      "average_per_receipt": 4.0
+    },
+    "watsOnS": {
+      "total_spend": 4.0,
+      "receipt_count": 1,
+      "average_per_receipt": 4.0
+    },
+    "per Ang 4 Iaf Restaurants Sdn Bhd": {
+      "total_spend": 4.0,
+      "receipt_count": 1,
+      "average_per_receipt": 4.0
+    },
+    "99 SPEED Hart S/8 (519537-X)": {
+      "total_spend": 3.99,
+      "receipt_count": 1,
+      "average_per_receipt": 3.99
+    },
+    "SWC ENTERPRISE_ SDN BHD": {
+      "total_spend": 3.8,
+      "receipt_count": 1,
+      "average_per_receipt": 3.8
+    },
+    "ONIHAKRA INTERNATIONAL SDNBHD: 'Marp2uj2 1E,22:": {
+      "total_spend": 3.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3.0
+    },
+    "Aoz0b2": {
+      "total_spend": 3.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3.0
+    },
+    "YH 'Acon Tebrau City:": {
+      "total_spend": 3.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3.0
+    },
+    "LIm SENG THO HARDWARE TRADING": {
+      "total_spend": 3.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3.0
+    },
+    "SFEED Mrt.S/8 (519587_X)": {
+      "total_spend": 3.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3.0
+    },
+    "Suo0g01x5": {
+      "total_spend": 3.0,
+      "receipt_count": 1,
+      "average_per_receipt": 3.0
+    },
+    "DAI": {
+      "total_spend": 2.5,
+      "receipt_count": 1,
+      "average_per_receipt": 2.5
+    },
+    "3 I8\" 6/ .0 17": {
+      "total_spend": 2.12,
+      "receipt_count": 1,
+      "average_per_receipt": 2.12
+    },
+    "32 PUB 8 BISTRO owri by CNU:TRADING": {
+      "total_spend": 2.0,
+      "receipt_count": 1,
+      "average_per_receipt": 2.0
+    },
+    "FUN N CHEER (MALURD": {
+      "total_spend": 2.0,
+      "receipt_count": 1,
+      "average_per_receipt": 2.0
+    },
+    "TED HENG STATIONERI G-B@dks,": {
+      "total_spend": 1.0,
+      "receipt_count": 1,
+      "average_per_receipt": 1.0
+    },
+    "ZHeNG Hui :": {
+      "total_spend": 1.0,
+      "receipt_count": 1,
+      "average_per_receipt": 1.0
+    },
+    "Aozpz)": {
+      "total_spend": 1.0,
+      "receipt_count": 1,
+      "average_per_receipt": 1.0
+    }
+  }
+}

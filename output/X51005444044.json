@@ -1,0 +1,92 @@
+{
+  "filename": "X51005444044.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "99;SPEED MArT S/B (519537-X)",
+    "confidence": 0.29,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10-03-18",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "5.35",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot PAT.JALAN ANGSA",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "2811.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "KLANG ; SELANGOR",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "41150.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "ThN BKT  PANDAN",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "1572.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "INVICE No X//T",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "157.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "PH",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "a Eu",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "144.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "sunquick ORENL RHS",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "35.00",
+        "confidence": 0.49
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.53
+}

@@ -1,0 +1,82 @@
+{
+  "filename": "X51005745188.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SLF Cash & CARRY",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "02/02/2018",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "8.00",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No.ZLN IsJ JhN gubang Jasa",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "qood shak ALAM; SEL",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "RECEIPT #a. CDATE//'",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "(Unit) ROyAL\" BAKING POWDER",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "4506.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "EASXGE} h",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "2.20",
+        "confidence": 0.65
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.57
+}

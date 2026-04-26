@@ -1,0 +1,122 @@
+{
+  "filename": "X51005719856.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "pame BPtobbins",
+    "confidence": 0.12,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "16/02/2018",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Golden Scoop Sdn Bhd (g-A",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "16960.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "A+-Tower A; Norhpoint Ofiice, Mid Valley",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "City_ NoMedan Syed Putra Utara Kuala",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Outlet Tel: ()",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "6280.71",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "Inwice No DPC",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "POS No DFCI",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Date & time//",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "4.58",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Double Rg: CupSR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "Colour RiceSR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "150.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "1.22",
+        "confidence": 0.8
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

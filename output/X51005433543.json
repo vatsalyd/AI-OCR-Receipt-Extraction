@@ -1,0 +1,102 @@
+{
+  "filename": "X51005433543.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Aozosz",
+    "confidence": 0.32,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "8220.00",
+    "confidence": 0.1,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "j?Mazoj'",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "8.18",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Jalan Tampol/Kawasan Perindusbian",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "Tahpolu_Johor Bahru Johor",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "'szap@'",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "321.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "ci' MJQ",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "\"Totat Amolinl",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "8220.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "GST @",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "50.46",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Neit Totai",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "58.20",
+        "confidence": 0.38
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.35
+}

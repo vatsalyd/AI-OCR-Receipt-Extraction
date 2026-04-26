@@ -1,0 +1,172 @@
+{
+  "filename": "X51005568894.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "17/01/2017",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "44.00",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALAN MANISTAMAN SEGARKL",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "56100.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "PPxmm",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "0.04",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "PKTSR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "14.60",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "PP:ximm",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "PKTSR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "14.60",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "x(HT) Red",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "75.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "PKT #:SR",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "'%(HT) Red",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "85.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "PKTSR",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "OPP Tapes",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "PCSSR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "0.80",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Item Count;Item Qty",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "500.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "GST:%",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "2.64",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "'SR @%",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "2.64",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "In good conditlon and in it's original pakcing",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.77
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.81
+}

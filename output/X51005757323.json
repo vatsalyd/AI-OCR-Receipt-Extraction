@@ -1,0 +1,122 @@
+{
+  "filename": "X51005757323.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "2igo30zc",
+    "confidence": 0.34,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "67474.00",
+    "confidence": 0.17,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "igozc",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "ARs ()SDNBHd)",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "@I .eq-ale EBo; JALAN (ee.gh",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "851.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "GaSERu KeLBANGANS",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "3001.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "(@Sv @Do",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "20852.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "@ILWAR SINR TAP @oo",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "iv'",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "19490.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "(e@Heo {)",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "@: 'i,'{o",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "GS} @@ncluded) in ttal: {RHuge}",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.25
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.24
+}

@@ -1,0 +1,122 @@
+{
+  "filename": "X51005746204.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "BERED (SP) SDH_ BHD_",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "30870.00",
+    "confidence": 0.97,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No.Jalai @lzr G 'WG",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "iS",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "GST Reg",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "'CB#w,ualo",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "41.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "ALPHA LipID LIFE LNE:R",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "@D",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "165.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Type",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "MASTER",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "308.70",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "ST Sum mary: Amount Tay",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "Poirts",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "146.00",
+        "confidence": 0.75
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.56
+}

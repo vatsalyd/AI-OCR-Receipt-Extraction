@@ -1,0 +1,122 @@
+{
+  "filename": "X51005719814.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KIKU JAPANESE RESTAURANT",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "17/1/2018",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "70.00",
+    "confidence": 1.0,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALAN: MAL INJATAMAN BUNGA RAYA",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "SETAPAK, KUALA LUMPUR",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "53100.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "8936.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "nvoiceGash |er : adm n",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "9722.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "POS Na: Tablo D",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Dato//",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "BENOQ'",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Set",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "TSKatQ",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "9.90",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Tota Sals RM",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "70.00",
+        "confidence": 0.75
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

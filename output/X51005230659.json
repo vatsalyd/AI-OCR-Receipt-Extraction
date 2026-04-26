@@ -1,0 +1,102 @@
+{
+  "filename": "X51005230659.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SWCENTERPRISE SDN BHD",
+    "confidence": 0.6,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "08/01/2018",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "800.00",
+    "confidence": 0.64,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ND;-Jalan Mahagoni/",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "SekysenBandar:Utama?",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "44300.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Tel",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "1377.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "No:QoQ",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "80332.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "Zoxzo BEG TKGIKSO)",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "ZoxK- B;Qo",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "800.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Baob Wutinded Ju Tetel",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "0.45",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "WithinDays",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.73
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.72
+}

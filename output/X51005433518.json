@@ -1,0 +1,122 @@
+{
+  "filename": "X51005433518.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "'Kozozl",
+    "confidence": 0.41,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "35.00",
+    "confidence": 0.52,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'Mat zoje",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "4821.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "alan Terpoi}iKarasanPeindiistian",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "TayinvQjcE: Tampoi,Johor Bahni; Johor",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "81200.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "'Invoice #tr{",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Sr onTodoopo;_ Meatsae VVege",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "35.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "t\"",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "62410.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "'Sjs; sila",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "Totaf Aiount: S",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "8.20",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "GST,@s",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "0.46",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "Neit Iotal",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "38.20",
+        "confidence": 0.36
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.28
+}

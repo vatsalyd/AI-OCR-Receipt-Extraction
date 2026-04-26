@@ -1,0 +1,92 @@
+{
+  "filename": "X51005677336.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 | 8 02 0|6\" .",
+    "confidence": 0.29,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "16.04.00",
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "222.26",
+    "confidence": 0.95,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "||\"",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "(-A",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No. CSODate: .//",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Tutal Swlez (Inclusive of GST)",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "22.26",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "1.26",
+        "confidence": 0.79
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.87
+}

@@ -1,0 +1,62 @@
+{
+  "filename": "X51005447842.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "14/03/2018",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "0.90",
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO-G--JALAN TASIKUTAMA",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "//;PM",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "6.34",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "TRN: CR",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "8955.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "WALKZRL",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.84
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

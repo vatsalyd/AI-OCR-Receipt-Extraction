@@ -1,0 +1,92 @@
+{
+  "filename": "10.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ISPARI",
+    "confidence": 0.18,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "63.00",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NLA: REG NQ; RZN",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "32577.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "MiLky BAR CHOC:_ SMoKed , VIENNAS REALED: PEACHES_ 'SPAR\"COOKING QIL\" Fjl EnGLTSH cucuMB: ` 'MEDITERRANEAN Hix ;IkG LAZENBY  HORCESTER SAUCEHL BG- TS SOOGR'hL::AA \", *' *#g: Ac",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "209.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "CEDeUe  ERIY_HE",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "41699.40",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "TASTIC Rice CARRIER BACL DLAcK CAT SMQOTH GRAPES NIXED TUB -SGR ,QGR',_,'A",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "99.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "'; {",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "119.48",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "'x'__'.A",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "21868.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "Follow:s gn Facebook? GparBerdv: Ilexx",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.41
+}

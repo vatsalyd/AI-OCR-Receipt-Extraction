@@ -1,0 +1,62 @@
+{
+  "filename": "X51005663309.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KOh SENG HARDWARE",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "RECEIPT #: C900044964 DATE? , Q1/02/2018",
+    "confidence": 0.22,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "51200.00",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "no:BATU LINA",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "939.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "KuALA LWpur",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "RECEIPT #: CDATE? , Q//",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "ErsAC",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.5
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.48
+}

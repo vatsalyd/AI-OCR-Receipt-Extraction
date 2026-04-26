@@ -1,0 +1,92 @@
+{
+  "filename": "X51005710963.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TS TQOLS Eardnate FAcbIPiT Sr *",
+    "confidence": 0.03,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "RECETFT #: C5o0032256  DATE: 21/03/201R",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "47160.00",
+    "confidence": 0.32,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALAN BANQAR SATV",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "59.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "FuChonG SELANGQR",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "47160.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "RECETFT #: CoDATE://R",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "201.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "GASHTERUSER",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "AQd",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "HAMURAI GPRAY\" PAINT",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "SR. QQ",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "0.42",
+        "confidence": 0.69
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.52
+}

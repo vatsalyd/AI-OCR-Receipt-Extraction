@@ -1,0 +1,92 @@
+{
+  "filename": "X51005757292.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "@R, @si_vls ((V)) SDUeHd",
+    "confidence": 0.03,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "23.00",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "@COSREG eeo",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "671.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "Jucdvik",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "@TSER(KEeANGAHh SELAN@OR",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "@P@r guluer CarirdogLE @@@@RS",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "@EyAs)}",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "fota)} uncis @Su",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "83.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "aa",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "23.00",
+        "confidence": 0.74
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.24
+}

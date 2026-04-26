@@ -1,0 +1,202 @@
+{
+  "filename": "X51005200931.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "hoxo3x",
+    "confidence": 0.09,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "08.32-00",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "24.89",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "hoxox",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "NO,JALAN PERMAS",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "915.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "JOHOR BAHRU",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "81760.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "TEL :-FAX",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "3793.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "GST NO :a",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "9824.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Recelpt #; Cda",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "2258.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "SR' KtamCERAMIC CA?(RM) RSPAmount(RM",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "17.50",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "SR: BITEEL/\"TREET ELBOW",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "GADC",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "55.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "SrMM STARWELD RED HEAD TUNGSTEN ROD",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "GRd",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "93.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "SR: ESICUT'\" CUTTING DISc (#BOX)-SOPcs",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "GaC",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "86.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Gg TO.pC",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "R:\" WELDIN@ GLOVE CREEN {}",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "88.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "TO QTY",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "77172.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "(Excluded @ST) Aub Tolal (RM)",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "411.50",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "'pial",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "2469.00",
+        "confidence": 0.66
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.59
+}

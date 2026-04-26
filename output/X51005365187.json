@@ -1,0 +1,192 @@
+{
+  "filename": "X51005365187.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "F&P PHARMACY",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02/03/2018",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "3068.00",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO,GROUJND FLOOR",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "JALAN BSTAMAN BUKIT SERDANG",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "11016.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "SEKSYENSERI KEMBANGAN",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Geeld Ric JX IVQICE",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Doc; No: CSDate://",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "600.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "P:p NAPROXEN NAMG",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "275.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "',ZRL",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "430.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "YLl LOW LOTIONMi",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "`'SR",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "[SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "PMS GAIJZE BANDAGECM XM",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Toial Qfy\"",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "3190.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "Totai GST",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "122.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal Sales (lriclusive Of : GST)",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "31.90",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "122.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Lc_ ofal ZLi_C",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "122.00",
+        "confidence": 0.52
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.62
+}

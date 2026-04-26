@@ -1,0 +1,102 @@
+{
+  "filename": "X51005722668.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MY HAPPY PHARMACY PLT",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "16.07.00",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "20.50",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(LLPO-LGN)",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "7299.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "NOGF, JALAN MAMANDA",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "AMPANG, SELANGOR",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "68000.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No CSuDate;//",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "OTC-SR",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "20.50",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "FLANIL ANAL GESIC CR;G",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "Tokai Sales (Exclucling GST)",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "19.34",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "1.16",
+        "confidence": 0.85
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.75
+}

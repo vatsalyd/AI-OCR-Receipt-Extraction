@@ -1,0 +1,182 @@
+{
+  "filename": "X51005757199.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "POPULAR ' BOOK",
+    "confidence": 0.25,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "92992.00",
+    "confidence": 0.09,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "((Cox. Woz; `u-p)",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "'} (Kwaillap ipmpiwnMliaysia",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "@o@} @",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "421.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "ifevll` (); '/' [)",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "8.08",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "SLci Tzang&",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "21398.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "iDescr {ipion; 'Anoutll",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Wuid ues; (bwwv:x",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "@otal: @W Wol:: @GS'",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "@ashS",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "EF Res",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "(GSTP SuwiajV; 'Awoinli: (NO)I 'Talxs: (CM)'",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "@f",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "10.83",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "Hiotall 'Savilgs . (o",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "JBB WoruinCa@D) WWBER",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "\"Gn)InoV SCCiA) DISCOUNS",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Manks VQu' IPIBASR (OHEs (GAun",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.21
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.23
+}

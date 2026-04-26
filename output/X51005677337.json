@@ -1,0 +1,112 @@
+{
+  "filename": "X51005677337.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 [ 8 020[.6",
+    "confidence": 0.11,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "16.30.00",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "94.13",
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "[[",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "(--A)",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "109.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "25.44",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "'X",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "69.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "'X",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "5.33",
+        "confidence": 0.9
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.84
+}

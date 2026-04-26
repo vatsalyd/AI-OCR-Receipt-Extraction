@@ -1,0 +1,122 @@
+{
+  "filename": "X51005745183.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "BILLION SIX ENTERPRISE",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "22/02/2018",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "40150.00",
+    "confidence": 0.45,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NOJALAN' TAMAN JASA",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "SECTION U;SHAH ALAM",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "40150.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "Invoice No",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "2.17",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Date//*AM",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "41.46",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Se Duacription SR\" \"QtyLect PricerAmount",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "6380.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "TG\"HIPSPLATE (OPCS) JP",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Toiai",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "6380.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "To les nclusive GST @%; \"",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "380.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Si}'",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "164.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "dibual dalamhari sahaja dengan rersit",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.59
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.64
+}

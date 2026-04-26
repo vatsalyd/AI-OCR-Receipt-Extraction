@@ -1,0 +1,82 @@
+{
+  "filename": "X51005663276.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "1316: nwiojl",
+    "confidence": 0.04,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "11955.00",
+    "confidence": 0.07,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "nwiojl",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "1316.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "? P",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "IaianaRIRANAS}",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "'GKUALALUMEUR",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "320.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "@olalgsiV",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "42.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "jaxcod",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.31
+}

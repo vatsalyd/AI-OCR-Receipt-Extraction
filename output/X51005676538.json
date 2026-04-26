@@ -1,0 +1,132 @@
+{
+  "filename": "X51005676538.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 |,8 0 6. 017",
+    "confidence": 0.18,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/01/2018",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "4473.00",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALANAIR PANAS",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No. CSOODate://",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "3.71",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "MM GI NIPPLE",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "25.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "1.27",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "5.83",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "MM POLY SOCKET",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "32.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "33.92",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "253.00",
+        "confidence": 0.87
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.84
+}

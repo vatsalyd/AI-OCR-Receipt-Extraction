@@ -1,0 +1,92 @@
+{
+  "filename": "X51005288570.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SECURE PARKING_",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "51200.00",
+    "confidence": 0.31,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Batu-Jaian, Ipoh",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "KL",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "RECEiPT C",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "ENTRYVIME",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "59.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "[D",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "228.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "Qu",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Rate\" inc%-GST",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.53
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.66
+}

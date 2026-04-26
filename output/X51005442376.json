@@ -1,0 +1,122 @@
+{
+  "filename": "X51005442376.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "UNIHAKKA INTERNATIONAL.SON BHD",
+    "confidence": 0.52,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "63113.00",
+    "confidence": 0.11,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Marj'",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "818.74",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "{-)",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "'Jalan TampaiiKawasat Peinduslian",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "Trampol jJohor Bahru; Johor",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "'SR\" Ioiuodada:Add Vegetable '",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "So \"",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "40.50",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Totsi Aimounl;t",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "97.80",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Rek @i",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "3045.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "'Neft Talar",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "5780.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "SR*T,Q}",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "94.00",
+        "confidence": 0.38
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.25
+}

@@ -1,0 +1,52 @@
+{
+  "filename": "X51005577191.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "EADLE ENTERPRISE",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "57.00",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NdJALAN",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "14011.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "SERI 'KEMBANGAN",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "SALE FEIPT- PERSOM Cpz=",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "81.00",
+        "confidence": 0.54
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.41
+}

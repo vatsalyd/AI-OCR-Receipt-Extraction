@@ -1,0 +1,182 @@
+{
+  "filename": "X51005719917.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TAX INVOICE",
+    "confidence": 0.54,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "26/03/18",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "60.60",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "DOMINOPIZZA' SEGAMBUT",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "D-M Avenue JlnA",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lumpux",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "OrderBy",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "5224.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "Order Time:Date ://",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Pickup Time",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "37.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "\"HT (BQ)PC-R-'",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "30.30",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "\"NYC (CP)PC-R",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "Totul Item",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "GST Includad",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "1.87",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Did Wemile at You?",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "Lets know at",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Thank you Eor vigiting Domino",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "~~",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "We ara aompliant to the PDPA'",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "2010.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Co No",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.87
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

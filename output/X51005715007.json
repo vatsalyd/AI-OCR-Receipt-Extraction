@@ -1,0 +1,142 @@
+{
+  "filename": "X51005715007.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KAISON FURNISHING SDN BHD",
+    "confidence": 0.45,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "70.00",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot No. L-' Level'",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "No;Jalan Cochrane",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "Seksyen",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Kua]a  Lumpur",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "55100.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "siip Oooohth-Po",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "86706.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "Date;:--{",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "18.34",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "teI=",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "~PLASTIC TRAY-GLOSS R pcS:;SR",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "KEVCHAIN SCARF STA: pCS'SR",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "590.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "KEYCHAIN KniT: SCAR pcs'SR",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "3.90",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "GX LLf",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "'''",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "70.00",
+        "confidence": 0.82
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.52
+}

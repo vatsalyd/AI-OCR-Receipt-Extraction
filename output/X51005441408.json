@@ -1,0 +1,122 @@
+{
+  "filename": "X51005441408.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "32 PUB 8 BISTRO owri by CNU:TRADING",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "10-03-2018",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "2.00",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "PUBBISTRO owri by CNU:TRADING",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "G, JALAN SS/",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "62.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "PETALING . JAYA",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "47400.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "Table",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "HEINEKEN (BTL)",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] (Excluding GST)",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "17425.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "GST Payable",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "75.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Closed",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "SR (@@:) [s'",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "60.75",
+        "confidence": 0.55
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.71
+}

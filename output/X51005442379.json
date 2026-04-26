@@ -1,0 +1,132 @@
+{
+  "filename": "X51005442379.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "UNIHAKKA INTERNATIONAL SDNBfD",
+    "confidence": 0.54,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "5920.00",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "At",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Mar",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "1023.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "'Jalan TampoiiKawasenPerndusbian'",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "IampolJohocBahri; ohor",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "81200.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "TSRjjnZieat+ ZVege",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "27.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "SRttAdd Vegelatfi",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "64.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "\"Ss: 'So\"",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "BT @}",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "5032.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Nel Zotai",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "59.20",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "SR-GS( @%E",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "SST REG #t",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "5524.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.31
+}

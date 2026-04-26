@@ -1,0 +1,162 @@
+{
+  "filename": "X51005568911.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MR:   D,I,y. (KUCHA i) SDN  BHD",
+    "confidence": 0.38,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "08-08-17",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "3780.00",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LoT:-A &-B , JaLAN KPB",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "SERI: KEMBANGAN SELANGOR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "BOOSTER CABLE XH-ooA",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "CE",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "MOTH\"BALLSQ",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "ECI--/",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "100.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "DIY: GOLD: TWIST: DRILL:MH #S",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "LB/",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "1500.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "~X",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "250.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "HSS tWIST  DRILL+OMM_ #S",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "LG-/",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "400.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "X'",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "330.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "GST, s@%",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "214.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "SHOBo; T. Ro",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "17473.00",
+        "confidence": 0.61
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.75
+}

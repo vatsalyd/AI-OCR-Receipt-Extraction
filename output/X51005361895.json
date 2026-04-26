@@ -1,0 +1,102 @@
+{
+  "filename": "X51005361895.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "FV' MNLMARI",
+    "confidence": 0.21,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "4045.00",
+    "confidence": 0.13,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "470.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "@ST No *Q+o",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "720.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "G+- LA",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "':PM",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Fc=",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "summeR CupxL",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "2301.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "KOTAF &._;DO",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "8.49",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "GSTp +",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "51.00",
+        "confidence": 0.65
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.44
+}

@@ -1,0 +1,122 @@
+{
+  "filename": "X51005724626.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KEDAI PAPAN YEW CHUAN",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "08.42.00",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "270.30",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LoTJALAN BANTING",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "276.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "DENGKIL; SELANGOR",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "NO JALAN AMANup",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "5.20",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "TAMAN DESA",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "248.04",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "PYEPLASTER",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "921.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "1580.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "KAPUR AIR (A)",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "636.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "1530.00",
+        "confidence": 0.78
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.78
+}

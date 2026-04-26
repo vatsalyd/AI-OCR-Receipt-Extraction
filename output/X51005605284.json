@@ -1,0 +1,82 @@
+{
+  "filename": "X51005605284.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "COMPANY",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "5500.00",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Company Reg; Delima",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "NOJalan Wangsa Maju",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "183.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lumpur",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "53300.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Qty FUJI XEROX Descripton EVERYDAY A' M.OoGSM & SR'",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "5500.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "CANONrPGBKEOO=",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "29.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "SR: Code GST Summary% %j Net AmtGSL' 'Tofal",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "83.00",
+        "confidence": 0.73
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.76
+}

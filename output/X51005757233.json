@@ -1,0 +1,132 @@
+{
+  "filename": "X51005757233.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Bi8oz01z",
+    "confidence": 0.11,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "57082.00",
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Biozz",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "[) U(n WHFilii qud Talil",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "862.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "{uoxlGy UGiap",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "un",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Dglo",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "83.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "Ce_ (RegikHoouuiV",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "@BSBGFHIL)u",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "'IrOTAL (eff ,ne)",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "Wadizbaniust @owaa",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "61.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "Hr[guvaa",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "89.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "i#(adzzb",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.25
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.1
+}

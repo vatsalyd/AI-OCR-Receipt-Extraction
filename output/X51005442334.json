@@ -1,0 +1,102 @@
+{
+  "filename": "X51005442334.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "F031+&",
+    "confidence": 0.37,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "28 Mar2015",
+    "confidence": 0.45,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "354.00",
+    "confidence": 0.5,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "F+&",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "31.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "Mar",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "1814.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "'TJalan Tampai Kawasan Paindustrian",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "Tampol ejJahior Bahru; Johor",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "[[d] Meat+ Vege",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "354.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "'siz; toqioooooojVegefable",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Sw@",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "'OASH",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "6820.00",
+        "confidence": 0.31
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.27
+}

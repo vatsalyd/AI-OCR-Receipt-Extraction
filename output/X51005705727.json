@@ -1,0 +1,162 @@
+{
+  "filename": "X51005705727.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KEAIBUWUNEWATHERS;",
+    "confidence": 0.09,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "32148.00",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "CONOSABMADH",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "34.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "N@we@-ALANING",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "2714.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "WANAWAMMECASEKSYEND\"",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "LOOOSHAHALAMSEAngor@de",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "pvaxI@B",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "Gu (@sw)",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "SRECREIASIARIAMNATNGHAdiosu",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "TOTCY",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "4278.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "{olcsw",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "32148.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "fatal",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "9246.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "@ASH",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "6000.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "@hango",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "4225.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "{oalJ",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "258.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "@@DJG@LARENoTrEuWrNAB}",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.22
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.27
+}

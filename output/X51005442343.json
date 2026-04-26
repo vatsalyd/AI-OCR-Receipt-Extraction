@@ -1,0 +1,72 @@
+{
+  "filename": "X51005442343.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "0sz67*",
+    "confidence": 0.18,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "408.00",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "sz",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "67.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "' PASIR CUDANG",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "81700.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "IAUNVOICE Dalet Tansrds",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "{tem \"\"Selespeisor: Jamm XnShS Xfl Nuk isifuce_}Bed csketr _A llclzzoo \"{St)oD: apteg; {Ainaiint {esi \"es S",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "GSSR: feCode, SUMMARY Tptal LNd; Emt (EeUY;ltc_= IexEw ''",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "408.00",
+        "confidence": 0.43
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.32
+}

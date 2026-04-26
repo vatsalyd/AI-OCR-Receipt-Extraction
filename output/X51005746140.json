@@ -1,0 +1,82 @@
+{
+  "filename": "X51005746140.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "P1",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "02/03/2018",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "26.00",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALAN SUBANG JASA",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "SHAH ALAM; SELANGOR",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "40150.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "RECEIPT # CsDATE://",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "SR FEI YAN BRAND YOUNG CORNG (X",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "2333.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "ZRL;ASAM BO]",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "656.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "GST'",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "336.00",
+        "confidence": 0.74
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.67
+}

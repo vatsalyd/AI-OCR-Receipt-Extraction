@@ -1,0 +1,102 @@
+{
+  "filename": "X51005712039.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "L TWO FLORIST & HANDICRAFT",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "9.00",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO.; JALAN MAHAGONI/",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "SEKSYENBANDAR UTAMA",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "'BATANG KALI, SELANGOR",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "44300.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "RECEIPT # CSDATE;//",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "SALESPERSON: OOTIME:\"",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "11.01",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "/\" SAFETY PIN\"",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "SBI",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "700.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "SATIN BIAS TAPEMMXSY",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.76
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.78
+}

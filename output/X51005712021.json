@@ -1,0 +1,132 @@
+{
+  "filename": "X51005712021.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Ie",
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "26.82",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "&A JALAN MERANTIA SEKSYEI",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "BANDAR: BARU BATANG KALI",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "44300.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "yFeack;h'ElacksGhotuaitn",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "88.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "Date.//::PM",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "DescriplionLl Qty PticeT Amountj",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "743.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "SR <=uryA",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "1251.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "mTotai",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "26.82",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "Rourding Adjustment",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "0.02",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Amouni To Be Pald'",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "2680.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "SRD=",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "152.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "GST",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "152.00",
+        "confidence": 0.68
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.59
+}

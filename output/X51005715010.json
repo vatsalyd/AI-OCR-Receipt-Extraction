@@ -1,0 +1,112 @@
+{
+  "filename": "X51005715010.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "watsOnS",
+    "confidence": 0.2,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.74,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ESewmie",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Iis 'cUt 'SCISSORS",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "22241.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "QvS' TEMPQ TWEEZER I",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "64542.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "P LEsUIPESERAG",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "WATSONS BASKET Z",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "95448.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "RUBRBEHG corv) FHH",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "82.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "Loya ] y acc Oumper:C++",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Cjosing Galance",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "2307.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "/;rika",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.35
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.48
+}

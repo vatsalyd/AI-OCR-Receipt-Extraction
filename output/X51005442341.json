@@ -1,0 +1,92 @@
+{
+  "filename": "X51005442341.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Resjiurawi slti3 t\"",
+    "confidence": 0.01,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "84300.00",
+    "confidence": 0.27,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Resjiurawi sltit\"",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "JL, TBRAHIH SULta",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "173.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "',Johor 'BHHRW",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "84300.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "';a",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "67868.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "og/d/j",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "OPi; {PF.FFH",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "998.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "RiQQ",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "170.00",
+        "confidence": 0.58
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.33
+}

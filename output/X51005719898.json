@@ -1,0 +1,82 @@
+{
+  "filename": "X51005719898.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MR ; I;Y (KUCHAI ) SDN  BHD",
+    "confidence": 0.5,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "19-03-18",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "43300.00",
+    "confidence": 0.41,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot&-B JALAN KPB",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "SERI : KEMBANGANc; SELANGOR",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "CUSHION*CM  PLAIN #S",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "'Ezog/",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "tota]: inc] GST @% RM",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "11.90",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "GST : S@%: {",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "67.00",
+        "confidence": 0.47
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.65
+}

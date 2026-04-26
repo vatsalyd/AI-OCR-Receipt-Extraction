@@ -1,0 +1,142 @@
+{
+  "filename": "X51005568885.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ELERCrEEmLigkt sdi Bhd",
+    "confidence": 0.03,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "57.84",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Moti JALANPUTERI/",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "14.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "FuckoNB BELANBOR",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "47100.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "INRIdcBF;r}",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "53477.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "No.Mm",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "APRE #f",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "1802.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "IsyS",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "53843.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Tobl Gtie}",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "9417.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "TotrL",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "56.01",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "TCTAL ITEM/}",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "TctAL @UARTTTY",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "cT Toxwble Anit CBT Ani",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "~SRIE)-%&",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "3.70",
+        "confidence": 0.49
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.32
+}

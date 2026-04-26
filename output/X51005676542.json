@@ -1,0 +1,92 @@
+{
+  "filename": "X51005676542.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.47,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "29/12/2017",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "0.60",
+    "confidence": 0.91,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "|'",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "NO.JALAN AIR PANAS",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No, CSOOODate://",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2017.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "10.60",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "G.I WIRE RMO",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "0.60",
+        "confidence": 0.83
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.84
+}

@@ -1,0 +1,132 @@
+{
+  "filename": "X51005447841.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09/03/2018",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "10.40",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO-G&--JALAN TASIK UJTAMA",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "TRN; CRQ",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "8252.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "A&M SARSAPQML",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "33.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "WALKZRL",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "120.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "OOPLUS REGULARML",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "500.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "WALKZRL",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "190.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Loacker wafer milkg",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "WALK:ZRL",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "2.70",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "flshermans,f s/freea lemong",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "25.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "WALK\"ZRL",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "4.60",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Tatal Includes GST O%",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "10.40",
+        "confidence": 0.76
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.77
+}

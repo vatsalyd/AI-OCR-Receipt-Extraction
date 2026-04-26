@@ -1,0 +1,162 @@
+{
+  "filename": "X51005757282.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Fietz",
+    "confidence": 0.07,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "47810.00",
+    "confidence": 0.03,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ik",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "30374.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "eus/@}",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "@atnsuwalkonawanz",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "{}Putallgtiselngor",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "47810.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "[pa.n)",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "336.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "pesaipii@t MiceQowtt",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "1740.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "BOBMDRAWERCX} GGOSR",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "@Pwxz",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "58.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "QOB",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "ubaaL",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "Cuu@UCL",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "286.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "@agag",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "25150.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "GstnAn@WI x",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "w{",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "439.00",
+        "confidence": 0.31
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.23
+}

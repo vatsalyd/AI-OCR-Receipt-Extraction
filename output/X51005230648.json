@@ -1,0 +1,142 @@
+{
+  "filename": "X51005230648.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "CROSS CHANNEL NETWORKSDN: BHD;:",
+    "confidence": 0.48,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "29/01/2018",
+    "confidence": 0.74,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "36.00",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALAN MERANTISEK",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "34.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "BATANG KALI, SELANGOR;'",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "44300.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "Tel-Fax",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "9678.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "SCHNEIDEREIR TA SWITCH 'sR",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "636.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "'SOCKET OUTLET",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal eaa",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "35.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "o Iqaly",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "SR@A",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Tetal Cccre @E",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "THAWYO",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "gawageb@gmallcom",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "//**PM",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.62
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.57
+}

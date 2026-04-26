@@ -1,0 +1,142 @@
+{
+  "filename": "X51005442386.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "hob/-z",
+    "confidence": 0.07,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "9.00",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LMaiizoje",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Jelen Tampoi T[s kawasan ?edndusiian",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "412.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Tampoi,: Johor Bahr,Joho;\"",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "1200.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "SrzI Yong Tau Foo)",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "SLD #To",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "'SR: (Djodd--d Meat+ #Vege",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "35.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "\" SJO",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "\"etal Bingint",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "6870.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "\"Ti@es",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "20049.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "NetiTojal",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "70.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "OASH: 'chango} SG.q",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "7874.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "SR=Al@r",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.32
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.22
+}

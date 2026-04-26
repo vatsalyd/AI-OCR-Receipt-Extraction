@@ -1,0 +1,92 @@
+{
+  "filename": "X51005605332.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "POPULAR Book",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "14/03/18",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "5.00",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NoJalan %/B, Desa Tun Razak",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "118.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lumpur , Ma lays ia",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "56000.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Tel-/",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "6920.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "LEE WIN  LEE Trans",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "90243.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "CBE Rubber Bandgm",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "7.95",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "'I%",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "X- L~C",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.28
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.65
+}

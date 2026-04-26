@@ -1,0 +1,162 @@
+{
+  "filename": "X51005719906.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Zen and coffee 28 S/8",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "25 Mar 2018",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "10500.00",
+    "confidence": 1.0,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Zen and coffeeS/",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "No,Jalan/",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "624.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "' Kuala Lumpur",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "52200.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Date:Mar:FM",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "27.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Receipt No",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "57269.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Pax",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Table: L",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "Saba shloyaki wazen (mins)",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "Unagt don",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Spicy ASARI Pasta",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "Ebi Mentai Pasta",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "Jasmine Green TeaS",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "1000.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "ExtraTea Cup",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "S @%",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "595.00",
+        "confidence": 0.83
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.78
+}

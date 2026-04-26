@@ -1,0 +1,192 @@
+{
+  "filename": "X51005255805.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SAA 82m WrawILG , @o",
+    "confidence": 0.23,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "40220.00",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SAAm WrawILG , @o",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "82.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "(g) GheHjaen",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "JGEfp (loee'",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "896.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "hbqoWicorWouiNguerQWuEo",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "525.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "EYACVEERINIRCOWRGATLB @@ G",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "'W@_: Etensy",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "dax@W () Rmazizo",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "(-{Ru@oed",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "63.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "E@@",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "102.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "@X 'GE\" E GReuoi@d'",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "MotaL Gm",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "40220.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "{shl 'Elokq@)",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "@TANGB@",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "665.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Godso@rC DT RETURNaRue",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "Rraa{ime 'i",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "20147.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "B GAw",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "84.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "Wesuhv  @- (nv;Rn",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.23
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.14
+}

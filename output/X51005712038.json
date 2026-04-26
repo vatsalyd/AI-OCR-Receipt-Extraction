@@ -1,0 +1,142 @@
+{
+  "filename": "X51005712038.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SWC ENTERPRISE_ SDN BHD",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "28/03/2018",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "3.80",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SEKS Et JALIDEAGOHE >/",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "74300.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "Q(BATANGKALI-)",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "//",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Ix, Od",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "PD",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "3.80",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "SVAR I( IXIao)",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2813.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "siGR:IxAA (X)",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "120.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "PKT , Jxi",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "180.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "LaeLMeetnLaelaen",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "S()",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "28.30",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "'Goods' SLOHly EXCHAMAEAALE WITHIHDAVS",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "Qoods SOLd THAHK Vou FOR;ifou KuEeubunpU Kihd SUPFORT",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.38
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.52
+}

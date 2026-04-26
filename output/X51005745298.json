@@ -1,0 +1,102 @@
+{
+  "filename": "X51005745298.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "99 SPEED Hart S/8 (519537-X)",
+    "confidence": 0.33,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "31-03-18",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "3.99",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot FT:JALAN ANGSA",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "2811.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "KLANG, SELANGOR",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "41150.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "TRILLIUH SG BESI",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "1317.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "INVOICE Nd//T",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "311.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "WPH",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "PluS CAN.ZML (ICE- RHL",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "49.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "HALTA CAN ZML- (ICE) R",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "2.50",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Jr {",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "22.00",
+        "confidence": 0.56
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.54
+}

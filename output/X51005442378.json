@@ -1,0 +1,72 @@
+{
+  "filename": "X51005442378.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TQFQRSHOPPING WTH IpNEWS:cani:",
+    "confidence": 0.17,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "40.00",
+    "confidence": 0.63,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "mVNew catelliie  (",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "1231.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "MAYNEWS RETAJL SE[i-XEXA DISOJESTORESSB",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "JAXnEsICCB?S",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "73.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "ZRCEQ%GoQDse ODo: YaroOQ",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "j/dAN",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.3
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.13
+}

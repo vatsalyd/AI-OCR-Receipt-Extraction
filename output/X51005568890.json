@@ -1,0 +1,102 @@
+{
+  "filename": "X51005568890.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Il HerCiNARE TRADine",
+    "confidence": 0.01,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "12017.00",
+    "confidence": 0.12,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NoeA JALANIMNisTAMAN SEGAR",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "CHIERAS, KUALA 'LUMPUR",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "6400.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "G-'",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "2672.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "GBJK = 'OsnHPM",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "TyporTolal,O@",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "Tola) Inclusive GS::Q",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "SR GROQ",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal'#fo",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.7
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.48
+}

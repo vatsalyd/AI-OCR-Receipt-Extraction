@@ -1,0 +1,112 @@
+{
+  "filename": "X51005442333.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Hozty]:",
+    "confidence": 0.19,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "86.90",
+    "confidence": 0.53,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "{e-Uj",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "67380.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "Jalari Tampoiu K axasan Peindusiian",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "'TampolgiJohor Bahri;Johor",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "'S",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "3370.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "SrejpoioooQoe-Vegelable",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "J{",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "5220.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "GT, @",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "69850.39",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "Oash; Sa.oo",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "890.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "aRrGa",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "651.00",
+        "confidence": 0.55
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.29
+}

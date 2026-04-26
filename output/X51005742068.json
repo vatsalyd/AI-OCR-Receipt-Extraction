@@ -1,0 +1,62 @@
+{
+  "filename": "X51005742068.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "BHPetro] Palekbang",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "24-03-2018",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "600.00",
+    "confidence": 0.66,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot, Mukjm Kampung Laut",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "1626.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "Palekbang_ Kelantan",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "16200.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "PPF P",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "600.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Customer Service",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "2828.00",
+        "confidence": 0.82
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.72
+}

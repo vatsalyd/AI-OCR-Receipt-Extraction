@@ -1,0 +1,142 @@
+{
+  "filename": "X51005806718.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "HCowa@nCSDNehd jote",
+    "confidence": 0.11,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "20875.00",
+    "confidence": 0.29,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "BRi@itGog",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "5844.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "(Ta@kK@MELEKSRASARB@RONG:_ dARE",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "@E@@ERIKEMBANGANSEL",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "{@M",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "TRNC",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "2050.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Cki {SR",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "220.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "@@",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "425.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "'Pki 'JzaSR",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "1310.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "GS@={",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "84.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "~Talloly@o)o",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "@SuG%} Lj",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "@hanga}",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "640.00",
+        "confidence": 0.46
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.3
+}

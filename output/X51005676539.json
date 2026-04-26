@@ -1,0 +1,82 @@
+{
+  "filename": "X51005676539.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "10/01/2018",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "2332.00",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No. CSOOODate://",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "23.32",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "1.32",
+        "confidence": 0.76
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.83
+}

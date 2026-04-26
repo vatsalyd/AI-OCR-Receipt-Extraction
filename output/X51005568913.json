@@ -1,0 +1,122 @@
+{
+  "filename": "X51005568913.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "IKANO. HANDEL . SDN BHD",
+    "confidence": 0.44,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "95837.00",
+    "confidence": 0.38,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NoJalan Cochrane",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "Qate:/Q/",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "Time",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Trans=Staft=",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "95837.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "BOSTRAK WRD . BOXOXI",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "pC,SRS",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "538.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] ' Rounded",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "538.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "GS]\" SR",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "30.45",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Amlt; Exc ] GST",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "55.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "No Qf  Items",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.62
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.58
+}

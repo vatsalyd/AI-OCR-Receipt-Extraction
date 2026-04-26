@@ -1,0 +1,162 @@
+{
+  "filename": "X51005741944.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TAX INVQICE",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "30/11/2020",
+    "confidence": 0.81,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "4195.00",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Subang",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "47200.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "ct-i Liaco_iM Ai",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "ini initiEMP",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "4195.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "PX",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "335.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "RM \"",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "4195.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "EDC MASTER RM",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "4195.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "S;   Standard",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "2.37",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "fard Wumber",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "7897.14",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "Herchant' Number:Cj",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "38429.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "AHARD; Ba Jance",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "412.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Earned",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "41.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "EPQINTS Expiry//",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "2020.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "//",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "2020.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Customer Service",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "2828.00",
+        "confidence": 0.78
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.6
+}

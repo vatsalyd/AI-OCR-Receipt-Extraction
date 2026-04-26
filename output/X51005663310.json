@@ -1,0 +1,122 @@
+{
+  "filename": "X51005663310.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "348 0 >0 |3-",
+    "confidence": 0.4,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "8.40",
+    "confidence": 1.0,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": ">|",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "No, Simpang Off Batu Village",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Jalan Ipoh BatuKuala Lumpur",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Tel & Fax No",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "7191.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "A : No; CS",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "24388.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Dake//",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "10.05",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "OO NOS XSR",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "46.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal 'Item(s)",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "SR%L",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "RAt PLEASE COME AGAIN#Tm",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.45
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.73
+}

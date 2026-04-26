@@ -1,0 +1,152 @@
+{
+  "filename": "20.png",
+  "status": "success",
+  "store_name": {
+    "value": "DolLAR Tree",
+    "confidence": 0.44,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "9/17/22",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "56252.00",
+    "confidence": 0.34,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Storeh(}",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "356.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "W Grand River Ave",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "1941.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Sujte",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "101.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Okewos HI",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "5601.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "SP STICK ACTIVE DEO",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1.82",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "SP STICK SP STICKDEODEO",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "1.82",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "SP STICK ACTIVE DEO",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "1.82",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "SP STICK ACTIVE DEO",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "1.82",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "SPEED STCK A/p ULT SPRT",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "82.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "SPEED STCK A/P ULT SPRT",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "1.82",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "t*r*t**Approved",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "2074.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "AuthfTrace Nupber :/",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "49059.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "//",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.8
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.53
+}

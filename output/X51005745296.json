@@ -1,0 +1,202 @@
+{
+  "filename": "X51005745296.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SUSHI   MENTAI PANDAN: INDAH",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "09-04-2018",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "3100.00",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "no , '-Gi, JALAN PERUBATAN=",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "PANDAN  INDAH, :KUALA LUMPUR",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "55100.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "Tel . +",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "385.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Table T",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "25.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "1280.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Tako-Ba]",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "Sushi",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "180.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "X: SR",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "7.20",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Sushi",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "280.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "580.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "X a.SR",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "100.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Tota/ (Excluding GST)",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Serv , Charge \" (K)",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "2.66",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "GST Pavable",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "176.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] ` (IncJusive of-GST)",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "3102.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Closed:g",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "23.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "SR @X)",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "176.00",
+        "confidence": 0.77
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.73
+}

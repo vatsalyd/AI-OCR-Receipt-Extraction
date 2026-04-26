@@ -1,0 +1,142 @@
+{
+  "filename": "X51005719895.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "WREEN LAne PHARMAEY SDN  BHD",
+    "confidence": 0.07,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "1/8/2018",
+    "confidence": 0.62,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "491.00",
+    "confidence": 0.59,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "' JLa BANGALREPDNG RARU",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "Aae-No /",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1641.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "@ATE//%.AM",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "42.41",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "'_a%",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Zud X ) @Q@",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "'%Wz",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "40.80",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "TuAL'",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "3480.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "DST . #l )",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "0.50",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "TuTAL  peYMeNT",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "34.80",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "NASTER",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "3400.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "BX*'@DD",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "Goows aLD ARE N@RETURNABLE",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.24
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.28
+}

@@ -1,0 +1,122 @@
+{
+  "filename": "X51005764161.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "en)",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "9839.00",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LoT &T;if JALAN AKGSA",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "KLANG; SELANGOR",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "41150.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "J-SIBANG BESTARI",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "131.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "INVOICE  HO/T",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "380.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "@#FN-W}",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "' LEx PERPINSS #ORC: RR",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "1988.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "@i% RM",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "8.99",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "Rouniding Adjustment: RK A",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "Rcunding Rd",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "9890.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "Keep #irvoice for arilicate Tedurds",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.28
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.32
+}

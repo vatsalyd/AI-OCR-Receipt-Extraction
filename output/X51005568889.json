@@ -1,0 +1,82 @@
+{
+  "filename": "X51005568889.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KON KWA KARDWARE TRADING",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "9.35.48",
+    "confidence": 0.64,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "19.00",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NOJALAN MANISTAMAN SEGAR",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "CHERAS, KUALA LuMpuR",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "56100.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "\" ALUMINIUM RODSR",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "19.60",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Type: Tolal",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1960.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal Inclusive GST",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "1960.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "SR SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "19.00",
+        "confidence": 0.83
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.72
+}

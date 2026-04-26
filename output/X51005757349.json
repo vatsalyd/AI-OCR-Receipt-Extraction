@@ -1,0 +1,92 @@
+{
+  "filename": "X51005757349.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "GOLENHKEYMAKER",
+    "confidence": 0.42,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "89100.00",
+    "confidence": 0.12,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JalaniKenm) ?",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "'@ [uchong Selangor",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "470.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "(lebsite(iugoldeikevuakeg com",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "'@RIALGEY",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": ") Q@ @{e",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "WrIVL keV @@",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "otai: @WSub-tot)",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.57
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.3
+}

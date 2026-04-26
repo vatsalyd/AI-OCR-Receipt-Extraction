@@ -1,0 +1,142 @@
+{
+  "filename": "X51005749905.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ENW Hardware Centre (M) Sdn: Bhd:",
+    "confidence": 0.56,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10/03/2018",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "34.00",
+    "confidence": 0.99,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No: GBlk G, Jln PJUA",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Ara Damansara",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "47301.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "9829.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Tel",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "6929.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "HP",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "9829.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "19.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "kgs. Wood Lacquer Thinner",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "SRI",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "kg. Ufixx Putty Filler",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "1.50",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "500.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "x\" xm Sand Paper Roll",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "SR =%",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "1.93",
+        "confidence": 0.88
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.78
+}

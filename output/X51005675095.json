@@ -1,0 +1,142 @@
+{
+  "filename": "X51005675095.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SOJAkIS `",
+    "confidence": 0.47,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "13651.00",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Niees",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "Wlevel GBlezko@s",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "SSL [[DYNaro",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "TZx;IOi@",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "{i_ INNozozoloo",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "@tvjwVovor",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "12703.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "GaRduuavz)e {",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "13651.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "Quringe @t@leo",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "GST@(R",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "z@@d Gay",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "CIS",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "UelusivaECsy",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.26
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.25
+}

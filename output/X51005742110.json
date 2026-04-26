@@ -1,0 +1,92 @@
+{
+  "filename": "X51005742110.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "YONG CEN ENTERPRISE",
+    "confidence": 0.59,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "24.00",
+    "confidence": 1.0,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALAN SUBANG JASA",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "SHAH ALAM SELANGOR",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "40150.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "12.97",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "\"_lulcuhh?",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "7879.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "RECEIPT #: CsDATE;/",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "SRCHAMPIGNONS MUSHROOMS(X",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "2.58",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "BsCv huHnx~ Jshr",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "800.00",
+        "confidence": 0.32
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.67
+}

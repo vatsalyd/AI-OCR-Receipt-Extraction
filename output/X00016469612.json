@@ -1,0 +1,102 @@
+{
+  "filename": "X00016469612.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "900.00",
+    "confidence": 0.81,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Noxt&, JALAN SAGU",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "'Bico JOIHor BAHRU",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "'Date/:PM",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "13.39",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "+RF MODELI I ig CLAY KippY-FISH",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "116.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "PC:) Qoo '",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "19.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "Round; dd Tatal (RM}",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "P-mll }, #-alweh",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "bl @JIz Ww. WW",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.23
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.45
+}

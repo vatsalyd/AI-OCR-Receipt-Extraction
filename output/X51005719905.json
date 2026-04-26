@@ -1,0 +1,102 @@
+{
+  "filename": "X51005719905.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SAINT HEART PASTRY",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "25/03/2018",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "820.00",
+    "confidence": 1.0,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JLN SJ",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "BATU CAVES",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "68100.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "Recelpt #: CSTable",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Staff; AISHAH Date://",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "JumbO SAUSAGE CHEESESR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "3.10",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "JuMbo SAUSAGE CHEESESR",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "310.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "GARLIC CHEESESR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "0.46",
+        "confidence": 0.8
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.82
+}

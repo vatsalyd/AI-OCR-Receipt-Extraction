@@ -1,0 +1,62 @@
+{
+  "filename": "2.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "~Alvekiyotesdbees] PBS5WCF",
+    "confidence": 0.02,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "8429.00",
+    "confidence": 0.27,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "~Alvekiyotesdbees] PBSWCF",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Hsri AVENC",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "5669.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "OPH=",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "61.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "ATHLEL {",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "19.00",
+        "confidence": 0.66
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.37
+}

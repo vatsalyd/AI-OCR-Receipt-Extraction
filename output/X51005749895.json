@@ -1,0 +1,162 @@
+{
+  "filename": "X51005749895.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MR 0.I (M) SDN BHD",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02-03-18",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "790.00",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot-' & *-B JALAN KPB",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "SER [ KiMBANGAN SELANGOR",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "FZO/",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "54.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "X+",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "47.80",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "SHTFLDTOX\" FIK(L; MP_ #S",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "600.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "WAo",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "SPONGE KOREA",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "AR/",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "312.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "VANCE  LIGHTER : IsbVTo#S",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "WB{/^",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "100.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Item()Qty(s)",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "GST' s@%",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "4.07",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "DPERATOR 'TADc ~AlIM: ABDUL",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "' DAY-W:TH: RECEIPT",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.54
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.64
+}

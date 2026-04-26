@@ -1,0 +1,132 @@
+{
+  "filename": "X51005806678.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KKatSoN€URNSHINGSDNHD",
+    "confidence": 0.04,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "82079.00",
+    "confidence": 0.1,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "+((D)) Wvel",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "P-Melatntittann",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "11.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "}, JalanBandar lelatil",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "355.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "Kwala Wumpu",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "58100.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Qate.+",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "20.38",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "@escnqtion: @ountR}",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "@arcodez: {i",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "82079.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "Totairm '",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "70280.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "@@hange",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "GIB / \"@E(RW) GST(EI)) . Totat[ruw)",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "SR} ~@gsTue)",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "3880.00",
+        "confidence": 0.44
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.26
+}

@@ -1,0 +1,222 @@
+{
+  "filename": "X51005757308.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "2ued3o4",
+    "confidence": 0.04,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "GB12-21-22 =. 90",
+    "confidence": 0.15,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "28350.00",
+    "confidence": 0.27,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "uedo",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "WRa@Blogd",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "809.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "CO qogi",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "IlohJALANPBL",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "~RAHASAIIPernouStrtan BalAkonNo",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "IOOTSER; TRE KeACANb -selanGQF",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "Rcz",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "iLeo\"pgo",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "GB--=",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "(Ks_x",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "39.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "dfg_ iagogo",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "@lzog",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "87.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "QAPE nae Gm)",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "78.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "WC",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "88.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "@'eG",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "ggg) '",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "itedg))@ @tg))",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "Totadi)sSRV)",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "21550.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "GSt @B inluded} in t@otal) RI",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "622.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": ")_shZvR@",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "882.00",
+        "confidence": 0.25
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.27
+}

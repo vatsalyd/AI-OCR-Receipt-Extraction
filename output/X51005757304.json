@@ -1,0 +1,132 @@
+{
+  "filename": "X51005757304.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "8000@2 @Wu W eunbi",
+    "confidence": 0.01,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "3584.00",
+    "confidence": 0.55,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "@@Wu W eunbi",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "CONPAI M(Big",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "phONE",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "npc}",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "iR",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "708.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "{lasticr fatks",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "8203.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "Sx",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "89015.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "{z",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "33.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "WSD",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "GST (.\"",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2023.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "' '",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "2800.00",
+        "confidence": 0.61
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.26
+}

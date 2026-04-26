@@ -1,0 +1,142 @@
+{
+  "filename": "X51005719904.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Yam Fresh",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "2018-03-18",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "52100.00",
+    "confidence": 0.23,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No,_ JaTan Rimbunan Raya",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "Kua a Lumpuir",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "52100.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "Tel: ()",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "5520.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Bi/h: No_-Dine In",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "3246.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Date=",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "ROS Uyster Mee Rmg",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "ABlackSugar Ice RM",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "Isz: Pudding Soybean RMG",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Grand Topa] RM",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "2930.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "(BiInclusive ofX GST RMJ ,)",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "66.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "Tash RHO",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Qoj----::Rainny '--[I]",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "3246.00",
+        "confidence": 0.53
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.62
+}

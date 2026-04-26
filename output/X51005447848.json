@@ -1,0 +1,212 @@
+{
+  "filename": "X51005447848.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "LIAN CHi PU TIAN VEGETARIAN",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "06/01/18",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "47400.00",
+    "confidence": 0.24,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALANS/",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "11.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "TAMAN SEA",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "47400.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "Tel",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "669.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Table",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "Date//:PM",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "17.26",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "(S)'",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "15.90",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "85.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "(S)",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "13.90",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "1473.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "(PCS)",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "12.72",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "(POT) @",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "3.18",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "(B)",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "1.50",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "3.18",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "Gross Amt",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "47.80",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "GST (%)",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2.86",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Net Amt",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "53.55",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "SR%",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "2.86",
+        "confidence": 0.79
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.84
+}

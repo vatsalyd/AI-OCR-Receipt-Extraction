@@ -1,0 +1,202 @@
+{
+  "filename": "X51005763999.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Segi Cash 8 Carry Sdn, Bhd/31704I-W)",
+    "confidence": 0.28,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "Jan 2018",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "67399.00",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Ptq Sek.U? _ Shah Alaq",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "1792.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "Invoice Nq",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "62513.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Date`JanD:pm",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Counter",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "\"x(Wisc:)",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "x'Z",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "126.88",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "x'",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "WIN CENDOL  (GROSSSKG NET:JKG)",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "J%'",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "7480.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "AjiNOMoTo,XxG",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "x;OQ\"",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "SEGIZLEMBU EMAS QIL: IkG+",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "XP",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "ABC TEFUNG UBIDsiKG'",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "QQQ",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "0.20",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "Npf items",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "11.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "Kissed Foint;Today",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "659.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Ayvg?",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "2271.00",
+        "confidence": 0.21
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.49
+}

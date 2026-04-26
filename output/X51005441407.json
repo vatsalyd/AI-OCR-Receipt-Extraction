@@ -1,0 +1,112 @@
+{
+  "filename": "X51005441407.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Geoventure",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "5/3/2018",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "15.00",
+    "confidence": 0.99,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot| Boulevard",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "~Jalan Kanar i._ Bandar Pichong Jaya",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "TEL=",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "255.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "'pate//",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "52.33",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Table No (",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Tiger Buckat",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "GTGOO O+:O",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Scrvice Chr g ( Inc/: GST _\"_ RM",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "83.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Tota Sas Inc | GST `) RM",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.66
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.76
+}

@@ -1,0 +1,112 @@
+{
+  "filename": "X51005605286.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "AEON CO ,  (M) BHD  (128926-H)",
+    "confidence": 0.27,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "6.90",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "RD  FLR,  AEON  TAMAN MALURI SC",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "CHERASKUALA  LUMPUR",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "55100.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "MON-SUN:oQHRSHRS",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "2200.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "n_t",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "OSR",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "59.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "SR @'",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "33.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Tota|",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "33.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "//;\"",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "23885.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "TEL---AEON ()",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "2866.00",
+        "confidence": 0.42
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.58
+}

@@ -1,0 +1,92 @@
+{
+  "filename": "X51005719862.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SFEED Mrt.S/8 (519587_X)",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "3.00",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LQt TJALAN ANGSA",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "2811.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "KLANG SELangoe",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "4450.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "LAMAN' RINBUNAN",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "1774.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "INVQICE Nd'/T",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "PH_ Gi",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "2418.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "LaBoosI-DRiNKING NATER Crheiu",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "2485.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "NE@BuN FCASTER OPcs Rlizzo",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.32
+}

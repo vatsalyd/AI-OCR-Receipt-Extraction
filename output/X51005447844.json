@@ -1,0 +1,102 @@
+{
+  "filename": "X51005447844.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "RESTAURANT J IAWE |",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "23/2/2018",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "110.00",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JLN ASIK UTAMA",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "KL",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "57000.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "POS No",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "Date//",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "Tab le",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "ITEH QTy UP (RM) D / SC () Ant: (RM)",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Pu Er (-)",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "(-)",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.78
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.8
+}

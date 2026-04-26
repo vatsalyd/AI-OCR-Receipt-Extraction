@@ -1,0 +1,182 @@
+{
+  "filename": "X51005442361.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Morganilelde",
+    "confidence": 0.52,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "Date: 2018-03-231",
+    "confidence": 0.29,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "593.10",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ozo",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "916.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "\"Comipany tig' lijK",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "GSTog nD; p",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "71.10",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Lt:Floac TSky Avenue; Centing Aiigh ands",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "PababgaFaliang Malavsia",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "69000.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Invoice no;'",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "39121.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "231.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "Rlbs Phatter: SR",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "25990.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "Tiaighty; Space; Rib; # Fyll SR '",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "10590.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "Halem'",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "1390.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "Becr , Casy; Appile: jofito",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "Eri S Garven Slalkd",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "sahi+z'",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "Sub-tata",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "59310.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "(Incjusive) GSF'",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "3357.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "='",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.48
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.36
+}

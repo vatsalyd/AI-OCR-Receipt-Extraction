@@ -1,0 +1,82 @@
+{
+  "filename": "X51005444045.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "99 SFEED HART S/B {519537-%)",
+    "confidence": 0.46,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "19-03-18",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "1140.00",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot P,T;JALHR ANGSA",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "28133.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "KLAHG, SeLaNCWR",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "41150.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "DESSRI HARTAMAS",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "INVOICE No ;e//T",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "138.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "QBFM",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "SUIQWIcK- OSEXNL RHII",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.3
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.43
+}

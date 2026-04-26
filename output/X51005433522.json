@@ -1,0 +1,92 @@
+{
+  "filename": "X51005433522.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Ao3o3o",
+    "confidence": 0.19,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "824.00",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Aooo",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Jelam _ Reaeyi",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "Invales #: OR[aooc",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "SRJCge '-Vegetabte; V",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "GsT @",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "88548.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Peyment Mode\" NerZotan",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "88.20",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "BAR Thenk {Pulce nclusiva_ ZouIneandFoliov Usoneacebooki WAnG RCE@PEblAS: 'aSt REC Noiussei: SorjeAganri' igete; JAYA'",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "14.40",
+        "confidence": 0.35
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.19
+}

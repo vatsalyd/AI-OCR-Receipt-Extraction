@@ -1,0 +1,62 @@
+{
+  "filename": "X51005577192.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "EAGLoz EEAYTERPRISE",
+    "confidence": 0.17,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/12/2017",
+    "confidence": 0.48,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "40.00",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NoJALAN PBS",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "42.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "SERI KEHBANGAN",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "45300.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "RECETFI #CSQOODATE;-//",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "2017.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "SRETAFE 'DFPBMKXGY CLEAR E_PY)-ECS",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.49
+}

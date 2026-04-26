@@ -1,0 +1,102 @@
+{
+  "filename": "17.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "to ,Hln Sa4 bock 8,806' recelpt for uour, chunte",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "36.00",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "to ,Hln Sabock' recelpt for uour, chunte",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "8806.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "ID; %KZGFISLZFF",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "Bamarzo OP# dnt FI o",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "@ePOH zo",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "33.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "CG",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "96.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "GaxpabiGi pJE",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "47.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "avOCaDI agogoodeek/",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "@Iea",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.26
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.39
+}

@@ -1,0 +1,102 @@
+{
+  "filename": "X51005676545.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "}}",
+    "confidence": 0.21,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "15.53.00",
+    "confidence": 0.98,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "6.36",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "O.t",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "1109.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "NO.JALAN AIR PANAS",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No CSODate;//",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "6.36",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "GLOVEZOO(PER PAIR",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "0.36",
+        "confidence": 0.86
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.8
+}

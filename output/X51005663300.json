@@ -1,0 +1,102 @@
+{
+  "filename": "X51005663300.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 ig 02 0| 3",
+    "confidence": 0.59,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02/02/2018",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "7.00",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ig|",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "No, Simpang Off Batu Village",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Jalan Ipoh BatuKuala Lumpur",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Tel & Fax No",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "7191.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Invoice N : CS",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "24146.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "Date;\"//",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "10.06",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "O.NOS XSR",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "SR%",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.84
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.72
+}

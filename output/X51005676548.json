@@ -1,0 +1,122 @@
+{
+  "filename": "X51005676548.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "14.24.00",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "10.50",
+    "confidence": 0.95,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "\"\"",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No. CSOOODate://",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "3.18",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "7.95",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "'HOES HANDLE",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal Qfy TT",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "0.63",
+        "confidence": 0.81
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.8
+}

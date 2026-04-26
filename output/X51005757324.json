@@ -1,0 +1,122 @@
+{
+  "filename": "X51005757324.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "iKRE @ziavs: () son eHD)",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "90188.00",
+    "confidence": 0.1,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "m 'jJALAN (PB(",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "(SERT EtlbanGAn SELANGOR",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "(oipuchonGe",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "MRAC @BVIron TR-R =oQH(SR)) { G",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "IAUO",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "612.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "{}`)",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "28890.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "SINGLI BEOSHIEE SEl-}",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "68.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "i@edg)} &@%yG)}",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "QanGB RUOsc",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "GS' @{inclluded} in @otai Re}",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.28
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.24
+}

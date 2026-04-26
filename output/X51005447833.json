@@ -1,0 +1,122 @@
+{
+  "filename": "X51005447833.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Sun Wong: Kut SDN  BHD",
+    "confidence": 0.18,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "21/02/18",
+    "confidence": 0.81,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "17.00",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Ho-H",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "20966.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Site",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "46.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "JLN: SuNGEI BESI",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "176.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA' Lunpur",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "57100.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "itre Punp",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Fuel SaveRM.C",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "RMlitre",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "//",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Diesel & Petrol Rons",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "v}\" (b) GST Ac t",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "2014.00",
+        "confidence": 0.67
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.71
+}

@@ -1,0 +1,122 @@
+{
+  "filename": "X51005663311.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "LIM SENG THO HARDWARE TRADING",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "700.00",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "||",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "No_ Simpang Off Batu Village",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Jalan Ipoh BatuKuala-Lumpur",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Tel & Fax No",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "7191.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Invoice No:: CS",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "24399.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Date//",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "11.40",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "NOS XSR",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "SR%",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "0.40",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "+#+#** THANK YOU Kt**m",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "PLEASE COME AGAIN",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.58
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.81
+}

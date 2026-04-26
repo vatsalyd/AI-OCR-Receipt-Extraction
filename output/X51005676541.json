@@ -1,0 +1,132 @@
+{
+  "filename": "X51005676541.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 L8 0 €",
+    "confidence": 0.55,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "03/01/2018",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "9487.00",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No. CSOOODate://",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "13.78",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "\" ROLLER SET",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "40.28",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "LT TOPLUS EMULSION PAINT",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "36.04",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "4.77",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "5.37",
+        "confidence": 0.82
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.88
+}

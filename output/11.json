@@ -1,0 +1,182 @@
+{
+  "filename": "11.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "WBBE",
+    "confidence": 0.12,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "94135.00",
+    "confidence": 0.38,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "REEEEZT",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "144.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "PL TORTILLA ;' B",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "699.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "{VCAGE FREE 'ALi ,WhtT",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "369.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "BLACK BEANSB",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "1729.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Frozgn ,Kanpoe?,p,'",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "2499.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "Whoig  Sfrauberrfes:. @",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "21.99",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "QG' LR  cottaGE 'CHEB",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "498.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "MRHI HAKI-FILLETS",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "8.99",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "s{' off: (J } WC FII]-`",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "Californla HarvestB",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "69.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "PLUMS ; BLack  cvB",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "2.15",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "ITEH ~",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "4040.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "NHP: SLICED :OVEN: RO:|",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "3992.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "NkP ' SLICED HICKORY",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "3.99",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "\"GALA\" APPLEs'",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "326.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "ITEH",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "94135.00",
+        "confidence": 0.74
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.51
+}

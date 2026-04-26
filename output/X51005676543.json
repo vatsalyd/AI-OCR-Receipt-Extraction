@@ -1,0 +1,112 @@
+{
+  "filename": "X51005676543.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "348.'0 | 01+",
+    "confidence": 0.19,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09.28.00",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "73.25",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'|+",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No: CSOODate:://",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "3.18",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "10.07",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "/\" PLASTERING TROWEL",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "0.75",
+        "confidence": 0.9
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.82
+}

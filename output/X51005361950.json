@@ -1,0 +1,82 @@
+{
+  "filename": "X51005361950.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "DAI",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "24-01-18",
+    "confidence": 0.6,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "2.50",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'KLANG ~Elnop",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "41150.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Ijok",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "106.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "INVOICE No %.//uq",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "Io:H",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "GARBAGE BAG (BLUE}c RLl",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "25.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "BAPRAGE BAG {CREEHWRHL_z",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.31
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.3
+}

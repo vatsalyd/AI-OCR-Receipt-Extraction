@@ -1,0 +1,112 @@
+{
+  "filename": "X51005361923.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "a EUTEREREEawBuD:",
+    "confidence": 0.05,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "50424.00",
+    "confidence": 0.03,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "@ Jalan Tfok Rermai",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "Oz//'@ashier} I)",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "Mziydag; Prife AMea",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": ")iro}",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "Wp 'S",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "Toel ICTIZ",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "620.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "DABE",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "50424.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "GiteJadlagad @o Iai",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "8424.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "odds Eolx Ul; Exchangable",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.25
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.12
+}

@@ -1,0 +1,182 @@
+{
+  "filename": "X51005268408.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "98; @7EE0 Mert; Si@ 49495372x)4",
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "70503.00",
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "@EEMert; Si@x)",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "'Los a' Jalenaenca",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "onGongok",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Q-@D,%(Qnj",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "54372.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "DZNGBw'@o",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "47.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "GASiRE coacTe' Sjaid",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "GELC OkG ' JRis;%",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "THETNG; DAT; %< UHEAT (RNY;O",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "RDSE,SuE tDE aEck; ~ig",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "USWNS #-E'TRHsH",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "59.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "Totel Sales (Inciigive ICSIAURM'",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "39.78",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "'Rounditg /dgustmerdt ,RM'",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "'Chanoe:_ IRM",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "7020.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "da",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "hapk-Wqu; Wcase (Cixe; iagjtp",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "'Kzep ghe @avoice dapclleabje Returng",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.23
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.08
+}

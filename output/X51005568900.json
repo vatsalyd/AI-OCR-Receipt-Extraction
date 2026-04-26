@@ -1,0 +1,92 @@
+{
+  "filename": "X51005568900.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MR; vD:AY SDN < BHD",
+    "confidence": 0.34,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "43300.00",
+    "confidence": 0.32,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LoT:-A; &:-_ JALAN` KPB",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "SERI ; KEMBANGAN SELANGOR",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "PAdLOCK' ST-P:OMM",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "88.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "z/",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] Inc] GST@% RM",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "GST: S@% '",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "56.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "SHOZtoTRo",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "20832.00",
+        "confidence": 0.71
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.64
+}

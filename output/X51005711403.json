@@ -1,0 +1,162 @@
+{
+  "filename": "X51005711403.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "19-03-2018",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "9.10",
+    "confidence": 0.99,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No,Jalan Temenggung/",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "SeksvenBandar Mahkota Cheras",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Cheras Selangor",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "43200.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "440.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "220.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "HerbaTea",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "x;SR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "170.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] QTY",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Tota| (Excluding GST)",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "8.59",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "GST pavab]e (X)",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "51.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] (Inclusive Qf  GST)",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "910.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "SR (@x)",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "51.00",
+        "confidence": 0.79
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

@@ -1,0 +1,122 @@
+{
+  "filename": "X51005677339.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "g.1r02,k/6",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "05/02/2018",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "63.50",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "g.rk/",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "LOT--JLN/",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "53000.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "IVAN_KCNGI@HOTMAIL.COM",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "GST ID :'",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "74.12",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No. CSDate://",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "Castier USER Time",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "{Ju}&)R",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "'Valt",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "310.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "SR() %C",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.6
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.59
+}

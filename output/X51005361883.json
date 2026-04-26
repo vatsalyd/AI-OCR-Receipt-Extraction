@@ -1,0 +1,102 @@
+{
+  "filename": "X51005361883.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TEL HENG STATINERL",
+    "confidence": 0.4,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "460.00",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "N<sJA[AN BEEAEX; BATA Je DERIUNTAS",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "45600.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "GST Ne",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "399.13",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "ReceiptWox C@ale;/",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "12018.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "JIANYu STELL RuLeRCM THick",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal-Qty",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "480.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "RQ[NDING",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "0.28",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "Notef ) Indicated The ltemSbld Has Been Related",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.34
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.49
+}

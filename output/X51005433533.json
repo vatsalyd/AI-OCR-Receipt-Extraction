@@ -1,0 +1,112 @@
+{
+  "filename": "X51005433533.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ZHeNG Hui :",
+    "confidence": 0.33,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.56,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'PERNAGAAN:i: V PERMASi",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "'BANDAR NojALAN{jOHOR BARU BAHRU IPERMAS JAYA: FAX",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "8798.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "'\"TEl 'GSTNoxC{og",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "824.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "taim; SRSRE\"\" SR,C 'KQBELs\" ([F \"TRUACUT GitE 'PAINT CO,G/iM)= Ga GAipt \"Q%] \"CUTTING DlSC \"not# T'BRusH WELDING (Pa;{\"ooc:cc \"c {Toc",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "\"{jj+ ~r*SR csiSR DIAMOND SR C\"(PAINT 'LAMBWOOL '[zjCory ) PAINT ' \"'YANDAY GnilotBRUSK, 'gel&a: 'BRUSH: TONGZOVEsion\" 'ROLLERREFILC:s,{pd -OPCS ucC 'C",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "{e_ SR*WECDING GLASS CLEARI FC I# WELDINGGLASS (BLACK) JPC: ' @nico)=*oTc",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "SR: AEc BROOMf GAigo} 'GBo[ {Nostio CMNIRONHAWDLE; ' LCWHANDLEXaX.C",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "240.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "SRZ ~Toar SISTEELDUSTPANfF",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "313.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "Tota[ GST = T{RM) +d",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.41
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.37
+}

@@ -1,0 +1,92 @@
+{
+  "filename": "X51005806685.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ADVANGOC@MRAN",
+    "confidence": 0.42,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "79100.00",
+    "confidence": 0.16,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NObzelanWangsadelimar",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "okuala Lumpu",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "6330.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "@BB*.'",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "53.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "@asher '@od",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "otalllclueivecsns",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "79100.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "SR]@O",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "29.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "ToaiTea",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "2910.00",
+        "confidence": 0.51
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.33
+}

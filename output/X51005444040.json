@@ -1,0 +1,72 @@
+{
+  "filename": "X51005444040.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "BIG",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09/03/18",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "133.70",
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot.Jalan Batai",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lumpur",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "50490.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "Evian Mineral WaterxL",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "125.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Fresh Cut Honey Jackfruit Peeledog",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "=%",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "6.06",
+        "confidence": 0.72
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.81
+}

@@ -1,0 +1,122 @@
+{
+  "filename": "X51005719893.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Kl Vkgalbi Sharis",
+    "confidence": 0.09,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "2018-01-05",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "10100.00",
+    "confidence": 0.49,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No.J-G-, Soho: KT, Solaris Mont Kiera",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "KL",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "480.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "TEL)OS",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "5567.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "'[Sales]--::PosNo",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "86.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Fried RicePax()",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Item (IncJusive of GST)",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "7100.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "TUHL",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "7600.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "GST  @%",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "402.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "S-GST",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "402.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Table Ib: [Hall]",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.46
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.76
+}

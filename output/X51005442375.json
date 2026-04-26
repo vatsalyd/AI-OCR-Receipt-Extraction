@@ -1,0 +1,122 @@
+{
+  "filename": "X51005442375.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "FJoaz Wz #",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "6074.00",
+    "confidence": 0.01,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Mazj",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "88.26",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "(-)",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "Jalen Tempo ZIs Kavasan Petindusyjan",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "42.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "TanpolgJohoi Dahiy Jahot",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "1200.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "ER; tONpooege",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "6074.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "SR:JoO(oDQQo-Filed Nopdle Y}",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "57.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "Tatal Amounb",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "38.50",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "'@",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Neittolai 'g",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "SR-SI,'",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "448.00",
+        "confidence": 0.34
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.25
+}

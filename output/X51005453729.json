@@ -1,0 +1,102 @@
+{
+  "filename": "X51005453729.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "N0.32 43300 SERI LANHING 833, TAMAN JALAN KEMBANGAN {162761-M)' SERDANG STATIONERY SR V9, RAYA, SEKSYEN SDN BHD 9,",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "5.00",
+    "confidence": 0.62,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NSERI LANHINGTAMAN JALAN KEMBANGAN {-M)' SERDANG STATIONERY SR VRAYA, SEKSYEN SDN BHD",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "No Cs",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "20242.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Totel _ Amt Incl GST @",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "64.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Paid Amouat",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "79.50",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Toud Qty Tonder",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "20.50",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "'GST Summary Amount",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "101.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "Ci-_ 'So",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "4.62",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "Far anv _ analiin THANK nleast YOU cantact _e",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.51
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.71
+}

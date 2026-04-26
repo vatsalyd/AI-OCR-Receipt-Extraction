@@ -1,0 +1,92 @@
+{
+  "filename": "X51005724554.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KEDAI PAPAN YEW CHUAN",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "101.76",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LOTJALAN BANTING",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "276.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "DENGKIL, SELANGOR",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AMAN",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "TAMANDESA",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "101.76",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "BESI Y(CQ)",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "5.76",
+        "confidence": 0.84
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.82
+}

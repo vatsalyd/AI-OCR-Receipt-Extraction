@@ -1,0 +1,102 @@
+{
+  "filename": "X51005677334.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "11.33.00",
+    "confidence": 0.97,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "82.68",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALANAIR PANAS",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No CSODate://",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "/BATU (BAG) {",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "50.88",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "KG RENDEROC PLUG",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "4.68",
+        "confidence": 0.81
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.82
+}

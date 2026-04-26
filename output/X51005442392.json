@@ -1,0 +1,72 @@
+{
+  "filename": "X51005442392.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "0 A4+2 ti {AAm#X 77o3- eA# 4 6a 6'743778e 77\"0 Wro_cgS",
+    "confidence": 0.1,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "3710.00",
+    "confidence": 0.52,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Makoje{",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "'JJalan TampolIKawasan Perlndusirjar",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "Lepi SZjQ SR.[Q- 'Afy' Meat +Veg; {*: Toral'",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Toial Amount'",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "6740.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "si-q[iGSTSunviary (Aoipks)', /Tazsf",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "70.00",
+        "confidence": 0.35
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.23
+}

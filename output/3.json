@@ -1,0 +1,82 @@
+{
+  "filename": "3.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Ahaestaoo\" EanGacWiocouei",
+    "confidence": 0.02,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "15483.00",
+    "confidence": 0.18,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "i-eiF",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "77.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "' B:R} Irm",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "ziS Ek",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "ES",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "GRKS'",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "7874.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "\"Scan: LVE: iteceipts",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.29
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.29
+}

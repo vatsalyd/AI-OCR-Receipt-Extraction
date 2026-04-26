@@ -1,0 +1,92 @@
+{
+  "filename": "X51005724629.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Cele R",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "174.90",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LOTJALAN BANTING",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "276.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "DENGKIL, SELANGOR",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "NO JALAN AMAN",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "TAMAN DESA",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "174.90",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "BR.c AIXM",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "'SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "9.90",
+        "confidence": 0.83
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

@@ -1,0 +1,122 @@
+{
+  "filename": "X51005685355.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "RESTORAN IBRAHIN MAJU SB_",
+    "confidence": 0.45,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "19/03/2018",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "43000.00",
+    "confidence": 0.17,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No., GROUND FLoor , JALAN REKO SENTRAL",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "TaMan REKQ SENTRAL;KAJAnG",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "43000.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "TIHE//;*PM",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "44.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "SELF SERVICE",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "1000.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "MAKANAN",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "230.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "MAKANAN",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "MAKANAN",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "fota] RM",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "5.30",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "GST% Paid \" RM",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "//*:PM",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.48
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.7
+}

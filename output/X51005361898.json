@@ -1,0 +1,142 @@
+{
+  "filename": "X51005361898.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TED HENC STATIONErY & BddkS",
+    "confidence": 0.09,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "5/01/2018",
+    "confidence": 0.63,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "312.00",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'ICae-)",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "37.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "No:JALAN DESAC;WATANG DERIUNTA[",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "45600.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "TEL,-FAX:-J",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "949.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "GST No::?",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "13058.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Receipl No;: C[Date://",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "\"=",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Niso Ac-LAMINATING FILM",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "Tetal Qty",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "52.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "ROTINLING ~",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "0.02",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "CASTI PAIT",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "55.10",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "SR @O",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Note; ( J Indleated' The Iter: Sold; Haa BeenRelated",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.49
+}

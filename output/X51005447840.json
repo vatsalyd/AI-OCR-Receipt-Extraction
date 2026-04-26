@@ -1,0 +1,142 @@
+{
+  "filename": "X51005447840.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "14/03/2018",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "8.20",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO-G--JALAN TASIK UTAMA",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "//:PM",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "TRN: CRO",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "8964.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "WALL'S TOPTEN CHOCOLATEML",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "73.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "WALKZRL",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "1.60",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "WALL'S TOPTEN CHOCOLATEML'",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "73.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "WALKZRL",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "1.60",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "MAGNUM ALMONDML",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "WALKZRL",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "450.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Cloudplusg",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "22.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "WALK- ZRL",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "0.50",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "\"Tatal Qty",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "8.20",
+        "confidence": 0.61
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.81
+}

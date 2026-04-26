@@ -1,0 +1,82 @@
+{
+  "filename": "X51005724627.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KEDAI PAPAN YEW CHUAN",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "77490.00",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LOTJALAN BANTING",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "276.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "DENGKIL, SELANGOR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "NO JALAN AMAN",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "TAMAN DESA",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "174.80",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "990.00",
+        "confidence": 0.85
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

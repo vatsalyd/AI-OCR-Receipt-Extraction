@@ -1,0 +1,162 @@
+{
+  "filename": "X51005230657.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "CROSS CHANNEL NEIWORK SDN: BHD;",
+    "confidence": 0.54,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "795.00",
+    "confidence": 0.91,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'JALAN MERANTNSEK",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "BATANG KALI, SELANGOR\"",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "44300.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "Tel '-Fax",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "9678.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "ZOMMHERO PVC CONDUIT PIPE",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "1.80",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "IAPVCCONNECTOR @,SH",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "1.91",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "R&B-CICLPMMXPCSS",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "CABLECLPS @",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "35000.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "\" X\"APVC NUT BOX",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "53.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal Amt lncl GST @%k",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "7.95",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Patd coige; hange",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "205.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Iolalol; ender~AQQ",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "SR @A A aa  A aa Fen iiEeeaenned",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "0.45",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "For any enqulry please emails",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "QAM",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "33312.00",
+        "confidence": 0.56
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.48
+}

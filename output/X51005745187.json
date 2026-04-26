@@ -1,0 +1,112 @@
+{
+  "filename": "X51005745187.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "GONDX S(i_D ARE Not RETUKNABLE: (TSNla: YIU",
+    "confidence": 0.02,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 0.95,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SHAII ALAM SEL",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "40030.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "DSTCCZAY- Tt",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Il Dalll L",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "i TTI",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "878.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "u(,\" SR",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "CRISPO MlNxak SiPiOG",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "Zotal = Sales",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "2120.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Ctiange",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "7880.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.74
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.43
+}

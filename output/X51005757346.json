@@ -1,0 +1,142 @@
+{
+  "filename": "X51005757346.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "IRH I (EsoneH",
+    "confidence": 0.15,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "86067.00",
+    "confidence": 0.27,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "REGe",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "86067.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "(SERI KELC IGAle",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "42300.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "GST: JD",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "852.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "@OUBLE CXor eox MoXiod @CedqGS}",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "A'",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "PLASTEC IBAGST}",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "78.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "gz)",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "520.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "@tede) @WVG)) g",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "Iotal) @gGSuee} @W Jbiklo",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "CASRL (RU",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "6030.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Qhne RI)",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "23890.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "GSI @{ueiuded) iq) @otall RW",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "1948.00",
+        "confidence": 0.39
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.25
+}

@@ -1,0 +1,112 @@
+{
+  "filename": "6.JPG",
+  "status": "success",
+  "store_name": {
+    "value": "MOMI & TOY'S 83+0i ~7",
+    "confidence": 0.19,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "26/01/2015",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "1760.00",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "MOMI & TOY'S+i ~",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "LippemaagagvKenang",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "@indgreek} nazegykctena",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "4888.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "Pax:QP: Gunawan' Gunawan",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "ef!Heaa",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "8813.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "C Rcpt#//",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "/\"",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Thank_yotor.tasting",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "Qr; Meltjngly Crepe",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.74
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.61
+}

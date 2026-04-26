@@ -1,0 +1,122 @@
+{
+  "filename": "X51005724624.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KEDAI PAPAN YEW CHUAN",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "76/03/2018",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "13568.00",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LoTJALAN BANTING",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "276.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "DENGKIL, SELANGOR",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "NO JALAN AMAN",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "TAMAN DESA",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No. CSDate;//",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "101.76",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "BESI Y(CQ)",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "33.92",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "BESI R(CQ)",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "6.50",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "7.68",
+        "confidence": 0.84
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.8
+}

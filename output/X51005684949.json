@@ -1,0 +1,122 @@
+{
+  "filename": "X51005684949.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "WESTERN EASTERN",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "26-02-2018",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "42.00",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JLN: SUL TAN AZLAN",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "46.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "Hah_KUALA LUMPUR",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "7678.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "REG",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "27.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "KL",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "35857.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "CLR P. s*A/A",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "RM",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "42.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "GST% _ RMO",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "42.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "IROUND ING ~",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "==",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.36
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.76
+}

@@ -1,0 +1,102 @@
+{
+  "filename": "X51005745214.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "97 SPEED HART S/9 (519537-X):",
+    "confidence": 0.17,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "07-02-18",
+    "confidence": 0.81,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "4534.00",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LOT P,T;JALAN ANGSA",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "2811.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "KLANG SELANGOR",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "41150.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "PT SS",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "INVOICE NO//",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "70305.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "O:PH '",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "LYCHEES: IN SYRUP:Rhio",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "14.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "e' X Rh",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "338.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "YCSR GULA*KCA RKizs",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "20.20",
+        "confidence": 0.42
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.58
+}

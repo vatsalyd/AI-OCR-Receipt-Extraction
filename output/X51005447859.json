@@ -1,0 +1,72 @@
+{
+  "filename": "X51005447859.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "14/02/2018",
+    "confidence": 0.74,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "1.45",
+    "confidence": 0.91,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO---JALAN TASIK UTAMA",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "//:PM",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "44.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "TRN: CRO",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "5140.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "OOPLUS LIMEML",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "325.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "WALK, ZRL",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "1.45",
+        "confidence": 0.72
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.78
+}

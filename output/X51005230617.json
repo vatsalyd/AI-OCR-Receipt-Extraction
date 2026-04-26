@@ -1,0 +1,152 @@
+{
+  "filename": "X51005230617.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Je",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "18/01/2018",
+    "confidence": 0.59,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "11.00",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-M)",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "65351.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "Level_ Bangunan' TH, ; Damansara Uptoln?",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "No,` dJaTan SS=Peta] ing Jaya'",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "47400.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "McDonald's BHP Taman' Melawati(#)",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "328.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "Tel. No",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "2318.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "QRD #'~REG  #-//",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "ChicMcMuffin",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "11.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "M Porridge",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "5.60",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "BHHotCakes",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "1000.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Takedut Tota] ( inc] GST)",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Tota], Rounded",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "26.60",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "to;share your experience",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "365.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "Customer Service Hotline",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "5600.00",
+        "confidence": 0.78
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.63
+}

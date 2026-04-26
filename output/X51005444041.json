@@ -1,0 +1,72 @@
+{
+  "filename": "X51005444041.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "BLC",
+    "confidence": 0.25,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "08/03/18",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "81.00",
+    "confidence": 0.97,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LotJalan Batal",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lumpur",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "50490.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "Fresh Cut Hone? kfruit Peeledog",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Nestle Bllss Yog Drink Strawberryg",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "700.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "=%",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1.74",
+        "confidence": 0.74
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.8
+}

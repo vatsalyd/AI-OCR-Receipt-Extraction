@@ -1,0 +1,72 @@
+{
+  "filename": "X51005433538.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Aozoy'",
+    "confidence": 0.27,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Mar UNIHAKKA JNTERNATIQNALSDNBHD ':);j(sKawasan Perindustilan",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "IJalan Tampei \"mpai,. iNolce: Jonor Bahry Jahor",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "81200.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "icemt: inyojce\"oodooyr't Meat + JVege: Tatal",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "37619.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "'SR' ,' 's: \"idofodooopiVereiable:' 'Jotall {Amourt; = GST @M",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "4820.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "'Changa astsummar: Ancnta _{Tckz #k@",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "704.00",
+        "confidence": 0.41
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.3
+}

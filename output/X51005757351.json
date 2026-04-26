@@ -1,0 +1,172 @@
+{
+  "filename": "X51005757351.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "' (MRs @ez1 '{SoN @HD",
+    "confidence": 0.1,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "59202.80",
+    "confidence": 0.02,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "' (MRs @ez'{SoN @HD",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "CO:REG",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "888.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "@oueJALAWN KRB",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "65.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "@AHAsaICErznduStRtAn BnLAKONG",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "\"(SertireaGAN;_selaQOR}",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "X @UOILE",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "314.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "MLiIPURPOSE @Rou@P Wvtf",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "QAw",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "@*(",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "330.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "HOSE eUrP cee",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "351.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "Ke-/",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "@tedi)- @te)",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "iotal Ineda: GSucG@U",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "GS@ineluded) in @@tal R@",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "Hu{Rdo}",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "43.00",
+        "confidence": 0.22
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.22
+}

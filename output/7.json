@@ -1,0 +1,142 @@
+{
+  "filename": "7.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "'See 'back_of recelpt for your chance",
+    "confidence": 0.32,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "22.00",
+    "confidence": 0.52,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "to win' J=",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1000.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "ID #LTHJMF",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "25.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "& LJBRMMORRIS",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "3066.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "Nd",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "2283.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "TE#TR",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "4455.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "DEBTT",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2319.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "dEbIIrri- xxir #trt",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "'AID; _qg;\"'Dtj",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "TERHIAY:e",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "8271.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "iM",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "412.34",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "TTEMS S",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "TCk:'",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "3762.00",
+        "confidence": 0.3
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.38
+}

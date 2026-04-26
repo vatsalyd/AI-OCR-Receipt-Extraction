@@ -1,0 +1,102 @@
+{
+  "filename": "X51005676544.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 I8\" 6/ .0 17",
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09.29.00",
+    "confidence": 0.91,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "2.12",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "I\"/",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No, CSODate://",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "2.12",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "GLOVE(PER PAIR)",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1200.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "0.12",
+        "confidence": 0.79
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.83
+}

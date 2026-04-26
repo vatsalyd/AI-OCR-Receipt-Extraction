@@ -1,0 +1,142 @@
+{
+  "filename": "X51005745244.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Gil L:",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "14/02/2018",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "47301.00",
+    "confidence": 0.12,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "A--_ DaTaRan GLOMAC",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "JAL AN SS/, PUSAT  BANDAR  KELANA JAYA",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "54.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "PETALING JAYA, SELANGOR _ Malays ia",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "47301.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "'Served by: JOSEPH//",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "31.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "(MY)  EDV Mea] RM",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "\" ~Heatba]' Sub",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "IFountain Drink",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "602.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] (Fat In) RMI",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "190.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "GST% (x) RNO",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "67.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Iotal-Excl-GST RMIL",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "23.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "Take UurMinute Survey at",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "with next purchase. Reclempt ior of",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.67
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.48
+}

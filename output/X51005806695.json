@@ -1,0 +1,82 @@
+{
+  "filename": "X51005806695.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "JUAWEDDNGS(86631ou)}",
+    "confidence": 0.23,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "86631.00",
+    "confidence": 0.13,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JUAWEDDNGS(ou)}",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "86631.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "Lozc@gu}",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "482.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "KUALALuMRWR",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "633.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "@tquueoggsa",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "MRCSL adr",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "JINC.GS",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "76.01",
+        "confidence": 0.28
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.26
+}

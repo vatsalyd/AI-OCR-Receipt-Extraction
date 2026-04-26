@@ -1,0 +1,112 @@
+{
+  "filename": "X51005453801.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "19, kANdicRAFT JALAN & KANCIL , TAIL Oring",
+    "confidence": 0.59,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "10200.00",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "kANdicRAFT JALAN & KANCIL , TAIL Oring",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "19.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "QFF KUALA JALAN PUDU; LUMPUR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "55100.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "GST compzny Rey No. Rey No.\" {-W",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "75499.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "Date Involce No, CS TAZinvaice",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "10012.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "GAFETY BCE PINS BUTTERFLY :  RBA Code",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "subtotzl -Sr",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "102.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal Inci,f GST",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "96.23",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Paynent",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "102.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "r a PLEASE THANK COME _ rau AGAIN",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "4444.00",
+        "confidence": 0.59
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.65
+}

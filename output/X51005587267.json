@@ -1,0 +1,212 @@
+{
+  "filename": "X51005587267.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "um",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "40400.00",
+    "confidence": 0.03,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "@vsussl()",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "2255.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Jajm(ia/[aumsrilta",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "62.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "Skoven-) Srah (la Sallanggr",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "40400.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "imanj",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "172.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "iDot(ozqd} @",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "3.31",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "Sazhizi CHiozgh]",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "IS\" Herme",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "WEE@P @UNDER @UP",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "BzdeR CWP{",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "@mder Qu? I,}; (A)",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "Erinr -ilore @Sx) Sun@",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Q)",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "22.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "WGiter (eavedem E",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "jetaii",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "852.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "changl\"",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "130.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "ihRate YAit {Excl GSMiCRIN)} Dax(rin)",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "'Iour @taiavings",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Pbints) Missedx",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "@oL uade Wuhim d@ @rescribed}",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.23
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.21
+}

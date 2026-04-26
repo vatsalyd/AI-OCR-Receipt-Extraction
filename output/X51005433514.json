@@ -1,0 +1,102 @@
+{
+  "filename": "X51005433514.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ONIHAKRA INTERNATIONAL SDNBHD: 'Marp2uj2 1E,22:",
+    "confidence": 0.24,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "3.00",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ONIHAKRA INTERNATIONAL SDNBHD: 'MarpujE",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "22.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "{z laianZamporfKawvesan Periridiistilan",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "'Invoice iRTjo[XllNPjCE",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "70430.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "Sid S",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "'@ST @-e",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "0.48",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Neijotal",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "56.20",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "GST@EX{E",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "'GSTREG",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "95534.00",
+        "confidence": 0.39
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.23
+}

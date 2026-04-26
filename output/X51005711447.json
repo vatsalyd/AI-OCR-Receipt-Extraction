@@ -1,0 +1,122 @@
+{
+  "filename": "X51005711447.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.64,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "14-03-2018",
+    "confidence": 0.81,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "30.00",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No,, Jalan Temenggung/",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "SeksyenBandar Mahkota Cheras",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "'Cheras Selangor",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "48206.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "pate--;+",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "59.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "210.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] QTY",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] (Excluding GST)",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "217.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "GST  payable ()",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "68.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "SR)",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.66
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.72
+}

@@ -1,0 +1,112 @@
+{
+  "filename": "X51005433553.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "YH 'Acon Tebrau City:",
+    "confidence": 0.35,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "prder Receipti jl,;0033 00303,09813/02/21 Po5.2o H",
+    "confidence": 0.17,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "3.00",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LEc Second Flopr%",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "81.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "BTIog Jebo E",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "25.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "prder Receipti jl,;//Poo H",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "5.20",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "Iten FG-Koti: Lil @ty: U,Prjceo' ZE* Awoumf Ja ;: SR",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Eg-hooog} Kake igg Ri :,: :R",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "Eneki FG-Honjoo; Tecpiica:' ' S",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "{SubTota}'S Jc ~",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "Totaj 'jJQ",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "ISR: 'T~'",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "0.74",
+        "confidence": 0.49
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.34
+}

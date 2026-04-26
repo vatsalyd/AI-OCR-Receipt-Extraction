@@ -1,0 +1,132 @@
+{
+  "filename": "X51005568881.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KON KWA HARDWARE TRADING",
+    "confidence": 0.53,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10.20.37",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "56100.00",
+    "confidence": 0.22,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Company Reg; No,*X",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "NaJALAN MANISTAMAN:SEGAR",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "CHERAS; KUALA LUMPUR",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "56100.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "CB#: ` a/.AM",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "37.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "\" ALUMINIUM ROD,SR",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "540.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "PVC WALLPLUG t.o;SR",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "600.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "Type:Tofal",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "10.40",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Tolel Incluisive GST",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "1040.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Codte' % Nel Amnt GST TolelRl",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "SR SR",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "10.40",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "10.40",
+        "confidence": 0.7
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.63
+}

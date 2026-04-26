@@ -1,0 +1,102 @@
+{
+  "filename": "X51005433548.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "K6zOS\"",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "80.00",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "KzOS\"",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "\" BAHDAR\" BARU PLENTING, JALAN PERMAS Jasar MINILVIHsSE_ 'PERMAS SCSEnGSATU; JAvA",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "\"(Co; TTz",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "5608.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "~o/oa/te",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "IAXINViD-p\"",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "798.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "TeLuR;, 'BQTAk VecETABLeS' GL;SVENED: VEGEVABLES Ikpn tElur;_ PORK Maszh SARDINEG \"iGSR \"'ZRL JeQ  ZRL'",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "240.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "K GSI\"",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "SST SuamaryG)Oo",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "1360.00",
+        "confidence": 0.3
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.25
+}

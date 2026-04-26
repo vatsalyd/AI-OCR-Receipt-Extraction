@@ -1,0 +1,122 @@
+{
+  "filename": "X51005685357.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "For Stcdd Leos sc3 Fuele",
+    "confidence": 0.33,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02/03/18",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "61558.00",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "For Stcdd Leos scFuele",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "GST , No:(ID:)",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "5033.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "JinBurung Jentayu; Tmn Bukit",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "23.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "Maluri_ Kepong,KL",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "52100.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "Receipt//'::PM",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "XXBMS MILK THISTLE",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "61558.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "XA.Z",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "INET",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "79.35",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "TENDER",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "10000.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "Alface mask & jnjectable are",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.67
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.67
+}

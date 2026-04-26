@@ -1,0 +1,142 @@
+{
+  "filename": "X51005719888.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "POTTERS GARDEN SDN BH-ID",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "04/01/2018",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "80.00",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "BatuSg Buloh,Selangor",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "47000.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Tel",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "3812.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "TABLE",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "POS  IDG",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "Inv N: G/",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "2268.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "Inv DT .//;;PM RM",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "oooz  PLASTIC PLATESR",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "100.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "AAOCHINA  POt",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "22.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "@,&R",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "1580.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "AAOOOPLANTSR",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "700.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "SR Inclusive GST",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "226.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Thank Yu Please Come Again",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.35
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.72
+}

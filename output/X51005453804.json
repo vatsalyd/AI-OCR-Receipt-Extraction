@@ -1,0 +1,62 @@
+{
+  "filename": "X51005453804.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "43300\" NO,32 GST IANHING seRI 833, TAMAN ID, DARUL) JALAN KEMBANGAN 4{162761-M}\" SERDANG STATIONERY EXSAN SR 1r9, 002139201536 RAYA, SDN SEKSYEN SELANGOR BHD",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "12.00",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Ne CS",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "20241.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "Tolal _ Amt incl GST @\"",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "624.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "Paid _ Ainount =",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "GST SuinmaryAmounf",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.52
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.68
+}

@@ -1,0 +1,112 @@
+{
+  "filename": "X51005719912.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Exafdia} Hzalte;fek Rzzxty &ah Eha",
+    "confidence": 0.03,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "41736.00",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Level; G",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "19.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "GDX MC HW: ENC Ruh",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "GIN MC HH ENC RuhE",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "' gwN:HC H/W: N/DREAM",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "5.90",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "PS KP:G: HUZ",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "4160.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "GUBTQTAL",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1200.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "YQUR : SAVINGG FOR TQDAK",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "T, Rate GST, Excl- GET  Alt",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "69.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "Al; Amounts Are: in RV}",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.43
+}

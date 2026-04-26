@@ -1,0 +1,162 @@
+{
+  "filename": "X51005568829.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "THAT deLICIOUS RESTAURANT",
+    "confidence": 0.34,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02/02/2017",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "92.80",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NJALAN PUJERII",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "PUCHON@rSELANGOR",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "47100.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "BIIWNoTable",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "36870.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Date-//AM 'A",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "\"OSBRAISED",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": ")Mflliin",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "PHRANAKON",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "GARLICFRIED: '",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "THAI STYLE'",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "1500.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "hao PLAINRICEQ'",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "7.20",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "MSCOCONUT",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "6.50",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "'+'DISTILLED",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "{OB cOLD",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "2.50",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "AVERAGE/PAX(S) =",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "23.20",
+        "confidence": 0.76
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.63
+}

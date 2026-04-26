@@ -1,0 +1,122 @@
+{
+  "filename": "X51005442338.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "#ho + 640",
+    "confidence": 0.28,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "48/03/18",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "31002.00",
+    "confidence": 0.11,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ho +",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "640.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "JAAN PERHLS #aTu",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "79.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "EnnAr DARd BERNAS AA",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "'ELENIGNE    Johpeg",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "1750.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "EISH Beii; \" CISEo {",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "jtea Count \" YlDail",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "827.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Sur@TAL",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "64.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "TL_RM",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "2880.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "': GS}Q",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "Gos Soo ARE RoT Befunqable",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.2
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.21
+}

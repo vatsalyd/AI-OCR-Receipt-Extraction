@@ -1,0 +1,102 @@
+{
+  "filename": "X51005677335.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "\"3 0J o(.6",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10.50.00",
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "74.20",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "\"J o(",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "(g-A)",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "8110.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "NO.JALAN AIR PANAS",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No CSODate://",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "38.16",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "36.04",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "4.20",
+        "confidence": 0.89
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.81
+}

@@ -1,0 +1,112 @@
+{
+  "filename": "X51005711451.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "RESTORAN 'WAN  SHEHG",
+    "confidence": 0.38,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "05-03-2018",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No,_ Jalan  Temenggung ./",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "SeksyenBandar: Mahkata Cheras",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Cheras_ Selarigor",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "43200.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "%SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "5.60",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "X'U,u SR",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Lat",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "GST payable (X)",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "34.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "SR (@)",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "34.00",
+        "confidence": 0.78
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.69
+}

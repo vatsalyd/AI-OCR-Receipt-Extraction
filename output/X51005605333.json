@@ -1,0 +1,112 @@
+{
+  "filename": "X51005605333.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "POPULAR BQpk",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "07/01/18",
+    "confidence": 0.63,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "31.47",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "CQ(M) BDN. BHD",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Jalan/B, Desa Tun Razak",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "118.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "Tel %-/",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "tn Mely",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "g PCopy'",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "'apc",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "4107.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "T @ &K",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "78.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "tt Lan EraEa",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Ay, pcpularonline cCitmY",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.23
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.49
+}

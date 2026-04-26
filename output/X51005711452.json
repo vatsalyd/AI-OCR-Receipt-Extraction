@@ -1,0 +1,162 @@
+{
+  "filename": "X51005711452.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.66,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "950.00",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-M)",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "65351.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "Leve]Bangunan TH, Damansara Uptown",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "McDonaId's Shel I Mahkota Cheras DT (",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "Tel No",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "9849.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "MFK Side",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "InV",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "362.19",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "ORD+#~REG #-//",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "23.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "M McChicken",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "950.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "M Fries",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "McChicken",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "Nuggets",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Takelut Tota]  ( inc] 'GST)",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "Tota / ' Rounded",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "25.40",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "Guest Relations Center",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "1300.00",
+        "confidence": 0.73
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.74
+}

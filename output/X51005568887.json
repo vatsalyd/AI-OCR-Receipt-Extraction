@@ -1,0 +1,92 @@
+{
+  "filename": "X51005568887.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "HQnKWA KARDWARETRADING",
+    "confidence": 0.45,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "7.30",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NQJALAN MANISTAMAN SEGAR",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "CBif-M",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "\" AIUMNIM RoDQ-SR",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "7.30",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "Coda %Net Aunf @ST Tofal(N)",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "SR SR\"",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "720.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Tofel",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1.20",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Goocs sold ere nol Trelatlabletor fclund Oexchangu H",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.47
+}

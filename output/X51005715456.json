@@ -1,0 +1,122 @@
+{
+  "filename": "X51005715456.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KHE ELECTRICAL TRADING",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "96.00",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "G JALAN MAJU/",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "CHERAS;KL",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "56100.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "TEL;-FAX",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "8869.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "'KHEG@HOTMAIL,COM",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "33.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Salesperson \" \"Refs",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "W 'EPLCPTUBE",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "27.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "TToiai Qty",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "70176.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "piscounfQ",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "SR':'",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "676.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "TotaiL",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "5.76",
+        "confidence": 0.53
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.53
+}

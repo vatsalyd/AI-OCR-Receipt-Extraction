@@ -1,0 +1,92 @@
+{
+  "filename": "X51005582745.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MODERN DEPOT sln BhD",
+    "confidence": 0.59,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/12/2016",
+    "confidence": 0.47,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "141.51",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ND.PTJALAN JAmBU MELAKA",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "TEL; +-FAX: +",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "8176.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "RECEIPT# CDATE://",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "2016.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "CLSTELS",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "141.51",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "S/N",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "31274.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "et Sn Ltret",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "646.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "SR X",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "8.49",
+        "confidence": 0.72
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.5
+}

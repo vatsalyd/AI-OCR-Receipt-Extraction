@@ -1,0 +1,112 @@
+{
+  "filename": "X51005763940.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Hatvey_Nomzn",
+    "confidence": 0.11,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "TEL:' 1300-88-5200' ' (HN  Customer: 'Service)",
+    "confidence": 0.39,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "60.00",
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot IF-Ist Flr,Paradigm Mall",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "1802.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "No_ Jalan SS/",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "284.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Petal ling Jaya",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "47301.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "TEL:'--' ' (HN  Customer: 'Service)",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "5200.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "CANON ` CART PG-BK",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "47.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "% '",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Auth' Code R",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "13299.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "S,% of,'",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "Use This Code WELCOMEO To Enjoy",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.72
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.64
+}

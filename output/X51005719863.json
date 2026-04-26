@@ -1,0 +1,122 @@
+{
+  "filename": "X51005719863.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SEN LEE HEONG\" RESTAURANT",
+    "confidence": 0.53,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12-01-2018",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "73.00",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "G--M;AVENUE ND:}JLN/",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "384.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "sEGAMDUT BAHAGIAk .LUMFUL",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "5120.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "5987.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Food SRQRM }OQ",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "67.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "RIG;RICE 'r",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "RM; (Q",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "GSTe;X Amolint RM",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "RQUND . ADJ RM",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Item",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "E,AE COZM B A G Aw;I",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.43
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.58
+}

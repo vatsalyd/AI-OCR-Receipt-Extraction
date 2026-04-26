@@ -1,0 +1,132 @@
+{
+  "filename": "X51005442327.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Aoza88",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "81200.00",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Aoza",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "88.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "'alan Tampotix Kawesan Farindustien'",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "Tanpoi' Johot Bahju;Jahc'",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "81200.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "'S",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "'SR jdAdd Vegetable",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "64.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "{: 'sq ui",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "8056.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "R  IpojoqopoAdd Chicken",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "14.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "{Tatal Amount: S",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "880.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Gsl @",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "888.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Mel = 'Jatal",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "38.80",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "\"-GNW}",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.44
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.28
+}

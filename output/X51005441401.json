@@ -1,0 +1,122 @@
+{
+  "filename": "X51005441401.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "THREE STOOGES",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12/03/2018",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "295.00",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SS/A",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "ORDER",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "12916.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "BIZDATE://",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "BTLL  DT//-+;PM RM",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "49.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "HH TIGERGLASSES HH 'GUINESSGLASSES_o",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "45.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "SERVICE CHARGE%",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "GST",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1947.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "SVC: FRV G LrihuL lu",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "295.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "SR . GSH .X",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "324.50",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Thank t; ; %:; IQP> Ach",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.36
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.64
+}

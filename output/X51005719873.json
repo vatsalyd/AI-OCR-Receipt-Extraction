@@ -1,0 +1,92 @@
+{
+  "filename": "X51005719873.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Your order number is",
+    "confidence": 0.53,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "21/01/2018",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "8.60",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "CTTealive ShelllKepong",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "281.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "SHELL STATIONIPTMukim",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "15944.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "Counter;TakeAway",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "7290.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "Hazelnut Coco -LSR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Pearl",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "110.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "SR @.%",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Printedat",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "15146.09",
+        "confidence": 0.46
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.8
+}

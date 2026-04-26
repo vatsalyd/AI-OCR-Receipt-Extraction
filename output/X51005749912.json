@@ -1,0 +1,112 @@
+{
+  "filename": "X51005749912.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MR_ D.I,Y_ (M) SDN  BKD",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "28-03-18",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "80.00",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Co-REG;-D",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "86067.10",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Lot *-\" &-B JALAN KPB",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "SERI KEMBANGAN\" SELANGOR \"",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "Jaoe/",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "PADLOCK. ST_P'OMM #S",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "LESi,/",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "12148.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "nXuV",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "28.90",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "GST: S@%",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "2.20",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "SHOJTRz",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "46362.00",
+        "confidence": 0.63
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.63
+}

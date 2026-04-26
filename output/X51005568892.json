@@ -1,0 +1,112 @@
+{
+  "filename": "X51005568892.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "EVERGREEN LicxT SoN BhD",
+    "confidence": 0.09,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "3462.00",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No.-d,JALANPUTERIJM+",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "PUCKONC; BELANCOR",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "47140.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "Eddie #J+",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "1721.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "EowzTFRTCE AT",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "Tobl cBtle}",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "147.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "JOYAL @LAMTTY%",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Tobal Inci GST",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "2800.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Toxcblc AntT Antt",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "88.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "~SRIE)-\"A",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.52
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.35
+}

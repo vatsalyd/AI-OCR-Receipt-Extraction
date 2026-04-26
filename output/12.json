@@ -1,0 +1,92 @@
+{
+  "filename": "12.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "WAL*MART",
+    "confidence": 0.55,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "78042.00",
+    "confidence": 0.18,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Hanagei_SEGTOM",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "Ces}e",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "3359.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "VOHEN 'SLIPPE%",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "4790.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "ITEMS : SOLD",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Tc",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "3651.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "Wal-Har pxC 'dctat Ve",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "58767.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "'Yht",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "35438.00",
+        "confidence": 0.29
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.36
+}

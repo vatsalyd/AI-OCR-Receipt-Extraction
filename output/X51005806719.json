@@ -1,0 +1,112 @@
+{
+  "filename": "X51005806719.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "KOSIBD:",
+    "confidence": 0.25,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "693.00",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NORASARIBORONGSELnG@R}",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "42.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "@SUD: @uzo",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "5824.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "JAXINOGB",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "GIu) (GU",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "Kutov wgz@@U",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "7630.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "velaleyy (@",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "630.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "TojaGas(Excainggsn)g",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "74.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "@Mrm Drt",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "SARIBORonG bARENOTREIVRNABIE IANS@",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.36
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.32
+}

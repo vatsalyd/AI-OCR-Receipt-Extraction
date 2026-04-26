@@ -1,0 +1,92 @@
+{
+  "filename": "0.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "WAL MART",
+    "confidence": 0.37,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "26915.00",
+    "confidence": 0.21,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "OPENHOURS",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "STOP#\"JEITR",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "3178.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "FRAP AIbooi F F_ \"N",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Ja",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "SASHGe\"",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "ITEMS : SOLD",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Your shop BavttGet Eopr Less",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.5
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.56
+}

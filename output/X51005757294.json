@@ -1,0 +1,132 @@
+{
+  "filename": "X51005757294.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "@ woio ()SOW @HD",
+    "confidence": 0.01,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "63285.00",
+    "confidence": 0.13,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "{e=@AYAN (PB",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "66.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "Mesl@",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "(GST)",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "20352.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "cGrbon (weER Carir@dgE (o @Vo?=",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "CC",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "62.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "` ioeo;'",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "6120.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "Ieid)@tG)}",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "uotal); @nglb GSi@RRML @o: .C)",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "CHAncB' 'RW&z",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "GSi (@G(ndltded) (n tEai: YRW @",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "386.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "(-) Rooode@z",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "27.00",
+        "confidence": 0.24
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.28
+}

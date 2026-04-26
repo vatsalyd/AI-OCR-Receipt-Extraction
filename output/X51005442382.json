@@ -1,0 +1,112 @@
+{
+  "filename": "X51005442382.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Aozji9",
+    "confidence": 0.27,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "2018.47.55",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "8660.00",
+    "confidence": 0.05,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Aozji",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "Jz Jalan Tampoj ZKawasanPerndisklati",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "\"Tampof B]johor Bahiru Johor",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "Sr Iootoododor*Vege",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "'\" Se",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "\"Toial dmount; G",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "8.80",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Neit Talal",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "8660.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "{SR-GSt@'",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "27.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "{Lkke_and Follow Usp Facebgakt",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.31
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.3
+}

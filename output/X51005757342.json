@@ -1,0 +1,142 @@
+{
+  "filename": "X51005757342.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "@e3o4",
+    "confidence": 0.12,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "51385.00",
+    "confidence": 0.05,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "@eo",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "IL#-aleeW-QukeB",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "BSERrwtkkeCBAnCANS SELANGOR",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "3001.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "IaX WnvqOB",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "VeSH) SPOnGE (",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "AnG",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "2198.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "a(",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "420.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "PLSLLC (@AC?",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "Dieaa))} &@tvs) &",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "44.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "jotal) [nolRRH)",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "6.20",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "@Su' (GB included) @@ Cotal) Rl@",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "SHOi_ TRodnii",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.23
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.29
+}

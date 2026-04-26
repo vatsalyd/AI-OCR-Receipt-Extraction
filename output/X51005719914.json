@@ -1,0 +1,282 @@
+{
+  "filename": "X51005719914.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "HR D;I;Y:(KUCHAI) SDN\"BHD",
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "HI11/3-21- 12/480",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "53.30",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LOT;,-A &-B; JALAN: KPB",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "SERI:KEMBANGAN SELANGOR",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "EPOXY PUTTY: (XOGM ) #S",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "HA/",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "144.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "FX",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "CORD  TIEPCS=",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "AF/; \"v",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "52.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "PAPER CLIP GPCS: N#S",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "HI/--/",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "480.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "hook . Hy-#S",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "DC//",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "160.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "DOOR GUARD : Ecoo#S",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Ta/",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "100.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "MULTI  FAN^ BLADE:.FB_ #S",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "1888.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Waso",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "X\" '",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "IOO/",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "480.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "DOOR : GUARD : FOOT Aw-#S'",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "TD/",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "X'",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Item(s)Qty(s)",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "11.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "EdC RM?",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "53.30",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "+*+*+**++` (MASTER)",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "7186.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "GST: S@%",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "I;SHO ] BOT\"Roooz",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "8141.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "DAYS WITH RECETPT",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.76
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.66
+}

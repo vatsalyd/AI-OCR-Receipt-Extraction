@@ -1,0 +1,232 @@
+{
+  "filename": "X51005442322.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "{ospe",
+    "confidence": 0.03,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "GRANn; COMPeNiois",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "334.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "Lot; GNix Jech oes JALAN DESU  TEBRAU 'CIIY",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "JUHCR ' BAHRU",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "81300.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "Jej;j",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "749.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "TRTFAZLIN",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "1074.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "CD",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "\"Chki~Guesta",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "95991.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "TBL",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "43.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "N STRIP",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "67.67",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "HY STRIP",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "67.67",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "NY 'STRIP: 'T,S",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "67.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "ICE LATTE",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "JepsE",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "GST @'",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "15725.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "Tota]",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "iF%cc",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "BHOFF: FQR A KiNihuA_oF RiSpENT",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "ON, Your NexT VISII To Coka' \"{",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "Store",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "217.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "%, inc]uded 'jd tote]",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "'S-GST'",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "525.00",
+        "confidence": 0.36
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.34
+}

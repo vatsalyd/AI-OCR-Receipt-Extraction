@@ -1,0 +1,242 @@
+{
+  "filename": "X51005711456.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SUSHI   MENTAT MAHKOTA CHERAS",
+    "confidence": 0.74,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "31-03-2018",
+    "confidence": 0.62,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "55.00",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NO:-GRQUND FLOOR",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "182.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "JLN TEMENGGUNG/",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "CHERAS SELANGOR",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "43200.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Table",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "41.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "NShiro Ramen",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "1280.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "RUnagi Don",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1980.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "FTori Karaage",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "880.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "720.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Sushi Red",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "5802.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "560.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Ba",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] (Excluding GST) : '",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "5620.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Serv _ Charge ()",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "562.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "GST Payable",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "371.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] (Inclusive of GST)",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "6553.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Closed",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "4322.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "SR @)",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "371.00",
+        "confidence": 0.78
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.72
+}

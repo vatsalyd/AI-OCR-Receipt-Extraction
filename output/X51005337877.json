@@ -1,0 +1,152 @@
+{
+  "filename": "X51005337877.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Trlp-Rv wnS.",
+    "confidence": 0.07,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "46.00",
+    "confidence": 1.0,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JALAN/",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "54.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "SECTION",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "17.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "PETALING JAYA",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "46400.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Bill NoH",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "25029.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "Date//:PM",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "KO NABE INANIWASR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "UDON",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "24.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "GREEN TEASR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "100.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "GYOZA SpcsSR",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "GARLIC CHAHAN'SR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Jervice ChgOd%",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "GST",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.88
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.83
+}

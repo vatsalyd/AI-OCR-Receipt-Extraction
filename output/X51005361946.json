@@ -1,0 +1,142 @@
+{
+  "filename": "X51005361946.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "85 NHALALRKPB",
+    "confidence": 0.27,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "14-08-18",
+    "confidence": 0.64,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "24420.00",
+    "confidence": 0.22,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NHALALRKPB",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "85.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "squrinG PAd ofASES",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "WFAQ:Vo",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "44.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "GBISH",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "580.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "GiNG SKT BGNtSPR= OXT ZSMM CABLE-#S",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "WZ",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "'`!",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "2290.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "ltem(s Oty(s)",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "Jolak: Dck; GST@%",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "37.10",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "CHANG RM",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "GST S@X",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "hijl",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.26
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.37
+}

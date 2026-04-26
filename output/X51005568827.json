@@ -1,0 +1,202 @@
+{
+  "filename": "X51005568827.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Banh Mi CafE",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "29-10-2017",
+    "confidence": 0.74,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "23.25",
+    "confidence": 0.98,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Wo _Jalan FuteriFO",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Bardar Puteri: Puchong",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "47100.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "Table",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "InV 'No;:Paxls)",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "46.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "SUONG : NON  RAM  CHWASR",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "990.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Sweet  GSwur Pork Rits",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "205.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "Tau Hu 'Bon Thit Chi: SR",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "990.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Stuff Heat Tau-Fu",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "217.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "TRA DA",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "1.50",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Vietnaiese Iced Tea",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "605.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "X\"d",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "49.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "Tota/ (Excludirg GST)",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "2130.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Serv _ Charge (X) z",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "0.66",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "GST payable (}",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "131.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "Tota]  (Inclusive of QT)",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "23226.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Closed",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "20917.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Ett tcra",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.2
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.6
+}

@@ -1,0 +1,102 @@
+{
+  "filename": "X51005663279.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 | ? 12 0/,2",
+    "confidence": 0.4,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "11.58.00",
+    "confidence": 0.95,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "148.40",
+    "confidence": 0.95,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "| ?/",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIR PANAS",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Doc No: CSOODate://",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2017.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "148.40",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "PASIR HALUSLOAD (SMALL)",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "840.00",
+        "confidence": 0.88
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.86
+}

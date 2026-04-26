@@ -1,0 +1,92 @@
+{
+  "filename": "X51005663274.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "LIM SENG THO HARDWARE TRADING",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "08/02/2018",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "10.50",
+    "confidence": 0.99,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No, Simpang Off Batu Village",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Jalan Ipoh BatuKuala Lumpur",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "Invoice No:: CS",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "24358.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "Date,//",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "12.42",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "NOS XSR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "10.50",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "SR%",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "0.59",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "+ttta THANKYOU Ktr*m",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.44
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.76
+}

@@ -1,0 +1,142 @@
+{
+  "filename": "X51005711445.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "RESTORAN HAN SHENG",
+    "confidence": 0.35,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12-03-2018",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "700.00",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No.,  Jalan Temenggung/",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "SeksvenBandar Mahkota Cheras",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Cheras= Selangor",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "43200.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "1304.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "440.00",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "'xSR",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "220.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "40.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] QTK",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Tota]  (Excluding GST)",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "662.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "GST  pavable (K)",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Tota: (Inplusive of GST)",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "700.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "SR)",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.78
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.76
+}

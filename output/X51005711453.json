@@ -1,0 +1,112 @@
+{
+  "filename": "X51005711453.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10/08/2018",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "350.00",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-M)",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "65351.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "'Leve],; Bangunan  TH;, : Damansara Uptown?",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "McDonaId' s She]Mahkota Cheras} DT",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Te] . No",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "9849.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "ORD~REG #-//",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "24207.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "M Coke",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "350.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "McChicken",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "500.00",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "Takelut-Tota/-(inc] GST)",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Tota]: Rounded",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "850.00",
+        "confidence": 0.76
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.68
+}

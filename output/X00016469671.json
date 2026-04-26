@@ -1,0 +1,72 @@
+{
+  "filename": "X00016469671.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "tan chay: yee",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "MARKET 218",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "47000.00",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Ojc_ Telto-= No& - \"iBANDAR: \"ROC No: 'MARKETEmail; ng@ojcgroup;com \"MASAL; , #JALAN 'SERI . Fax;-H TING SDN JOHOR: ALAM (Bayu{BHDi",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "'Date \"PEGiv-jo\"",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "3531.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "Stoes: \"nios \"ooiiooiir\" Pesstptien; SAFETY: 'XYDQty F:z,' Rice; Amount",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "37.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "'XxxxxxrXi;}",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "1700.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "'Approval Code:\"",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "123.00",
+        "confidence": 0.38
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.4
+}

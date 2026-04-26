@@ -1,0 +1,132 @@
+{
+  "filename": "X51005806698.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "NpReoC3M21.ov",
+    "confidence": 0.01,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "45824.00",
+    "confidence": 0.16,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NpReoCMov",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Jalen Wangga peiima",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "GSiRega",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "45824.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "Cadhens @ooo",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "(WNcoRn@LUESuekusaGR",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "2123.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "Jemdiscoun?io",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "184.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "\"uypa joal)",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "1760.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "zetalldluaivegst",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "1045.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "(@kang@",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "955.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "{) @ftox",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "59.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "{oa_@",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "707.00",
+        "confidence": 0.5
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.32
+}

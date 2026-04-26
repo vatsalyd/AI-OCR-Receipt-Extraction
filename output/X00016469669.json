@@ -1,0 +1,82 @@
+{
+  "filename": "X00016469669.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TalS#C",
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "81100.00",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "tLtttLt tan chay yee",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "NoJALAN APARMON",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "312.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "JOHOR BAHRU jOHor",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "81100.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "@ashier\" 'Datekeaj/omTSS LRrd",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "Plastc: aJtoo",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "5507.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "Casi Receivgd AM",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "10100.00",
+        "confidence": 0.36
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.27
+}

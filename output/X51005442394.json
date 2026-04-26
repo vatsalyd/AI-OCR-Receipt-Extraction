@@ -1,0 +1,112 @@
+{
+  "filename": "X51005442394.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "A0 CohhiXtX p 373 ~0- #0344 4 ~2",
+    "confidence": 0.13,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "96.00",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ACohhiXtX p~- #~",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Fspzb",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "Jdan TemipoiKandranPerbdustriar",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "57.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "SRo@ MMeat+Teg;'",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "sjo",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "R joojooonojs Vegetabla",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "Ne#Tolal",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "8326.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "GASH {Chance",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "8820.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "SR;\"GSCiiJ",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.27
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.27
+}

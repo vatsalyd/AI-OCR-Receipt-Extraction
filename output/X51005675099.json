@@ -1,0 +1,182 @@
+{
+  "filename": "X51005675099.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 ! 8",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "20/01/2018",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "132.50",
+    "confidence": 0.95,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No: .&Taman City, Jalan Kuching",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "19.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lumpur",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "52100.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "LEDSIGNAL",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "11.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "58.30",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "KZ SIGNAL CONDENSOR (KOZI)V",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "(MODEL:SCO)(MT)",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "19.08",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "UOSR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "31.80",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "OIL FILTER-LC",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "135.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "13.78",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "BULB SIGNALVRXZ G",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "18.50",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.9
+      },
+      "price": {
+        "value": "3.18",
+        "confidence": 0.9
+      }
+    },
+    {
+      "name": {
+        "value": "NUMBER PLASTIC",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "6.36",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "7.50",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "IMV NO: CS--Date//",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.66
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.83
+}

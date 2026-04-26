@@ -1,0 +1,142 @@
+{
+  "filename": "X51005442388.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "CONIENTO (J0761170-",
+    "confidence": 0.2,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "81750.00",
+    "confidence": 0.03,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "os",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "312.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "HALMPERMAS/L PERHAS ^",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "'MASAT oHoR",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "81750.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "/;:j",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "429.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "x' (z+al'PI +",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "1680.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "JxRH ,,'",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "Yarg: IL",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "'ind (Oo TSieceDI `Lapo",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "'JXn",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "ITES",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "AToiAL RM",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "MIVHGE ,'",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "0.40",
+        "confidence": 0.32
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.2
+}

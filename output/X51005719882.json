@@ -1,0 +1,102 @@
+{
+  "filename": "X51005719882.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "99 ' SPEED  MART S/R . (519537-X)",
+    "confidence": 0.23,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "17-02-18",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "213.00",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot P;T;JALAN : ANGSA",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "2811.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "KLANG ,  SELANGUR",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "41150.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "THN  SRI: SINAR",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "1181.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "INVOICE N_B//",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "70280.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "aPH",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "'CARLSBERG CANML: RHLO",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "6.50",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "CARLSBERG: SmQOTH DRAUG Bhob",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "h' '",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "1206.00",
+        "confidence": 0.62
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.52
+}

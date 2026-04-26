@@ -1,0 +1,92 @@
+{
+  "filename": "X51005447852.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "9q SFEED HART S/B (519537-X)",
+    "confidence": 0.29,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "20-02-18",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "9.90",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LOT PAT:- JALAN ANgsh",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "2811.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "KLANG ,  SELAngor",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "44150.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "TH PANDAN CAHAYA",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "1249.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "INVDICE No//",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "70422.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "PH",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "NUTRI PLus TELUR SEGAR RHA",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "LOQ",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "990.00",
+        "confidence": 0.44
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.53
+}

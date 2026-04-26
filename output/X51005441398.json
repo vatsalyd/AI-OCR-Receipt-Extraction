@@ -1,0 +1,212 @@
+{
+  "filename": "X51005441398.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "BREWERY TAP",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "30/03/2018",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "179.00",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Oxner by Castle Blue S/",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "GST No",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "17360.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Avtivo Plaza,Lot B-F-l, Block B",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Noi Jalan PJU,/D'sarAvevue",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Bandar: Sri D'Eara,KL",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "52009.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "CuEST CHECX",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Table No: Do",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Order No",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "11649.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Date//#:PM",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "13.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "PRN ON//:PM\"",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "Dine In",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "Tiger;Bucket HH-SR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "95.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Tiger Bucket- HH",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Chicken #ings",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "22.09",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "French Fries' Sr",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "Tiger Bucket- HX",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "50.02",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "GST @%",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "10.74",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "//:fPM",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "882.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "SR:GST e",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "74.00",
+        "confidence": 0.56
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.67
+}

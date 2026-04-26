@@ -1,0 +1,72 @@
+{
+  "filename": "X51005442383.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "AqBi3o",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12.42.00",
+    "confidence": 0.64,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "39.00",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "AqBio",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "'TJALANPERMAS",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "107.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "BANDARRARUPERMAJAYA",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "@E",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "CaSR{xa",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.46
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.39
+}

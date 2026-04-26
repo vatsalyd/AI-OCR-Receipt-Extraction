@@ -1,0 +1,82 @@
+{
+  "filename": "X51005444046.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "STAR GROCER SDN BHD (1171881-W)",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "25/03/18",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "6617.00",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No:Desa Pandan; Off kampong Pandan",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "Kuale Lumpur",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "55100.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "PINEAPPLE LOCAL",
+        "confidence": 0.89
+      },
+      "price": {
+        "value": "15.00",
+        "confidence": 0.89
+      }
+    },
+    {
+      "name": {
+        "value": "US GREEN APPLE ()",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "105.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "VALENCIA SA ()",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "85.00",
+        "confidence": 0.87
+      }
+    },
+    {
+      "name": {
+        "value": "Consider PTS",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "66.00",
+        "confidence": 0.67
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

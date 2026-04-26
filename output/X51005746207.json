@@ -1,0 +1,222 @@
+{
+  "filename": "X51005746207.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SUPER': SEVEN CASH & CARRY SDN 'BHD",
+    "confidence": 0.31,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "21-03-2018",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "1829.00",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "590.15",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "NOJalan Euro",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Sungai BuJoh Seksyen UShah' Alam",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "40150.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "http;'/twww . super,COM,my",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "AM",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "FRUIT (FP) @gg",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "' #ZR'",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "2.99",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "NANGKAPINGGAN\" '@",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "'FMZR",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "KIMBALL ToMato POREEG @",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "3.80",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "'#SR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "3.80",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "KIHBALL TOMATO POREE'@",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "3.80",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "380.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "'URQ  MUSHROOHG @",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "2.80",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "'#;SR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "80.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "YCUNG' 'CORNG' , (HS)",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "2.90",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "QuAntityUnits",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "Rg",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "SR (e",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "76.00",
+        "confidence": 0.56
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.6
+}

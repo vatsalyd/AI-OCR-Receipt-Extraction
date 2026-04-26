@@ -1,0 +1,132 @@
+{
+  "filename": "X51005605295.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "6E",
+    "confidence": 0.35,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "22/03/18",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "4.20",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ECJNSV",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "75.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "ji_ HoxJIn Ibu Kata Tmn_Danau Kot , KL",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "67.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "Te] ()",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "1027.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "//O:'Re:TX",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "24982.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Inv Ko;///",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "24382.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "(HRJES CHOICE SOFT",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "420.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "(HR)es ICE: CocL; HZ",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "235.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "CHAHGE DUE '",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "0.05",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "IJENS PURCHASED",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "St;oog RgzCh;]oio Tr",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "24302.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "jow//",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "16.00",
+        "confidence": 0.33
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.44
+}

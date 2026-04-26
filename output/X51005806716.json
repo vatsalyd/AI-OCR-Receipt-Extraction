@@ -1,0 +1,132 @@
+{
+  "filename": "X51005806716.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ADVANCOC@MPAN",
+    "confidence": 0.47,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "15260.00",
+    "confidence": 0.15,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "INoealanWangsadeliimar",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Wangsalink WangsaMa",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "GKuallumeu'",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "320.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "@BH:.s",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "53.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "MMMx",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "6220.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "cadlier: @oOo",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "{@",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "WpeTotavj",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "@Agh",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "6000.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "@ange (",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "4300.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "SRL G",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.6
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.37
+}

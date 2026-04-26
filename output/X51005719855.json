@@ -1,0 +1,122 @@
+{
+  "filename": "X51005719855.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "ROCKU YAKINIKU",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19/02/2018",
+    "confidence": 0.66,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "55.00",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot  F//, FIRST FLOOR",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "357.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "PETALING  JAya",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "47800.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "//TOO| A",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "63975.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "Table:.g Pax",
+        "confidence": 0.7
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.7
+      }
+    },
+    {
+      "name": {
+        "value": "BILLz",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "63975.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "SUBTTL",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "15570.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "%  SVC CHG",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "1557.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "GST",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "1028.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Tx QST",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "10.28",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Bi? CTose",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.41
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.75
+}

@@ -1,0 +1,112 @@
+{
+  "filename": "X51005587261.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Chopjewlnn",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "62332.00",
+    "confidence": 0.06,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "@OTPI;Paraikllangh Gek",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "21.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "Siza))",
+        "confidence": 0.32
+      },
+      "price": {
+        "value": "41164.00",
+        "confidence": 0.32
+      }
+    },
+    {
+      "name": {
+        "value": "Cu-Iutlorilaatilmn",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "62332.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "WPowgrM@,Rmp @aJ @K@",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "Rh Wie",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "28600.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "SH",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "(ointUi (@@rdedifiar @V ellijgipbib",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "(purchage",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "Tihu (nt thlml {Jszal Gecolpt'",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.21
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.21
+}

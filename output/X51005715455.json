@@ -1,0 +1,92 @@
+{
+  "filename": "X51005715455.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SPEED MAPT S/8 (519537-X)",
+    "confidence": 0.44,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "26-03-19",
+    "confidence": 0.48,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "18348.00",
+    "confidence": 0.17,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ot Fat,_e; JALAN ANESA",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "11.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "iKLANG; SEL GNGOB; `",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "150.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "JLN KENANGA",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "1330.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "INVWIGE }O//T",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "58.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "@CHN '",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "19.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "% Bti: &",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "CHANEE RH:'",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "9.40",
+        "confidence": 0.63
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.29
+}

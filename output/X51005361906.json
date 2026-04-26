@@ -1,0 +1,122 @@
+{
+  "filename": "X51005361906.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TEQ HENG STATIQNERK % BQDKS",
+    "confidence": 0.57,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "27/01/2018",
+    "confidence": 0.7,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "2580.00",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(Kaz ~M}",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "1951.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "NQ.JALAN BESAREBATANG DERSUNTAI",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "600.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "Tit; ;FAX.-)",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "327.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "GST ND",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "13856.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "ReceiplNo: 'Cs/Date ,//",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "DOUBLESIpE FOAM TAPEMM",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "CAMIS SQ BOOK",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "EAGLE FFOOLSCAP BOOK",
+        "confidence": 0.73
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.73
+      }
+    },
+    {
+      "name": {
+        "value": "EAGLE FNUMBERING FOOLSCAP",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "120.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "\"IAX CODE %(RM) AMOUNI (RM) TAK",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.69
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.64
+}

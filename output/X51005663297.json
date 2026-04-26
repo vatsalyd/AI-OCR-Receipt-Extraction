@@ -1,0 +1,302 @@
+{
+  "filename": "X51005663297.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "BEYOND BROTHERS HARDWARE",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "59943.00",
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "//",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "LOT+-JLN/",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "53000.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "SEBELAH PETRONA",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "MIRNEO",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "281.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "'SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "16800.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "BATU CEMENT (A)OPCS",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "OSR",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "16960.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "IO)R",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "uSR",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "318.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "KAPUR A",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "QSR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "636.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "SALIJNG TANGAN GETAH (PAIR)",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "212.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "BENANG NYLON #B",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "QSR",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "16.96",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "7.31",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "4.77",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "2109.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "MMAN RULE TIMBANC\"",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "iOSR",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "10600.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "1.27",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "PAKU KAYU\" (KECIL)",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "MAYBANIG\"(",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "6723.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "otal GST",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "33.93",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "@lsales (Inclusive of GST)",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "599.45",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.84
+      },
+      "price": {
+        "value": "33.93",
+        "confidence": 0.84
+      }
+    },
+    {
+      "name": {
+        "value": "Tatal EcEEQ",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "93.00",
+        "confidence": 0.55
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.79
+}

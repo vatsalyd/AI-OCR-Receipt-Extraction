@@ -1,0 +1,212 @@
+{
+  "filename": "X51005764031.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "SUPER; ,SEVEN CASH & CARRY SbN  3HD",
+    "confidence": 0.08,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "10.00",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-)",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "NO'Jalan Euro",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "SungaBuioh Seksyen UShah Alam",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "40150.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "http; / /ww . supercOm,my",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "TPERATOR [SYEd AHMAD FALLAR-CUSTOMER SERVICE",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "81.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "AM",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "56.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "Lady CHOICEL TARTAR SAUC",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "35.50",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "35.50",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "SAYUR RHT :O @",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "FMzooooooo #-ZR",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "200.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "FMzQoogooC:ZR",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "300.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "KOBIS-MERAH",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "160.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "ZR",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "160.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "XXixpXX",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "CUaNTITVUnits",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "e \"",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] Sales; (Inc] GST -@x) 'RH",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "SR\" ()",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "+ B ano",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.23
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.5
+}

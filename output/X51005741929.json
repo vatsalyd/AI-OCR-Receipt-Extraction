@@ -1,0 +1,152 @@
+{
+  "filename": "X51005741929.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "HyMydin Subang Bestari 2300",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "15/01/2018",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "40116.00",
+    "confidence": 0.11,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "HyMydin Subang Bestari",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "2300.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "Hp\"&Jalan NovaU/Q",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "Seksyen IJSubang BestariShah Ala",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "40116.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "TERMINAL",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "1670.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "DATe//{O:: (",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "jn",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "EVEREADY BAT S/H/D\"TVBPE  ARNEA",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "jX",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "32455.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "Tala",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "550.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "{X",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "32.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "Ciii Gicoit_}t #X",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "37.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "'XI",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "0.31",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "Print Date; [//",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "10.59",
+        "confidence": 0.43
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.4
+}

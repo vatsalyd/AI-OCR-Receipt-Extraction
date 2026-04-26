@@ -1,0 +1,92 @@
+{
+  "filename": "X51005677329.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 | 8 0 3*",
+    "confidence": 0.5,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12/02/2018",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "270.30",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "(-A)",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "81109.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "NOJALAN AIRPANAS",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "290.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "KUALA LUMPUR",
+        "confidence": 0.57
+      },
+      "price": {
+        "value": "53200.00",
+        "confidence": 0.57
+      }
+    },
+    {
+      "name": {
+        "value": "Do: No. CSOODate;//",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "Oyg",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "270.30",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "IOMM XM UNDERGROUND PIPE",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "5.80",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "SR",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "1630.00",
+        "confidence": 0.72
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.77
+}

@@ -1,0 +1,142 @@
+{
+  "filename": "X51005757290.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MRo (cC) SONi eHd)",
+    "confidence": 0.19,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "80360.00",
+    "confidence": 0.09,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Buree",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "53.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "@@iUJ] {JJALAn@PB",
+        "confidence": 0.25
+      },
+      "price": {
+        "value": "65.00",
+        "confidence": 0.25
+      }
+    },
+    {
+      "name": {
+        "value": "[koGr",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "(SERITRELBanGANS",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "43800.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "dHej-)",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "41200.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "[\"O",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "9560.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "(] 'zi",
+        "confidence": 0.31
+      },
+      "price": {
+        "value": "480.00",
+        "confidence": 0.31
+      }
+    },
+    {
+      "name": {
+        "value": "PvC HAW} {PER(BR)",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "969.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "@tedg))t%) g",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "iotad) [ncllo GuRHH",
+        "confidence": 0.3
+      },
+      "price": {
+        "value": "424.00",
+        "confidence": 0.3
+      }
+    },
+    {
+      "name": {
+        "value": "ChaGe RIIso",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "@S@(noluded) lin @otR",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "12.40",
+        "confidence": 0.28
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.21
+}

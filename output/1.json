@@ -1,0 +1,132 @@
+{
+  "filename": "1.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TRADER JOE'$",
+    "confidence": 0.4,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "76938.00",
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "rheos",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "14.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "Nic Store",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "403.00",
+        "confidence": 0.53
+      }
+    },
+    {
+      "name": {
+        "value": "'OPEN G;AM_To;OPM dAiLY",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "CARRQTS_Shreddeq",
+        "confidence": 0.34
+      },
+      "price": {
+        "value": "83.00",
+        "confidence": 0.34
+      }
+    },
+    {
+      "name": {
+        "value": "OrkdEEEUBASHhole No SALT WfBASIL",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "paSEEdeoinLiTe",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "A-e EROGEER F-AFGcios NOn BEL SFRVdCEDOSesy-aGcT BAG'  JAZZLB TAKAELe EAcH XL: RED]",
+        "confidence": 0.41
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.41
+      }
+    },
+    {
+      "name": {
+        "value": "BANANAS 'ORGANIC",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "87.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "CREEN SALTED [edzeaut butter",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "94.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "HF_ A",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "68.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "e-;PMHiqginksRyan",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "4683.00",
+        "confidence": 0.69
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.46
+}

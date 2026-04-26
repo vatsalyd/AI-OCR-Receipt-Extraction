@@ -1,0 +1,122 @@
+{
+  "filename": "X51005447861.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "POPULAR BOok",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "01/03/18",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "39.00",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No:Jalan-/B, Desa Tun Razak",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "118.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lumpur; Ma lavs ia",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "56000.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Tel-/",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "6920.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "Zpc' @;*T",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "78.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "Spring Issue .% Reba",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Lll X-VENTURE _ UNEXPLA [BK]- '",
+        "confidence": 0.39
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.39
+      }
+    },
+    {
+      "name": {
+        "value": "PU  EXPANDinG , FILE-TST",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "20.90",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Item Count",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "T '@",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] Sav ings",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "29.00",
+        "confidence": 0.69
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.71
+}

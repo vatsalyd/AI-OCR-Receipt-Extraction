@@ -1,0 +1,92 @@
+{
+  "filename": "X51005605334.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "POPULAR Book",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "29/03/18",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "65.00",
+    "confidence": 0.81,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NoJalan/B_ Desa Tun Razak",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "118.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lumpury. Malaysia",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "56000.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "Tel-/",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "6920.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "i #l",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "PB; SHT/PH:S c/o",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "R RING ,'ST",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "65.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "T @ '%: '",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "55.00",
+        "confidence": 0.72
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.6
+}

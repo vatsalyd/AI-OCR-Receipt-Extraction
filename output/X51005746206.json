@@ -1,0 +1,162 @@
+{
+  "filename": "X51005746206.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "'PANG - JAYA ENTERPAI SE",
+    "confidence": 0.31,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "21-03-2018",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "500.00",
+    "confidence": 0.62,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No, {-'Ground 'FLqoa_ JALAN DiNAR D",
+        "confidence": 0.58
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.58
+      }
+    },
+    {
+      "name": {
+        "value": "SEK USHAH ALAM SELANGORL",
+        "confidence": 0.35
+      },
+      "price": {
+        "value": "40150.00",
+        "confidence": 0.35
+      }
+    },
+    {
+      "name": {
+        "value": "TEL<-FAX",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "2378.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "INV No- Qlyls)",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "49.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "ix",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "In-BASIN",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "28.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "X_do\"SR",
+        "confidence": 0.61
+      },
+      "price": {
+        "value": "3500.00",
+        "confidence": 0.61
+      }
+    },
+    {
+      "name": {
+        "value": "TG WFdz pp BOWL GTN",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "X', SR",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "700.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "Tota( (Excluding GST)",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "99.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "GST payable: ()",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "6.94",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "SR_ (')&",
+        "confidence": 0.48
+      },
+      "price": {
+        "value": "594.00",
+        "confidence": 0.48
+      }
+    },
+    {
+      "name": {
+        "value": "Tnark You",
+        "confidence": 0.53
+      },
+      "price": {
+        "value": "34.00",
+        "confidence": 0.53
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.55
+}

@@ -1,0 +1,142 @@
+{
+  "filename": "X51005711446.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.41,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10-03-2018",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 0.92,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No;lalan Temenggung/",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "SeksyenBandar Mahkata Cheras",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Cheras_ Selangor",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "43200.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.69
+      },
+      "price": {
+        "value": "37.00",
+        "confidence": 0.69
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "440.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "X:SR",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "220.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Tota]  QTY",
+        "confidence": 0.85
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.85
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] (Excluding GST)",
+        "confidence": 0.71
+      },
+      "price": {
+        "value": "681.00",
+        "confidence": 0.71
+      }
+    },
+    {
+      "name": {
+        "value": "GST  pavable ()",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "39.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] (Inclusive of QST)",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "20.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "SR @)",
+        "confidence": 0.87
+      },
+      "price": {
+        "value": "39.00",
+        "confidence": 0.87
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.8
+}

@@ -1,0 +1,112 @@
+{
+  "filename": "X51005763964.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "cl",
+    "confidence": 0.23,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "24.00",
+    "confidence": 1.0,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "YONG CEN ENTERPRISE huli",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "JALAN SUBANG JASA",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "SHAH ALAM",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "40150.00",
+        "confidence": 0.75
+      }
+    },
+    {
+      "name": {
+        "value": "TEL; GSIIsz ANGOMushrog",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "9498.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "eteXoo_a",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "oan",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "7.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "SR CHAMPIGNONS MUSHROOMS(X",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "2.58",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "dary Co #d",
+        "confidence": 0.21
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.21
+      }
+    },
+    {
+      "name": {
+        "value": "GST",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "3.72",
+        "confidence": 0.81
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.67
+}

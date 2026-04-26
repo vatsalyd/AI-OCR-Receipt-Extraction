@@ -1,0 +1,252 @@
+{
+  "filename": "X51005444037.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Nando",
+    "confidence": 0.61,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "28 Mar 18",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "50480.00",
+    "confidence": 0.22,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Nando 'sMont Kiara",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Unit G-Ground Floor _ No",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "Kua Ia Lumpur",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "50480.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "Te];--Fax",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "6355.00",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "SYAFIQ",
+        "confidence": 0.63
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.63
+      }
+    },
+    {
+      "name": {
+        "value": "Chk",
+        "confidence": 0.5
+      },
+      "price": {
+        "value": "8660.00",
+        "confidence": 0.5
+      }
+    },
+    {
+      "name": {
+        "value": "Mar",
+        "confidence": 0.65
+      },
+      "price": {
+        "value": "36.00",
+        "confidence": 0.65
+      }
+    },
+    {
+      "name": {
+        "value": "/ChictIsd-T @",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "7160.00",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "I/-H",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "CharGrill Veg(R)-TC",
+        "confidence": 0.8
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.8
+      }
+    },
+    {
+      "name": {
+        "value": "GriIVeg-H",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "/Chictisd-T @",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "5370.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "/-M",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "ColesIaw(R)-TC",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Amt ' Due",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "129.30",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "GST  @",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "67.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "Wbw howwasjtvou-my .net",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "mea ] for: you &friends",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "10.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "jUp for grabs",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "Survey Code;MALO",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "25.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "TC apply",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "food is best consumed Withinhours",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "S-GST @x",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "730.00",
+        "confidence": 0.72
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.67
+}

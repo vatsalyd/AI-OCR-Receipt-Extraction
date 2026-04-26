@@ -1,0 +1,72 @@
+{
+  "filename": "21.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Dollan TnEE StorEs;, INc;,",
+    "confidence": 0.33,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "8204.00",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "EDx",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "CnzoE Gltz +CAPLETS H",
+        "confidence": 0.36
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.36
+      }
+    },
+    {
+      "name": {
+        "value": "EIZ",
+        "confidence": 0.22
+      },
+      "price": {
+        "value": "4.00",
+        "confidence": 0.22
+      }
+    },
+    {
+      "name": {
+        "value": "Nhare Now Stcp On-Ljne:t Thart Yoy Tor Gopplia #f CCCACEEII Erekez Tartree-eom True F==",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "3.00",
+        "confidence": 0.33
+      }
+    },
+    {
+      "name": {
+        "value": "IGqAseoerato;xacoultta+/+",
+        "confidence": 0.33
+      },
+      "price": {
+        "value": "52.00",
+        "confidence": 0.33
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.27
+}

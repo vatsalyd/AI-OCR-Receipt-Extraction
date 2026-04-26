@@ -1,0 +1,202 @@
+{
+  "filename": "X51005746210.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Segi Cash & Carry Sdn. Bhd: (317041-H)",
+    "confidence": 0.43,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "14509.00",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "PtSek UP= 'Shah Alad",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "17920.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "Invice Na",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "31914.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "Date'Har';an",
+        "confidence": 0.68
+      },
+      "price": {
+        "value": "51.00",
+        "confidence": 0.68
+      }
+    },
+    {
+      "name": {
+        "value": "Counter",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "X,Z",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "25.80",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "LKK HOI SIN SAUCE",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "2406.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "SEVEN FRENCH FRIES S/SKG",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "2.50",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "ZQF. SQUID TUBE:KG+",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "x '",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.54
+      }
+    },
+    {
+      "name": {
+        "value": "IF: SQUID TUBEKG+",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "XZ",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "1090.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "IQF: squid\" TUBE;RG+~",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "'X-Z",
+        "confidence": 0.42
+      },
+      "price": {
+        "value": "1090.00",
+        "confidence": 0.42
+      }
+    },
+    {
+      "name": {
+        "value": "Na of iters",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "RaundingaRif '",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "Haster XXRxxxxxxxxxOQqoa",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "14510.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Nissed Point Today",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "143.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "S @X",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "1320.00",
+        "confidence": 0.43
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.5
+}

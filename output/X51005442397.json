@@ -1,0 +1,82 @@
+{
+  "filename": "X51005442397.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "Apzigg:",
+    "confidence": 0.14,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "7.00",
+    "confidence": 0.59,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Jiple Six Point Enterprise",
+        "confidence": 0.45
+      },
+      "price": {
+        "value": "886.00",
+        "confidence": 0.45
+      }
+    },
+    {
+      "name": {
+        "value": "Na.Jalan Permas-Eandar Bari Peries Jay",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "Recebitens\" REC",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "15016.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "QTY iTeni Noalfacei ICooTFOTAL",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "x Hey Song #ililKieilidlncn '(RE} Aithit\"RMi_ xti o",
+        "confidence": 0.44
+      },
+      "price": {
+        "value": "7.60",
+        "confidence": 0.44
+      }
+    },
+    {
+      "name": {
+        "value": "tea_Spm",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.37
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.27
+}

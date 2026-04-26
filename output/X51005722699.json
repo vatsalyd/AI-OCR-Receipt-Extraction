@@ -1,0 +1,92 @@
+{
+  "filename": "X51005722699.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "{2 14 i:.: 2 0~': &",
+    "confidence": 0.24,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "11/02/18",
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "11.80",
+    "confidence": 0.95,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'No, Jalan/B, Desa Tun Raxzak",
+        "confidence": 0.83
+      },
+      "price": {
+        "value": "118.00",
+        "confidence": 0.83
+      }
+    },
+    {
+      "name": {
+        "value": "Kuala Lumpur, Ma laysia",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "56000.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "Tel-L/",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "66.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "Mohd Nor Agu i Trans",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "79369.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "PB DS Tapemnmn''",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "H/c'SI",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "'T @%",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "0.67",
+        "confidence": 0.64
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.69
+}

@@ -1,0 +1,92 @@
+{
+  "filename": "X51005361900.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TEDHHENG STATIdNErY & Bddks",
+    "confidence": 0.18,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "1698.00",
+    "confidence": 0.85,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "NoJAJAN EESAR'@ATANG DERJUNTAT",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "46600.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "Tm:-RFAX",
+        "confidence": 0.27
+      },
+      "price": {
+        "value": "4401.00",
+        "confidence": 0.27
+      }
+    },
+    {
+      "name": {
+        "value": "Receipt No;; CSQ/Date://",
+        "confidence": 0.67
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.67
+      }
+    },
+    {
+      "name": {
+        "value": "TP-: &Qoo&",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "6.80",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "'DOUBLE sIDED TISSUE TAPE:]mm",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "STBB-TOFAL \"(PAIT",
+        "confidence": 0.47
+      },
+      "price": {
+        "value": "16.98",
+        "confidence": 0.47
+      }
+    },
+    {
+      "name": {
+        "value": "BR{z",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.54
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.48
+}

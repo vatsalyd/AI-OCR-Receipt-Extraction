@@ -1,0 +1,112 @@
+{
+  "filename": "X51005711401.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.49,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "19-03-2018",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "No,.Jalan Temenggung/",
+        "confidence": 0.64
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.64
+      }
+    },
+    {
+      "name": {
+        "value": "SeksyenBandar Mahkota Cheras",
+        "confidence": 0.81
+      },
+      "price": {
+        "value": "9.00",
+        "confidence": 0.81
+      }
+    },
+    {
+      "name": {
+        "value": "Cheras; Selangor",
+        "confidence": 0.77
+      },
+      "price": {
+        "value": "43200.00",
+        "confidence": 0.77
+      }
+    },
+    {
+      "name": {
+        "value": "Date",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "38.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.82
+      },
+      "price": {
+        "value": "560.00",
+        "confidence": 0.82
+      }
+    },
+    {
+      "name": {
+        "value": "XSR",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "0.40",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "GST   payable (%)",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "34.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "L +",
+        "confidence": 0.2
+      },
+      "price": {
+        "value": "5.00",
+        "confidence": 0.2
+      }
+    },
+    {
+      "name": {
+        "value": "SR (@%)",
+        "confidence": 0.75
+      },
+      "price": {
+        "value": "34.00",
+        "confidence": 0.75
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.75
+}

@@ -1,0 +1,102 @@
+{
+  "filename": "X51005568899.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "MR , D.I,y. SDN BHD",
+    "confidence": 0.48,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "18-10-17",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "43300.00",
+    "confidence": 0.42,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot-A &-B z JALAN KPB",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "' SERI KEMBANGAN SELANQOR",
+        "confidence": 0.79
+      },
+      "price": {
+        "value": "43300.00",
+        "confidence": 0.79
+      }
+    },
+    {
+      "name": {
+        "value": "CLoTH PEG E",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "8.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "Wa`/",
+        "confidence": 0.59
+      },
+      "price": {
+        "value": "60.00",
+        "confidence": 0.59
+      }
+    },
+    {
+      "name": {
+        "value": "Item(s) Qty(s)",
+        "confidence": 0.86
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.86
+      }
+    },
+    {
+      "name": {
+        "value": "Tota] Inc] GST@% RM",
+        "confidence": 0.74
+      },
+      "price": {
+        "value": "90.00",
+        "confidence": 0.74
+      }
+    },
+    {
+      "name": {
+        "value": "GST  S@X",
+        "confidence": 0.66
+      },
+      "price": {
+        "value": "33.00",
+        "confidence": 0.66
+      }
+    },
+    {
+      "name": {
+        "value": "SHOZtoTS RO",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "163.00",
+        "confidence": 0.6
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.69
+}

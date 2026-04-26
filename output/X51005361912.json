@@ -1,0 +1,92 @@
+{
+  "filename": "X51005361912.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "TED HENG STATIONERI G-B@dks,",
+    "confidence": 0.17,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "29/01/2018",
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "[Q/am",
+        "confidence": 0.23
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.23
+      }
+    },
+    {
+      "name": {
+        "value": "No:; JALAN DESADg DATANG-EERJUNTAL `",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "4580.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "SEQANcoDARUL EHBAN",
+        "confidence": 0.26
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.26
+      }
+    },
+    {
+      "name": {
+        "value": "TEL *FAx-\"ie",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.4
+      }
+    },
+    {
+      "name": {
+        "value": "Receijl No:/Date://",
+        "confidence": 0.55
+      },
+      "price": {
+        "value": "2018.00",
+        "confidence": 0.55
+      }
+    },
+    {
+      "name": {
+        "value": "ROCNDNG ~",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.6
+      }
+    },
+    {
+      "name": {
+        "value": "'SR' _ @,'",
+        "confidence": 0.6
+      },
+      "price": {
+        "value": "6.00",
+        "confidence": 0.6
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.5
+}

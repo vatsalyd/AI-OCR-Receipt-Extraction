@@ -1,0 +1,112 @@
+{
+  "filename": "X51005442366.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "(pzt0z:",
+    "confidence": 0.16,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "total_amount": {
+    "value": "30.00",
+    "confidence": 0.59,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Triple Slx Poinf Enterptise",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "666.00",
+        "confidence": 0.49
+      }
+    },
+    {
+      "name": {
+        "value": "Na.JJajai RejiasBandar Bary Petmas Jay",
+        "confidence": 0.28
+      },
+      "price": {
+        "value": "43.00",
+        "confidence": 0.28
+      }
+    },
+    {
+      "name": {
+        "value": "'Receipt no, REC-ODBBB'",
+        "confidence": 0.24
+      },
+      "price": {
+        "value": "14.00",
+        "confidence": 0.24
+      }
+    },
+    {
+      "name": {
+        "value": "Dale;-Fm",
+        "confidence": 0.29
+      },
+      "price": {
+        "value": "40120.00",
+        "confidence": 0.29
+      }
+    },
+    {
+      "name": {
+        "value": "x 'QTY JTEM , Vs Fujsoomji ~cbclit (Recefpt NcREC-)pj'PRICB: \"(RM) @'IOTAL KRi: AltotA",
+        "confidence": 0.37
+      },
+      "price": {
+        "value": "2.00",
+        "confidence": 0.37
+      }
+    },
+    {
+      "name": {
+        "value": "Apollorake'' '",
+        "confidence": 0.51
+      },
+      "price": {
+        "value": "6.50",
+        "confidence": 0.51
+      }
+    },
+    {
+      "name": {
+        "value": "'originals",
+        "confidence": 0.56
+      },
+      "price": {
+        "value": "30.00",
+        "confidence": 0.56
+      }
+    },
+    {
+      "name": {
+        "value": "(Diso;}",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "0.30",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "'TG: Coated",
+        "confidence": 0.54
+      },
+      "price": {
+        "value": "1.90",
+        "confidence": 0.54
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.34
+}

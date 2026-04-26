@@ -1,0 +1,82 @@
+{
+  "filename": "X51005719883.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "99' SPEED MART S/B (519637-X):",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "17-02-18",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "50.00",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Lot; P.T;JHLAN  ANGSA",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "2811.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "KLANG;  SELANGOR",
+        "confidence": 0.46
+      },
+      "price": {
+        "value": "1160.00",
+        "confidence": 0.46
+      }
+    },
+    {
+      "name": {
+        "value": "JLN DEVELOPHENT",
+        "confidence": 0.78
+      },
+      "price": {
+        "value": "1362.00",
+        "confidence": 0.78
+      }
+    },
+    {
+      "name": {
+        "value": "INVQICE   NO//",
+        "confidence": 0.52
+      },
+      "price": {
+        "value": "70395.00",
+        "confidence": 0.52
+      }
+    },
+    {
+      "name": {
+        "value": "PH",
+        "confidence": 0.76
+      },
+      "price": {
+        "value": "18.00",
+        "confidence": 0.76
+      }
+    },
+    {
+      "name": {
+        "value": "' TIGER BEER CAN ***M RMIOB",
+        "confidence": 0.49
+      },
+      "price": {
+        "value": "50.00",
+        "confidence": 0.49
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.63
+}

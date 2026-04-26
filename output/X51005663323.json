@@ -1,0 +1,92 @@
+{
+  "filename": "X51005663323.jpg",
+  "status": "success",
+  "store_name": {
+    "value": "3 | 8 | ?01+",
+    "confidence": 0.24,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/12/2017",
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "total_amount": {
+    "value": "848.00",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "|| ?+",
+        "confidence": 0.38
+      },
+      "price": {
+        "value": "1.00",
+        "confidence": 0.38
+      }
+    },
+    {
+      "name": {
+        "value": "No:BATW LIMA",
+        "confidence": 0.62
+      },
+      "price": {
+        "value": "939.00",
+        "confidence": 0.62
+      }
+    },
+    {
+      "name": {
+        "value": "KWALA",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "51200.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "RECEIPT #:.CQDATE://",
+        "confidence": 0.72
+      },
+      "price": {
+        "value": "2017.00",
+        "confidence": 0.72
+      }
+    },
+    {
+      "name": {
+        "value": "SRREXTENSION LADDER' X",
+        "confidence": 0.43
+      },
+      "price": {
+        "value": "12.00",
+        "confidence": 0.43
+      }
+    },
+    {
+      "name": {
+        "value": "GST",
+        "confidence": 0.88
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.88
+      }
+    },
+    {
+      "name": {
+        "value": "SR. QoQD",
+        "confidence": 0.4
+      },
+      "price": {
+        "value": "48.00",
+        "confidence": 0.4
+      }
+    }
+  ],
+  "average_ocr_confidence": 0.51
+}
